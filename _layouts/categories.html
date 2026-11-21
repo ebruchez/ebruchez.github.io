@@ -24,7 +24,38 @@ layout: default
 
       <div class="categories-grid">
         {% for cat in site.data.categories_showcase %}
-        <article class="category-card" id="cat-{{ cat.slug }}">
+        {% assign has_media = false %}
+        {% if cat.media_items and cat.media_items.size > 0 %}
+          {% assign has_media = true %}
+        {% endif %}
+        {% assign is_above_fold = false %}
+        {% if forloop.index <= 2 %}
+          {% assign is_above_fold = true %}
+        {% endif %}
+        <article class="category-card{% if has_media %} has-media{% endif %}" id="cat-{{ cat.slug }}">
+          {% if has_media %}
+          <div class="media category-card__media category-card__media--{{ cat.media_layout }}" data-no-lightbox>
+            {% for media in cat.media_items %}
+              {% assign is_lcp_img = false %}
+              {% if forloop.parentloop.first and forloop.first %}
+                {% assign is_lcp_img = true %}
+              {% endif %}
+              <a href="{{ media.post_url | relative_url }}"
+                 class="category-card__media-item{% if media.shape == 'disc' %} category-card__media-item--disc{% endif %}"
+                 title="{{ media.label | escape }}">
+                <img src="{{ media.src | relative_url }}"
+                     alt="{{ media.alt | escape }}"
+                     {% if media.width and media.height %}width="{{ media.width }}" height="{{ media.height }}"{% endif %}
+                     {% if is_lcp_img %}fetchpriority="high"{% elsif is_above_fold == false %}loading="lazy"{% endif %}
+                     {% if media.position %}style="object-position: {{ media.position | escape }};"{% endif %}>
+                {% if media.label != '' and cat.media_layout != 'shelf' %}
+                  <span class="category-card__media-caption" aria-hidden="true">{{ media.label }}</span>
+                {% endif %}
+              </a>
+            {% endfor %}
+          </div>
+          {% endif %}
+
           <header class="category-card__header">
             <div class="category-card__title-row">
               <div class="category-card__heading-group">

@@ -123,15 +123,275 @@
   gap: 0.85rem;
   padding: 1.2rem 1.35rem;
   border-radius: 12px;
+  overflow: hidden;
   background-color: var(--card-bg, var(--button-bg));
   border: 1px solid var(--card-border-color, var(--main-border-color));
   box-shadow: 0 3px 10px var(--card-box-shadow, rgba(0, 0, 0, 0.04));
+
+  &:has(> .category-card__media) {
+    padding: 0;
+    gap: 0;
+
+    > .category-card__header {
+      margin: 1.05rem 1.35rem 0;
+    }
+
+    > .category-card__content {
+      padding: 0.85rem 1.35rem;
+    }
+
+    > .category-card__footer {
+      margin: auto 1.35rem 0;
+      padding: 0.65rem 0 1.05rem;
+    }
+  }
 
   &:target {
     border-color: var(--link-color);
     box-shadow:
       0 0 0 2px color-mix(in srgb, var(--link-color) 22%, transparent),
       0 4px 14px var(--card-box-shadow, rgba(0, 0, 0, 0.06));
+  }
+}
+
+@supports not selector(:has(*)) {
+  .category-card.has-media {
+    padding: 0;
+    gap: 0;
+
+    > .category-card__header {
+      margin: 1.05rem 1.35rem 0;
+    }
+
+    > .category-card__content {
+      padding: 0.85rem 1.35rem;
+    }
+
+    > .category-card__footer {
+      margin: auto 1.35rem 0;
+      padding: 0.65rem 0 1.05rem;
+    }
+  }
+}
+
+/* Illustrative Blog Post Media Showcase Band */
+.category-card__media {
+  position: relative;
+  block-size: 168px;
+  background-color: var(--tb-odd-bg);
+  border-bottom: 1px solid var(--main-border-color);
+  overflow: hidden;
+
+  a.category-card__media-item {
+    position: relative;
+    display: block;
+    text-decoration: none !important;
+    border-bottom: none !important;
+
+    &:focus-visible {
+      outline: 2px solid var(--link-color);
+      outline-offset: -2px;
+      z-index: 2;
+    }
+  }
+
+  .category-card__media-caption {
+    position: absolute;
+    z-index: 1;
+    padding: 0.16rem 0.52rem;
+    border-radius: 999px;
+    font-size: 0.71rem;
+    font-weight: 600;
+    line-height: 1.3;
+    color: #f5f6f8;
+    background-color: rgba(18, 20, 24, 0.72);
+    backdrop-filter: blur(4px);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    pointer-events: none;
+  }
+
+  /* 3-up mosaic strip & 2-up editorial split */
+  &.category-card__media--strip,
+  &.category-card__media--split {
+    display: grid;
+    grid-template-rows: minmax(0, 1fr);
+    gap: 2px;
+    background-color: var(--card-border-color, var(--main-border-color));
+
+    a.category-card__media-item {
+      inline-size: 100%;
+      block-size: 100%;
+      height: 100%;
+      min-inline-size: 0;
+      min-block-size: 0;
+      overflow: hidden;
+      background-color: var(--tb-odd-bg);
+
+      img {
+        display: block;
+        inline-size: 100%;
+        block-size: 100%;
+        max-inline-size: 100%;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        margin: 0 !important;
+        border-radius: 0 !important;
+      }
+
+      .category-card__media-caption {
+        inset-inline: 0.35rem;
+        inset-block-end: 0.35rem;
+        text-align: center;
+        opacity: 0;
+      }
+
+      &:hover .category-card__media-caption,
+      &:focus-visible .category-card__media-caption {
+        opacity: 1;
+      }
+
+      @media (prefers-reduced-motion: no-preference) {
+        img {
+          transition: transform 0.25s ease;
+        }
+
+        .category-card__media-caption {
+          transition: opacity 0.18s ease;
+        }
+
+        &:hover img {
+          transform: scale(1.04);
+        }
+      }
+    }
+  }
+
+  &.category-card__media--strip {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  &.category-card__media--split {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2.38fr);
+  }
+
+  /* Single full-bleed hero banner */
+  &.category-card__media--banner {
+    a.category-card__media-item {
+      inline-size: 100%;
+      block-size: 100%;
+      overflow: hidden;
+
+      img {
+        display: block;
+        inline-size: 100%;
+        block-size: 100%;
+        max-inline-size: 100%;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        margin: 0 !important;
+        border-radius: 0 !important;
+      }
+
+      .category-card__media-caption {
+        inset-block-end: 0.5rem;
+        inset-inline-end: 0.6rem;
+        max-inline-size: calc(100% - 1.2rem);
+      }
+
+      @media (prefers-reduced-motion: no-preference) {
+        img {
+          transition: transform 0.25s ease;
+        }
+
+        &:hover img {
+          transform: scale(1.03);
+        }
+      }
+    }
+  }
+
+  /* Multi-item book cover & artifact shelf */
+  &.category-card__media--shelf {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(0.55rem, 2.8cqi, 1.15rem);
+    padding: 0.75rem 1rem;
+    background:
+      radial-gradient(
+        ellipse at 50% 0%,
+        color-mix(in srgb, var(--link-color) 8%, var(--tb-odd-bg)),
+        var(--tb-odd-bg) 78%
+      );
+
+    a.category-card__media-item {
+      flex: 0 1 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-inline-size: 0;
+
+      img {
+        display: block;
+        block-size: 136px;
+        height: 136px;
+        inline-size: auto;
+        width: auto;
+        max-inline-size: 100%;
+        object-fit: contain;
+        margin: 0 !important;
+        border-radius: 4px !important;
+        border: 1px solid var(--card-border-color, var(--main-border-color));
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+        background-color: var(--card-bg);
+      }
+
+      &.category-card__media-item--disc img {
+        block-size: 126px;
+        height: 126px;
+        inline-size: 126px;
+        width: 126px;
+        aspect-ratio: 1;
+        object-fit: cover;
+        border-radius: 50% !important;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+      }
+
+      @media (prefers-reduced-motion: no-preference) {
+        img {
+          transition: transform 0.22s ease, box-shadow 0.22s ease;
+        }
+
+        &:hover img {
+          transform: translateY(-3px);
+          box-shadow: 0 7px 15px rgba(0, 0, 0, 0.24);
+        }
+      }
+    }
+  }
+}
+
+@container (max-width: 400px) {
+  .category-card__media {
+    block-size: 142px;
+
+    &.category-card__media--shelf a.category-card__media-item {
+      img {
+        block-size: 112px;
+        height: 112px;
+      }
+
+      &.category-card__media-item--disc img {
+        block-size: 102px;
+        height: 102px;
+        inline-size: 102px;
+        width: 102px;
+      }
+    }
   }
 }
 
