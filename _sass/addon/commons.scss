@@ -470,6 +470,13 @@ $sidebar-display: "sidebar-display";
       margin-right: 0.15rem;
       font-size: 80%;
     }
+    .search-result-subtitle {
+      font-size: 0.95rem;
+      line-height: 1.4;
+      color: var(--text-muted-color);
+      margin-top: -0.25rem;
+      margin-bottom: 0.25rem;
+    }
     > p {
       overflow: hidden;
       text-overflow: ellipsis;

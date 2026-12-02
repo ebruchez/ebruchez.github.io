@@ -77,7 +77,8 @@ module BruchezSearchIndex
       next if post.data['published'] == false
 
       text = plain_text_from_doc(post, converter)
-      entries << {
+      subtitle = FilterHost.strip_html(post.data['subtitle'].to_s).gsub(/\s+/, ' ').strip
+      entry = {
         'title' => post.data['title'].to_s,
         'url' => build_url(baseurl, post.url),
         'type' => 'post',
@@ -87,6 +88,8 @@ module BruchezSearchIndex
         'snippet' => FilterHost.truncate(text, SNIPPET_CHARS),
         'body' => text[0, MAX_POST_BODY_CHARS].to_s
       }
+      entry['subtitle'] = subtitle unless subtitle.empty?
+      entries << entry
     end
 
     # 1b. French translated posts (newest first)
@@ -95,7 +98,8 @@ module BruchezSearchIndex
         next if post.data['published'] == false
 
         text = plain_text_from_doc(post, converter)
-        entries << {
+        subtitle = FilterHost.strip_html(post.data['subtitle'].to_s).gsub(/\s+/, ' ').strip
+        entry = {
           'title' => "#{post.data['title']} (FR)",
           'url' => build_url(baseurl, post.url),
           'type' => 'post',
@@ -105,6 +109,8 @@ module BruchezSearchIndex
           'snippet' => FilterHost.truncate(text, SNIPPET_CHARS),
           'body' => text[0, MAX_POST_BODY_CHARS].to_s
         }
+        entry['subtitle'] = subtitle unless subtitle.empty?
+        entries << entry
       end
     end
 

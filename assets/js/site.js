@@ -142,6 +142,7 @@
           ? data.map((item) => ({
               ...item,
               _titleLower: (item.title || '').toLowerCase(),
+              _subtitleLower: (item.subtitle || '').toLowerCase(),
               _metaLower: `${item.categories || ''} ${item.tags || ''}`.toLowerCase(),
               _bodyLower: `${item.snippet || ''} ${item.body || ''}`.toLowerCase()
             }))
@@ -205,15 +206,18 @@
     let score = 0;
     for (const term of terms) {
       const inTitle = entry._titleLower.includes(term);
+      const inSubtitle = entry._subtitleLower.includes(term);
       const inMeta = entry._metaLower.includes(term);
       const inBody = entry._bodyLower.includes(term);
-      if (!inTitle && !inMeta && !inBody) return 0;
+      if (!inTitle && !inSubtitle && !inMeta && !inBody) return 0;
       if (inTitle) score += 12;
+      if (inSubtitle) score += 8;
       if (inMeta) score += 5;
       if (inBody) score += 2;
     }
-    if (terms.length > 1 && entry._titleLower.includes(fullPhrase)) {
-      score += 15;
+    if (terms.length > 1) {
+      if (entry._titleLower.includes(fullPhrase)) score += 15;
+      if (entry._subtitleLower.includes(fullPhrase)) score += 10;
     }
     if (entry._titleLower.startsWith(fullPhrase)) {
       score += 8;
@@ -282,6 +286,13 @@
       link.href = entry.url;
       link.textContent = entry.title;
       item.appendChild(link);
+
+      if (entry.subtitle) {
+        const subEl = document.createElement('div');
+        subEl.className = 'search-result-subtitle';
+        subEl.textContent = entry.subtitle;
+        item.appendChild(subEl);
+      }
 
       if (entry.categories || entry.tags || entry.date) {
         const meta = document.createElement('div');

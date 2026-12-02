@@ -23,6 +23,24 @@
   padding-right: $pr;
 }
 
+#post-wrapper .post-header-group {
+  margin-bottom: 1rem;
+
+  h1 {
+    margin-bottom: 0.45rem;
+    text-wrap: balance;
+  }
+
+  .post-subtitle {
+    @extend %heading;
+    margin: 0;
+    font-size: 1.15rem;
+    line-height: 1.45;
+    color: var(--text-muted-color);
+    text-wrap: balance;
+  }
+}
+
 #post-wrapper .post-meta {
   > div:nth-child(2) {
     > span:not(:first-child)::before {
@@ -412,6 +430,10 @@
 
 
 @media all and (max-width: 576px) {
+  #post-wrapper .post-header-group .post-subtitle {
+    font-size: 1.05rem;
+  }
+
   .post-tail-bottom {
     -ms-flex-wrap: wrap-reverse!important;
     flex-wrap: wrap-reverse!important;
