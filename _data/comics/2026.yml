@@ -1,4 +1,20 @@
 # Comic book reads for 2026
+- id: spirou-et-fantasio-l-integrale-tome-8-spirou-et-fantasio-8-integrale-ave
+  read_date: 2026-11
+  title: Spirou et Fantasio - L'intégrale 8 - Aventures humoristiques
+  language: French
+  bedetheque_url: >-
+    https://www.bedetheque.com/BD-Spirou-et-Fantasio-Integrale-Dupuis-2-Tome-8-Aventures-humoristiques-1961-1967-99428.html
+  reread: true
+  sub_items:
+  - title: Tome 18. QRN sur Bretzelburg
+    bedetheque_url: https://www.bedetheque.com/BD-Spirou-et-Fantasio-Tome-18-QRN-sur-Bretzelburg-18744.html
+  - title: Tome 19. Panade à Champignac
+    bedetheque_url: https://www.bedetheque.com/BD-Spirou-et-Fantasio-Tome-19-Panade-a-Champignac-18745.html
+  cover: spirou-et-fantasio-l-integrale-tome-8-spirou-et-fantasio-8-integrale-ave.webp
+  notes: |-
+    - also includes "Bravo les Brothers"
+    - also includes the written story "Les Robinsons du rail"
 - id: thorgal-43-la-vengeance-de-la-deesse-skaedhi
   read_date: '2026-10-27'
   title: Thorgal - 43. La vengeance de la déesse Skædhi
