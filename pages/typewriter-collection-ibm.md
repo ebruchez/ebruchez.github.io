@@ -16,16 +16,39 @@ comments: true
 
 ## Introduction
 
+<div class="tw-guide-intro-wrap">
+<div class="tw-guide-intro">
+<div class="tw-guide-intro__prose" markdown="1">
+
 *This page describes part of the Bruchez typewriter collection.*
 
 I collect IBM typewriters, including:
 
-- __Typebar typewriters:__ This family of typewriters started with IBM's acquisition of Electromatic in 1933. A subset of this family are _Executive_ models, that feature proportional spacing and carbon ribbon.
-- __IBM Selectric__: Machines in this family introduced in 1961 are the best known and feature the famous “golf ball” single type element.
-- __Electronic typewriters:__ Machines using electronics include machines in the Selectric family, such as the MT/SC, the Mag Card and Mag Card II families, but also the Electronic Typewriter family, which did not have the Selectric name.
-- __Wheelwriter:__ The Wheelwriter family features a daisy wheel. This said, I don't own a Wheelwriter yet!
+- __Typebar typewriters:__ This family started with IBM's acquisition of Electromatic in 1933. A subset of this family are _Executive_ models, featuring proportional spacing and carbon ribbon.
+- __IBM Selectric:__ Introduced in 1961, machines in this family are the best known and feature the famous “golf ball” single type element.
+- __Electronic typewriters:__ Includes machines in the Selectric family — such as the MT/SC and the Mag Card / Mag Card II families — as well as the Electronic Typewriter family, which did not carry the Selectric name.
+- __Wheelwriter:__ Features a daisy wheel (I don't own a Wheelwriter yet!).
 
-This page presents my collection of 33 IBM typewriters as of August 2026 (excluding a couple of parts machines), covering almost 45 years of history. The collection includes uncommon machines, as well as the rare, and possibly unique, IBM MT/SC system (for more, read [The IBM Magnetic Tape Selectric Composer - Part 1](/posts/ibm-mt-sc-1/) and [Part 2](/posts/ibm-mt-sc-2/)).
+This page presents my collection of 33 IBM typewriters as of August 2026 (excluding a couple of parts machines), covering almost 45 years of history, including the rare IBM MT/SC system (see [Part 1](/posts/ibm-mt-sc-1/) and [Part 2](/posts/ibm-mt-sc-2/)).
+
+</div>
+<aside class="tw-guide-aside" aria-label="IBM typewriter wishlist">
+  <p class="tw-guide-aside__heading">Wishlist · Missing Models</p>
+  <ul class="tw-guide-aside__list">
+    <li>IBM MT/ST (1964)</li>
+    <li>Mag Card (MC/ST)</li>
+    <li>Mag Card II</li>
+    <li>Mag Card Executive</li>
+    <li>Mag Card Composer</li>
+    <li>IBM Displaywriter</li>
+    <li>IBM Wheelwriter</li>
+  </ul>
+  <div class="tw-guide-aside__footer">
+    <a href="{{ '/pages/typewriter-bucket-list/' | relative_url }}">See Typewriter Bucket List →</a>
+  </div>
+</aside>
+</div>
+</div>
 
 ## The collection
 

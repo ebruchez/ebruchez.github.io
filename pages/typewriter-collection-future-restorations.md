@@ -14,15 +14,25 @@ breadcrumb:
 comments: true
 ---
 
-![Disassembled Caligraph 2 from 1893](/assets/pages/typewriter-future-restorations/caligraph-2-knolling.webp){:standalone width="50%"}
-
 ## Introduction
+
+<div class="tw-guide-intro-wrap">
+<div class="tw-guide-intro">
+<div class="tw-guide-intro__prose" markdown="1">
 
 *This page describes part of the Bruchez typewriter collection.*
 
 This page covers some of my typewriters that need restoration, and that should look particularly beautiful if not stunning once restored. The conditions vary from machines that require full restoration to machines that should only need a quick cleaning.
 
 Among them are a couple of rare machines, as well as several uncommon ones. There are 6 machines from the nineteenth century, while all the other ones are from the twentieth century.
+
+</div>
+<figure class="tw-guide-figure">
+  <img src="/assets/pages/typewriter-future-restorations/caligraph-2-knolling.webp" width="1200" height="900" alt="Disassembled Caligraph 2 from 1893">
+  <figcaption>Disassembled Caligraph 2 from 1893</figcaption>
+</figure>
+</div>
+</div>
 
 ## Nineteenth century standard typewriters
 

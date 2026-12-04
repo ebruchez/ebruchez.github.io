@@ -16,22 +16,33 @@ comments: true
 
 ## Introduction
 
+<div class="tw-guide-intro-wrap">
+<div class="tw-guide-intro">
+<div class="tw-guide-intro__prose" markdown="1">
+
 *This page describes part of the Bruchez typewriter collection.*
 
-As a native of Switzerland, I am a little partial to Hermes typewriters (which, of course, were designed and made there). This said, I truly love the look and feel of these machines. In particular, a 1970 "boxy" Hermes 3000 and a 1946 Media 2000 are some of my favorite typewriters.
+As a native of Switzerland, I am a little partial to Hermes typewriters (which, of course, were designed and made there). This said, I truly love the look and feel of these machines. In particular, a [1970 "boxy" Hermes 3000](#1970-hermes-3000-15442) and a [1946 Media 2000](#1946-hermes-media-2000-16690) are some of my favorite typewriters.
 
-I would love to eventually complete my collection with:
+This page presents my collection of 20 Hermes typewriters as of May 2025, covering over 30 years of history.
 
-- a very early Hermes Baby
-- a Hermes 6
-- a Hermes 8 or 9
-- a Hermes 10
-- a Hermes Ambassador with carbon ribbon
-- a Hermes Ambassador electric
-
-See also the [Typewriter bucket list](/pages/typewriter-bucket-list/).
-
-In the meanwhile, this page presents my collection of 20 Hermes typewriters as of May 2025, covering over 30 years of history.
+</div>
+<aside class="tw-guide-aside" aria-label="Hermes wishlist">
+  <p class="tw-guide-aside__heading">Wishlist · Missing Models</p>
+  <ul class="tw-guide-aside__list">
+    <li>Very early Baby</li>
+    <li>Hermes 6</li>
+    <li>Hermes 8 or 9</li>
+    <li>Hermes 10</li>
+    <li>Ambassador (carbon)</li>
+    <li>Ambassador electric</li>
+  </ul>
+  <div class="tw-guide-aside__footer">
+    <a href="{{ '/pages/typewriter-bucket-list/' | relative_url }}">See Typewriter Bucket List →</a>
+  </div>
+</aside>
+</div>
+</div>
 
 ## The collection
 

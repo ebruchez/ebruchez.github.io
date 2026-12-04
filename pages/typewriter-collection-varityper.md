@@ -14,15 +14,37 @@ breadcrumb:
 comments: true
 ---
 
-*This page describes part of the Bruchez typewriter collection.*
-
-![Disassembled Varityper A-20 from 1940](/assets/pages/typewriter-varityper/IMG_4833.webp){:standalone width="50%"}
-
 ## Introduction
+
+<div class="tw-guide-intro-wrap">
+<div class="tw-guide-intro has-figure-and-aside">
+<div class="tw-guide-intro__prose" markdown="1">
+
+*This page describes part of the Bruchez typewriter collection.*
 
 I have accumulated a few Varitypers [^naming] over the years. For a nice introduction to the Varityper in general, see [Richard Polt's Varityper page](https://site.xavier.edu/polt/typewriters/varityper.html).
 
-I have taken a particular interest in these machines, collecting a few, and I am still looking for more, as well as more shuttles/fonts. See my [Typewriter bucket list](/pages/typewriter-bucket-list/) for more.
+I have taken a particular interest in these cold-typesetting machines, collecting models across four decades while continuing to hunt for later models and additional shuttles/fonts.
+
+</div>
+<figure class="tw-guide-figure">
+  <img src="/assets/pages/typewriter-varityper/IMG_4833.webp" width="1200" height="987" alt="Disassembled Varityper A-20 from 1940">
+  <figcaption>Disassembled Varityper A-20 from 1940</figcaption>
+</figure>
+<aside class="tw-guide-aside" aria-label="Varityper wishlist">
+  <p class="tw-guide-aside__heading">Wishlist · Missing Models</p>
+  <ul class="tw-guide-aside__list">
+    <li>VariTyper 660</li>
+    <li>VariTyper 1010</li>
+    <li>VariTyper 1030</li>
+    <li>More fonts / shuttles</li>
+  </ul>
+  <div class="tw-guide-aside__footer">
+    <a href="{{ '/pages/typewriter-bucket-list/#varityper-model-66010101030' | relative_url }}">See Typewriter Bucket List →</a>
+  </div>
+</aside>
+</div>
+</div>
 
 ## Collection
 
