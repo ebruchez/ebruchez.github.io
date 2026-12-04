@@ -20,7 +20,7 @@ Personal blog and collection site for Erik Bruchez (`https://blog.bruchez.name`)
 ## Site Architecture & Custom Plugins
 
 - **Layouts & Widths**:
-  - `_layouts/home.html` and `_layouts/comics.html` use the full-width `.home-col` container (up to `$main-content-max-width: 1150px`).
+  - `_layouts/home.html`, `_layouts/comics.html`, `_layouts/typewriters.html`, `_layouts/typewriter.html`, and `_layouts/typewriter-guide.html` use the full-width `.home-col` container (up to `$main-content-max-width: 1150px`).
   - `_layouts/post.html` and `_layouts/page.html` use the narrower `col-xl-8` column alongside `_includes/panel.html` (right-hand TOC column on posts).
 - **Stylesheets & Color Schemes**:
   - Entry point: `assets/css/style.scss` → `_sass/jekyll-theme-chirpy.scss` → `_sass/layout/*.scss`.
@@ -33,33 +33,63 @@ Personal blog and collection site for Erik Bruchez (`https://blog.bruchez.name`)
   - `build-speedups.rb`: Indexes relative links in O(1), skips unchanged static asset copies, and precomputes related posts in `:pre_render`. Keep new data/Markdown processing in Ruby `:pre_render` hooks rather than expensive Liquid loops or repeated Liquid `markdownify` filters.
   - `code-blocks.rb`: Adds deterministic `id="code-snippet-N"` targets, `data-lang` labels, and accessible copy buttons (`command="--copy"`) to Rouge syntax-highlighted blocks at `:post_convert` time while excluding line numbers from copied text.
   - `search-index.rb`: Precomputes `assets/js/data/search.json` in `:pre_render` across posts, collection pages, and comic book reading logs for lazy client-side search.
-  - `lightbox-images.rb` + `assets/js/lightbox3.min.js`: Automatically wraps content `<img>` tags on `post` and `page` layouts in `<a class="lightbox-trigger" data-lightbox="page-gallery">`. Opt out with `data-no-lightbox` or `.no-lightbox`. On custom layouts (such as `comics`), render `class="lightbox-trigger" data-lightbox="page-gallery"` directly on the `<a>` element (omit legacy `.img-hyperlink`).
+  - `lightbox-images.rb` + `assets/js/lightbox3.min.js`: Automatically wraps content `<img>` tags on `post`, `page`, and `typewriter-guide` layouts in `<a class="lightbox-trigger" data-lightbox="page-gallery">`. Opt out with `data-no-lightbox` or `.no-lightbox`. On custom layouts (such as `comics`), render `class="lightbox-trigger" data-lightbox="page-gallery"` directly on the `<a>` element (omit legacy `.img-hyperlink`).
   - `comics-data.rb`: Enriches `_data/comics/*.yml` at `:pre_render` time (pre-rendering Markdown, reading `.webp` dimensions to prevent CLS, computing per-year stats, and building `site.data['comics_latest_featured']`).
-  - `typewriters-data.rb`: Reconciles `_data/typewriters_twdb.yml`, `_data/typewriters_sheet.yml`, and `_data/typewriters_overrides.yml` in a high-priority `Jekyll::Generator`, computes `site.data['typewriters_stats']`, and generates individual machine detail pages at `/typewriters/<slug>/`.
+  - `typewriters-data.rb`: Reconciles `_data/typewriters_twdb.yml`, `_data/typewriters_sheet.yml`, and `_data/typewriters_overrides.yml` in a high-priority `Jekyll::Generator`, computes `site.data['typewriters_stats']`, enriches curated guide cards (`_data/typewriter_guides/*.yml`), and generates individual machine detail pages at `/typewriters/<slug>/` for both TWDB and sheet-only machines.
 
 ---
 
-## Typewriter Collection Mirror (`tools/sync-typewriters.rb`)
+## Typewriter Collection & Curated Guides (`tools/sync-typewriters.rb`)
 
-- **Data files**:
-  - `_data/typewriters_twdb.yml`: Auto-generated mirror of Erik's galleries on TWDB (`hunter_search=3614`).
-  - `_data/typewriters_sheet.yml`: Auto-generated allowlisted public fields from Google Sheets (*List of Acquisitions*). Financial columns (`Price`, `S&H / Tax`, `Total`, `Current Value`), `Loc.`, `My Score`, and `Comment` are **never** exported.
-  - `_data/typewriters_overrides.yml`: Hand-edited site-specific curation (explicit `seq` ↔ `twdb_id` links, extra public notes, related posts, featured pins, or hiding machines).
-- **Local images**: Optimized `.webp` hero photos (`<= 800px`) and typeface specimens (`<= 1000x1400`) stored in `assets/pages/typewriters/<twdb_id>/`. Full galleries remain on TWDB and are linked from each machine's detail page.
-- **Sync & Audit CLI**:
-  ```sh
-  # Incremental TWDB sync + refresh 15 most recently updated galleries
-  ruby tools/sync-typewriters.rb --twdb --refresh-recent 15
+### Sources of Truth (One Authoritative Owner per Field)
 
-  # Sync allowlisted public fields from Google Sheet
-  ruby tools/sync-typewriters.rb --sheet
+Never hand-edit the same field in multiple systems or paper over stale inventory statuses in overrides:
 
-  # Sync both and print TWDB <-> Sheet reconciliation & backlog audit
-  ruby tools/sync-typewriters.rb --all --audit
+- **TWDB (`typewriterdatabase.com`, `hunter_search=3614`)** — *Master for public photo galleries & typeface specimens*:
+  - Owns full photo sets, typeface specimen scans, `My Collection` vs. `Sightings` status, public gallery descriptions, and external Google Photos album links.
+  - Mirrored one-way into `_data/typewriters_twdb.yml` + optimized local `.webp` hero (`<= 800px`) and specimen (`<= 1000x1400`) images in `assets/pages/typewriters/<twdb_id>/` via `ruby tools/sync-typewriters.rb --twdb`. Never hand-edit `_data/typewriters_twdb.yml`.
+- **Google Sheets (*List of Acquisitions*, spreadsheet ID `1oZktJJt11kJwSZbs6g0RdsMSXqv3PIPYZiglFag5AoA`)** — *Master for inventory, specs & restoration status*:
+  - Owns `Seq.`, `Date`, **`Status`** (`To Process`, `In Progress`, `Works/Cleaned`, `Works/Restored`, `Serviced`, `Parts`, `Sold`), `Typeface`, `Weight (lbs)`, `Weight with case`, `Machine Type`, and private financials/location.
+  - Allowlisted public fields are mirrored one-way into `_data/typewriters_sheet.yml` via `ruby tools/sync-typewriters.rb --sheet`. Financial columns (`Price`, `S&H / Tax`, `Total`, `Current Value`), `Loc.`, `My Score`, and `Comment` are **never** exported. Never hand-edit `_data/typewriters_sheet.yml`.
+- **This Jekyll repository (`bruchez.name`)** — *Master for editorial narrative & curated guides*:
+  - `_data/typewriter_guides/*.yml` (`ibm.yml`, `hermes.yml`, `varityper.yml`, `accounting.yml`, `completed_restorations.yml`, `future_restorations.yml`) + `pages/typewriter-*.md` (`layout: typewriter-guide`): Curated guide ordering and narrative blurbs; specs, `/typewriters/<slug>/` links, status badges, and related-item pills (`Blog`, `Specimen`, `Before`, `Progress`, `Restored`, `TWDB`) are enriched automatically by `_plugins/typewriters-data.rb`.
+  - `_data/typewriters_overrides.yml`: Site-specific glue only — explicit `by_seq` ↔ `twdb_id` reconciliation links, `related_posts` links to `_posts/`, minor display-model cleanups, and local `hero_image` / `notes` for sheet-only machines not yet on TWDB. Do **not** override `status` here; update Google Sheets instead.
+- **Orbeon Forms**: Holds an imported copy of the collection; while Google Sheets remains the inventory master, do not maintain separate competing `Status` edits in Orbeon Forms.
 
-  # Preview (or --apply) writing matched TWDB URLs into the Google Sheet
-  ruby tools/sync-typewriters.rb --write-sheet-links
-  ```
+### Updating a Machine's Restoration Status (or Inventory Specs)
+
+When asked to change a typewriter's status (e.g. to `In Progress`, `Works/Cleaned`, or `Works/Restored`):
+
+1. **Locate the live row by `Seq.` via the `gsheets` skill CLI** (never hardcode cached `sheet_row` numbers without checking, as inserting new acquisitions shifts row numbers):
+   ```sh
+   gsheets readonly read 1oZktJJt11kJwSZbs6g0RdsMSXqv3PIPYZiglFag5AoA "'List of Acquisitions'!A1:Z500" --json
+   ```
+   Confirm the header index for `Status` (currently column `Q`) and find the live 1-based row matching the machine's `Seq.` / serial.
+2. **Write only the single `Status` cell** (or narrowest cell range via `gsheets mutate batch`) so formatting and formulas elsewhere in the sheet remain untouched:
+   ```sh
+   gsheets mutate write 1oZktJJt11kJwSZbs6g0RdsMSXqv3PIPYZiglFag5AoA "'List of Acquisitions'!Q<row>" "In Progress"
+   ```
+3. **Re-sync `_data/typewriters_sheet.yml` and run the consistency audit**:
+   ```sh
+   ruby tools/sync-typewriters.rb --sheet --audit
+   ```
+4. **Rebuild the site** (`JEKYLL_ENV=production bundle exec jekyll build --trace`) and verify the updated badge on `/typewriters/<slug>/` and any curated guides featuring the machine.
+
+### Sync & Audit CLI
+
+```sh
+# Incremental TWDB sync + refresh 15 most recently updated galleries
+ruby tools/sync-typewriters.rb --twdb --refresh-recent 15
+
+# Sync allowlisted public fields from Google Sheet
+ruby tools/sync-typewriters.rb --sheet
+
+# Sync both and print TWDB <-> Sheet reconciliation, backlog & status-consistency audit
+ruby tools/sync-typewriters.rb --all --audit
+
+# Preview (or --apply) writing matched TWDB URLs into the Google Sheet
+ruby tools/sync-typewriters.rb --write-sheet-links
+```
 
 ---
 
