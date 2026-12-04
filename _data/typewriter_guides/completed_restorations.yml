@@ -1,0 +1,107 @@
+# Curated Completed Typewriter Restorations guide (grouped into advanced and other).
+# Enriched at build time by _plugins/typewriters-data.rb against site.data.typewriters.
+
+advanced:
+  - twdb_id: 10764
+    image: /assets/pages/typewriter-completed-restorations/IMG_3871.webp
+    blurb: |-
+      Almost entirely disassembled for a conservative restoration: selected parts were replated, the typebar rest was redone, and it received a new ribbon, paper table, and platen.
+
+  - twdb_id: 11389
+    image: /assets/pages/typewriter-completed-restorations/IMG_5145.webp
+    blurb: |-
+      Needed extensive work, well worth the effort: largely disassembled, escapement wheel and mainspring replaced, wooden base repaired and refinished, and fitted with new rubber feet, a new platen, and an Oliver pencil in its holder.
+
+  - twdb_id: 15443
+    title: "1910s Yost No. 20"
+    image: /assets/pages/typewriter-completed-restorations/IMG_6298.webp
+    blurb: |-
+      Uncommon ink-pad machine that mostly needed cleaning, except for a dull front decal — reapplying shellac across the front panel brought back its shine. Its wooden base still awaits work.
+
+  - twdb_id: 12936
+    title: "1920s/1930s Remington Vertical Adder Model-121"
+    image: /assets/pages/typewriter-completed-restorations/IMG_3006.webp
+    blurb: |-
+      One of my favorite completed projects: I refinished the wooden base, recreated the disintegrated colored key legends, and polished the paint back to life.
+
+  - twdb_id: 17981
+    title: "1962 VariTyper 610 F"
+    image: /assets/pages/typewriter-completed-restorations/IMG_1172.webp
+    blurb: |-
+      Completely frozen when acquired. I disassembled and freed the mechanism, performed adjustments, replaced the power cord, sourced missing screws, and completed its font collection — now one of my treasured machines.
+
+  - twdb_id: 11390
+    title: "1956 Royal Quiet De Luxe (Teal)"
+    image: /assets/pages/typewriter-completed-restorations/IMG_6166.webp
+    blurb: |-
+      Arrived in poor, corroded condition; derusted, fitted with replacement keytops and a new platen, and its broken right platen knob was epoxied back together.
+
+  - twdb_id: 10923
+    image: /assets/pages/typewriter-completed-restorations/IMG_4090.webp
+    blurb: |-
+      Required more work than expected due to water damage on the right side. Thoroughly cleaned, body panels swapped from a standard Model D, paper guides sourced from a parts machine, and a broken carriage lever replaced after significant carriage disassembly.
+
+other:
+  - twdb_id: 11860
+    title: "1900s Fay-Sholes No. 7"
+    image: /assets/pages/typewriter-completed-restorations/IMG_9847.webp
+    blurb: |-
+      Didn't need much beyond cleaning and polishing, and turned out wonderfully — one of my rarest machines.
+
+  - twdb_id: 10911
+    title: "1909 Blickensderfer 5 (Aluminum)"
+    image: /assets/pages/typewriter-completed-restorations/IMG_3313.webp
+    blurb: |-
+      One of my luckiest finds. A semi-completed project that already has a new platen and custom 3D-printed TPU feet, though it should eventually be fully disassembled for deep cleaning.
+
+  - twdb_id: 18491
+    title: "1910s Victor 3"
+    image: /assets/pages/typewriter-completed-restorations/IMG_6670.webp
+    blurb: |-
+      Uncommon standard in good original condition; I repainted the right-hand color indicator and left its gray platen as is.
+
+  - twdb_id: 18533
+    image: /assets/pages/typewriter-completed-restorations/IMG_3095.webp
+    blurb: |-
+      Early ball-bearing-typebar Corona 3 built without a segment. I repaired a broken ribbon wheel and carriage issue, installed a new platen, and cleaned and polished it — the paper table and main decals are in pristine shape.
+
+  - twdb_id: 10884
+    title: '1942 Underwood "S"'
+    image: /assets/pages/typewriter-completed-restorations/IMG_3330.webp
+    blurb: |-
+      Humble machine bought for cheap that smelled terrible at first, now one of my favorites after thorough cleaning, polishing, a new platen, and 3D-printed TPU feet.
+
+  - twdb_id: 16690
+    image: /assets/pages/typewriter-completed-restorations/IMG_4249.webp
+    blurb: |-
+      Didn't look like much originally, yet turned out stunning after cleaning, polishing, and a new platen.
+
+  - twdb_id: 10882
+    image: /assets/pages/typewriter-completed-restorations/IMG_8458.webp
+    blurb: |-
+      Swapped a broken escapement wheel from a parts machine, replaced the internal soundproofing, cleaned and polished everything, and added 3D-printed TPU feet. Very classy bicolor keyboard and metal trim stripes.
+
+  - twdb_id: 22736
+    image: /assets/pages/typewriter-hermes/IMG_3853.webp
+    blurb: |-
+      Swiss-German QWERTZ Hermes Baby, refurbished with new red felt — one of my sharpest-looking portables.
+
+  - twdb_id: 16526
+    image: /assets/pages/typewriter-hermes/IMG_3786.webp
+    blurb: |-
+      Younger sibling of the 1949 Swiss-German QWERTZ Hermes Baby, likewise refurbished with red felt.
+
+  - twdb_id: 12406
+    image: /assets/pages/typewriter-completed-restorations/IMG_7207.webp
+    blurb: |-
+      Early Hermes Ambassador refurbished with a new platen, replacement front button, 3D-printed TPU feet, and a replacement rear panel that was missing when acquired.
+
+  - twdb_id: 13145
+    image: /assets/pages/typewriter-completed-restorations/IMG_4185.webp
+    blurb: |-
+      Thoroughly cleaned, fitted with a replacement front button from a parts machine, a new platen, paint-stick-refilled key legends, and fresh soundproofing material.
+
+  - twdb_id: 18998
+    image: /assets/pages/typewriter-hermes/IMG_7502.webp
+    blurb: |-
+      White plastic-bodied Swiss-German QWERTZ Hermes Baby that looks beautiful after refurbishing with the same red felt treatment as my earlier Babys.

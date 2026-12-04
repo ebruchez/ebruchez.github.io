@@ -17,6 +17,15 @@ module BruchezTypewriters
     'unknown'     => 'Cataloged'
   }.freeze
 
+  GUIDE_META = {
+    'hermes'                 => { 'title' => 'Hermes Typewriters',     'url' => '/pages/typewriter-collection-hermes/' },
+    'ibm'                    => { 'title' => 'IBM Typewriters',        'url' => '/pages/typewriter-collection-ibm/' },
+    'varityper'              => { 'title' => 'Varityper Collection',   'url' => '/pages/typewriter-collection-varityper/' },
+    'accounting'             => { 'title' => 'Accounting Machines',    'url' => '/pages/typewriter-collection-accounting/' },
+    'completed_restorations' => { 'title' => 'Completed Restorations', 'url' => '/pages/typewriter-collection-completed-restorations/' },
+    'future_restorations'    => { 'title' => 'Future Restorations',    'url' => '/pages/typewriter-collection-future-restorations/' }
+  }.freeze
+
   module_function
 
   # Fast pure-Ruby WebP / PNG header dimension reader (prevents CLS without external processes)
@@ -126,7 +135,7 @@ module BruchezTypewriters
     return 'sold' if s.include?('sold') || s.include?('given away')
     return 'parts' if s == 'parts'
     return 'restored' if s.include?('restored')
-    return 'working' if s.include?('works') || s.include?('serviced')
+    return 'working' if s.include?('works') || s.include?('serviced') || s.include?('clean')
     return 'in_progress' if s.include?('in progress')
     return 'to_process' if s.include?('to process') || s.include?('displayable')
 
@@ -137,7 +146,6 @@ module BruchezTypewriters
     text = raw_text.to_s.strip
     return '' if text.empty?
 
-    # Convert plain paragraphs/linebreaks cleanly through Kramdown
     if converter
       converter.convert(text)
     else
@@ -151,24 +159,31 @@ module BruchezTypewriters
     model_lc = machine['model'].to_s.downcase
 
     if brand_lc.include?('hermes') || brand_lc.include?('paillard') || brand_lc == 'ruf'
-      guides << { 'title' => 'Hermes Typewriters', 'url' => '/pages/typewriter-collection-hermes/' }
+      guides << GUIDE_META['hermes'].dup
     end
     if brand_lc.include?('ibm')
-      guides << { 'title' => 'IBM Typewriters', 'url' => '/pages/typewriter-collection-ibm/' }
+      guides << GUIDE_META['ibm'].dup
     end
     if brand_lc.include?('varityper') || brand_lc.include?('vari-typer') || brand_lc.include?('hammond')
-      guides << { 'title' => 'Varityper Collection', 'url' => '/pages/typewriter-collection-varityper/' }
+      guides << GUIDE_META['varityper'].dup
     end
     if machine['accounting'] || model_lc.include?('accounting') || model_lc.include?('bookkeeping') || model_lc.include?('adder')
-      guides << { 'title' => 'Accounting Machines', 'url' => '/pages/typewriter-collection-accounting/' }
-    end
-    if machine['status_group'] == 'restored'
-      guides << { 'title' => 'Completed Restorations', 'url' => '/pages/typewriter-collection-completed-restorations/' }
+      guides << GUIDE_META['accounting'].dup
     end
     guides
   end
 
-  def extract_links(raw_links, related_posts, site)
+  def normalize_internal_post_url(rel_path, post_by_url)
+    return rel_path if post_by_url[rel_path]
+
+    if (m = rel_path.match(%r{\A/\d{4}/\d{2}/([^/]+)\.html\z}))
+      cand = "/posts/#{m[1]}/"
+      return cand if post_by_url[cand]
+    end
+    rel_path
+  end
+
+  def extract_links(raw_links, related_posts, post_by_url)
     blog_links = []
     external_links = []
 
@@ -176,21 +191,27 @@ module BruchezTypewriters
       u = lnk['url'].to_s.strip
       next if u.empty?
 
+      raw_t = lnk['title'].to_s.strip
       if u.include?('blog.bruchez.name')
         rel_path = u.sub(%r{\Ahttps?://blog\.bruchez\.name}, '')
-        # Curated collection guide pages are already linked via thematic_guides_for
         next if rel_path.start_with?('/pages/typewriter-collection-')
 
-        blog_links << { 'title' => lnk['title'].to_s.strip, 'url' => rel_path }
+        norm_url = normalize_internal_post_url(rel_path, post_by_url)
+        post = post_by_url[norm_url]
+        disp_title = (raw_t.empty? || raw_t.casecmp('blog post').zero?) && post ? post.data['title'].to_s : raw_t
+        blog_links << { 'title' => disp_title, 'url' => norm_url } unless blog_links.any? { |b| b['url'] == norm_url }
+      elsif u.include?('typewriterdatabase.com') && raw_t.casecmp('public photo album').zero?
+        # Skip accidental cross-entry TWDB URL pasted into a photo album field
+        next
       else
-        external_links << { 'title' => lnk['title'].to_s.strip, 'url' => u }
+        external_links << { 'title' => raw_t, 'url' => u }
       end
     end
 
     Array(related_posts).each do |p_url|
       next if blog_links.any? { |b| b['url'] == p_url }
 
-      post = site.posts.docs.find { |d| d.url == p_url }
+      post = post_by_url[p_url]
       blog_links << { 'title' => post ? post.data['title'].to_s : p_url, 'url' => p_url }
     end
 
@@ -284,6 +305,7 @@ module BruchezTypewriters
     overrides_by_seq = Hash(overrides['by_seq'] || {})
 
     converter = site.find_converter_instance(Jekyll::Converters::Markdown)
+    post_by_url = site.posts.docs.each_with_object({}) { |d, h| h[d.url] = d }
     matches_by_twdb, unmatched_sheet = reconcile(twdb_list, sheet_list, overrides)
 
     machines = []
@@ -301,7 +323,7 @@ module BruchezTypewriters
       model = (ov['model'] || t['model'] || s&.dig('model')).to_s.strip
       year = (ov['year'] || t['year'] || s&.dig('year')).to_s.strip
       serial = (ov['serial'] || t['serial'] || s&.dig('serial')).to_s.strip
-      serial = '' if serial =~ /\A(\?+|todo|n\/a|tbd|unknown)\b/i
+      serial = '' if serial =~ /\A(\?+|todo|n\/a|tbd|unknown|find it)\b/i
 
       status_raw = (ov['status'] || s&.dig('status')).to_s.strip
       status_group = classify_status(status_raw, for_parts: s&.dig('for_parts') == true)
@@ -319,10 +341,9 @@ module BruchezTypewriters
 
       hero_src = ov['hero_image'] || t['hero_image']
       hero_url, hero_w, hero_h = resolve_local_image(site.source, hero_src, t['hero_width'], t['hero_height'])
-
       tf_url, tf_w, tf_h = resolve_local_image(site.source, t['typeface_image'], t['typeface_width'], t['typeface_height'])
 
-      blog_links, external_links = extract_links(t['links'], ov['related_posts'], site)
+      blog_links, external_links = extract_links(t['links'], ov['related_posts'], post_by_url)
 
       machine = {
         'id' => "twdb-#{tid}",
@@ -372,7 +393,7 @@ module BruchezTypewriters
       machines << machine
     end
 
-    # 2. Sheet-only typewriters (not yet on TWDB, now also given individual detail pages)
+    # 2. Sheet-only typewriters (not yet on TWDB, also given individual detail pages)
     unmatched_sheet.each do |s|
       seq = s['seq']
       ov = (seq ? (overrides_by_seq[seq] || overrides_by_seq[seq.to_s]) : nil) || {}
@@ -382,7 +403,7 @@ module BruchezTypewriters
       model = (ov['model'] || s['model']).to_s.strip
       year = (ov['year'] || s['year']).to_s.strip
       serial = (ov['serial'] || s['serial']).to_s.strip
-      serial = '' if serial =~ /\A(\?+|todo|n\/a|tbd|unknown)\b/i
+      serial = '' if serial =~ /\A(\?+|todo|n\/a|tbd|unknown|find it)\b/i
 
       status_raw = (ov['status'] || s['status']).to_s.strip
       status_group = classify_status(status_raw, for_parts: s['for_parts'] == true)
@@ -393,7 +414,7 @@ module BruchezTypewriters
       title = [year, brand, model].reject(&:empty?).join(' ')
 
       hero_url, hero_w, hero_h = resolve_local_image(site.source, ov['hero_image'])
-      blog_links, external_links = extract_links(ov['links'], ov['related_posts'], site)
+      blog_links, external_links = extract_links(ov['links'], ov['related_posts'], post_by_url)
 
       machine = {
         'id' => id_token,
@@ -483,11 +504,16 @@ module BruchezTypewriters
   def clean_blog_title(raw)
     raw.to_s
        .sub(/\ABlog post\s*[:"]?\s*/i, '')
-       .sub(/"\z/, '')
+       .sub(/\A"|"\z/, '')
        .strip
   end
 
-  def short_blog_label(raw_title, total_count, has_overview)
+  def short_blog_label(url, raw_title, total_count, has_overview)
+    return '3D Feet' if url.include?('3d-printing-replacement-typewriter-feet')
+    return 'Shipping Pt 2' if url.include?('typewriter-shipping-update')
+    return 'Shipping Pt 1' if url.include?('typewriter-shipping')
+    return 'Restoration' if url.include?('restoring-yost-20')
+
     cleaned = clean_blog_title(raw_title)
     return 'Blog' if total_count <= 1
 
@@ -498,17 +524,57 @@ module BruchezTypewriters
     'Blog'
   end
 
-  def short_external_label(raw_title, url)
+  def classify_external_pill(raw_title, url)
     t = raw_title.to_s.strip
-    return 'Before' if t.match?(/\bbefore\b|\binitial\b/i)
-    return 'Progress' if t.match?(/\bin progress\b|\bduring\b|\bfixing\b/i)
-    return 'Restored' if t.match?(/\brestored\b/i)
-    return 'Cleaned' if t.match?(/\bafter\b|\bclean/i)
-    return 'PCBs' if t.match?(/\bpcb/i)
-    return 'Reddit' if url.to_s.include?('reddit.com')
-    return 'Photos' if url.to_s.include?('photos.app.goo.gl') || t.match?(/photo|album|pictures|part \d+/i)
+    u = url.to_s
 
-    t.empty? ? 'Link' : t
+    if u.include?('reddit.com')
+      return ['ref', 'Reddit']
+    elsif u.include?('archive.org') && !u.include?('web.archive.org')
+      lbl = if t.match?(/catalog/i)
+              'Catalog'
+            elsif t.match?(/manual|instruction|care/i)
+              'Manual'
+            else
+              'Archive.org'
+            end
+      return ['ref', lbl]
+    elsif u.include?('antikeychop.com')
+      return ['ref', 'Antikey Chop']
+    elsif u.include?('davistypewriters')
+      return ['ref', 'Davis TW']
+    elsif u.include?('web.archive.org') || u.include?('geocities.com')
+      return ['ref', 'History']
+    elsif u.include?('mocanyc.org')
+      return ['ref', 'MOCA']
+    elsif u.include?('powerhouse.com.au')
+      return ['ref', 'Powerhouse']
+    end
+
+    lbl = if t.match?(/\bbefore\b|\binitial\b|\bfirst pictures\b/i)
+            'Before'
+          elsif t.match?(/\bpacking\b|\bshipping\b/i)
+            'Shipping'
+          elsif t.match?(/\bcover\b/i)
+            'Cover'
+          elsif t.match?(/\bpcb/i)
+            'PCBs'
+          elsif t.match?(/\bin progress\b|\bduring\b|\bfixing\b|\bsoundproofing\b|\bsticky\b/i)
+            'Progress'
+          elsif t.match?(/\brestored\b/i)
+            'Restored'
+          elsif t.match?(/\bafter\b|\bclean/i)
+            'Cleaned'
+          elsif t.match?(/\bcompanion\b/i)
+            'Companion'
+          elsif t.match?(/\bstand\b/i)
+            'On Stand'
+          elsif u.include?('photos.app.goo.gl') || u.include?('photos.google.com') || t.match?(/photo|album|pictures|part \d+/i)
+            'Photos'
+          else
+            t.empty? ? 'Link' : t
+          end
+    ['photos', lbl]
   end
 
   def disambiguate_pill_labels!(pills)
@@ -524,9 +590,221 @@ module BruchezTypewriters
     end
   end
 
+  def enrich_guide_card(entry, guide_key, by_twdb, by_seq, converter, site_source)
+    return nil unless entry.is_a?(Hash)
+
+    if entry['standalone'] == true
+      title = entry['title'].to_s.strip
+      img_url, img_w, img_h = resolve_local_image(site_source, entry['image'])
+      pills = Array(entry['extra_links']).filter_map do |lnk|
+        u = lnk['url'].to_s.strip
+        next if u.empty?
+
+        kind, default_lbl = classify_external_pill(lnk['title'].to_s, u)
+        {
+          'kind' => lnk['kind'] || kind,
+          'label' => (lnk['label'] || default_lbl).to_s.strip,
+          'url' => u,
+          'title' => (lnk['title'] || lnk['label'] || default_lbl).to_s.strip,
+          'external' => !u.start_with?('/')
+        }
+      end
+
+      return {
+        'id' => (entry['id'] || slugify(title)).to_s.strip,
+        'standalone' => true,
+        'url' => nil,
+        'title' => title,
+        'year' => entry['year'].to_s.strip,
+        'serial' => '',
+        'typeface' => '',
+        'status_group' => 'unknown',
+        'status_label' => entry['badge'].to_s.strip,
+        'on_twdb' => false,
+        'photo_count' => 0,
+        'image_url' => img_url,
+        'image_width' => img_w,
+        'image_height' => img_h,
+        'image_position' => entry['image_position'].to_s.strip,
+        'blurb_raw' => entry['blurb'].to_s.strip,
+        'blurb_html' => format_description_html(entry['blurb'], converter),
+        'pills' => pills
+      }
+    end
+
+    m = if entry['twdb_id']
+          by_twdb[entry['twdb_id'].to_i]
+        elsif entry['seq']
+          by_seq[entry['seq'].to_i]
+        end
+
+    unless m
+      Jekyll.logger.warn('TypewriterGuides:', "Unmatched entry in #{guide_key}: #{entry.inspect}")
+      return nil
+    end
+
+    # Ensure the machine's detail page links back to every curated guide that features it
+    if (gmeta = GUIDE_META[guide_key]) && m['thematic_guides'].none? { |g| g['url'] == gmeta['url'] }
+      m['thematic_guides'] << gmeta.dup
+    end
+
+    sec_specs = Array(entry['secondary_twdb'])
+    sec_machines = sec_specs.filter_map do |sp|
+      sm = by_twdb[sp['twdb_id'].to_i]
+      if sm && (gmeta = GUIDE_META[guide_key]) && sm['thematic_guides'].none? { |g| g['url'] == gmeta['url'] }
+        sm['thematic_guides'] << gmeta.dup
+      end
+      sm ? [sp, sm] : nil
+    end
+
+    title = (entry['title'] || m['title']).to_s.strip
+    img_src = entry['image'] || m['hero_url']
+    img_url, img_w, img_h = resolve_local_image(site_source, img_src, m['hero_width'], m['hero_height'])
+
+    typeface_disp = m['typeface'].to_s.strip
+    typeface_disp = '' if %w[varied n/a ??? todo].include?(typeface_disp.downcase)
+
+    link_label_overrides = entry['link_labels'].is_a?(Hash) ? entry['link_labels'] : {}
+    pills = []
+
+    # 1. Secondary /typewriters/ unit pages (e.g. Selectric unit in MT/SR or MT/SC)
+    sec_machines.each do |(sp, sm)|
+      lbl = (sp['detail_label'] || sm['model']).to_s.strip
+      pills << {
+        'kind' => 'unit',
+        'label' => "#{lbl} →",
+        'url' => sm['url'],
+        'title' => "View #{sm['title']} detail page",
+        'external' => false
+      }
+    end
+
+    # 2. Internal blog posts (deduplicated across primary + secondary units)
+    all_blogs = (Array(m['blog_links']) + sec_machines.flat_map { |(_, sm)| Array(sm['blog_links']) })
+                .uniq { |b| b['url'] }
+    non_feet_blogs = all_blogs.reject { |b| b['url'].include?('3d-printing-replacement-typewriter-feet') }
+    has_overview = non_feet_blogs.any? { |b| !clean_blog_title(b['title']).match?(/Part\s+\d+\s*\z/i) }
+    all_blogs.each do |b|
+      custom_lbl = link_label_overrides[b['url']]
+      full_title = clean_blog_title(b['title'])
+      pills << {
+        'kind' => 'blog',
+        'label' => custom_lbl || short_blog_label(b['url'], b['title'], non_feet_blogs.size, has_overview),
+        'url' => b['url'],
+        'title' => full_title.empty? ? 'Read blog post' : full_title,
+        'external' => false
+      }
+    end
+
+    # 3. Typeface specimen jump link when available
+    if m['typeface_url']
+      pills << {
+        'kind' => 'specimen',
+        'label' => 'Specimen',
+        'url' => "#{m['url']}#typeface-specimen",
+        'title' => "View typeface specimen for #{title}",
+        'external' => false
+      }
+    end
+
+    # 4. External photo albums & reference links (deduplicated across primary, secondary, and extra_links)
+    combined_ext = Array(m['external_links']) +
+                   sec_machines.flat_map { |(_, sm)| Array(sm['external_links']) } +
+                   Array(entry['extra_links'])
+    all_ext = combined_ext.uniq { |e| e['url'].to_s.strip }
+
+    photo_pills = []
+    ref_pills = []
+    all_ext.each do |ext|
+      u = ext['url'].to_s.strip
+      next if u.empty?
+
+      raw_t = ext['title'].to_s.strip
+      kind, default_lbl = classify_external_pill(raw_t, u)
+      final_kind = ext['kind'] || kind
+      lbl = link_label_overrides[u] || ext['label'] || default_lbl
+      pill = {
+        'kind' => final_kind,
+        'label' => lbl.to_s.strip,
+        'url' => u,
+        'title' => raw_t.empty? ? lbl.to_s.strip : raw_t,
+        'external' => !u.start_with?('/')
+      }
+      if final_kind == 'ref'
+        ref_pills << pill
+      else
+        photo_pills << pill
+      end
+    end
+
+    disambiguate_pill_labels!(photo_pills)
+    disambiguate_pill_labels!(ref_pills)
+
+    stage_order = {
+      'before' => 1, 'photos' => 2, 'cover' => 3, 'shipping' => 4,
+      'pcbs' => 5, 'progress' => 6, 'cleaned' => 7, 'restored' => 8,
+      'on' => 9, 'companion' => 10
+    }
+    photo_pills.sort_by!.with_index do |p, idx|
+      base = p['label'].to_s.downcase.split(/\s+|\(/).first
+      [stage_order[base] || 50, idx]
+    end
+    pills.concat(photo_pills)
+    pills.concat(ref_pills)
+
+    # 5. TWDB gallery links (primary + any secondary units)
+    if m['twdb_url']
+      base_twdb = (entry['primary_twdb_label'] || 'TWDB').to_s.strip
+      cnt = m['photo_count'].to_i
+      pills << {
+        'kind' => 'twdb',
+        'label' => cnt.positive? ? "#{base_twdb} · #{cnt}" : base_twdb,
+        'url' => m['twdb_url'],
+        'title' => "View #{m['title']} on The Typewriter Database#{cnt.positive? ? " (#{cnt} photos)" : ''}",
+        'external' => true
+      }
+    end
+    sec_machines.each do |(sp, sm)|
+      next unless sm['twdb_url']
+
+      base_twdb = (sp['twdb_label'] || "TWDB (#{sm['model']})").to_s.strip
+      cnt = sm['photo_count'].to_i
+      pills << {
+        'kind' => 'twdb',
+        'label' => cnt.positive? ? "#{base_twdb} · #{cnt}" : base_twdb,
+        'url' => sm['twdb_url'],
+        'title' => "View #{sm['title']} on The Typewriter Database#{cnt.positive? ? " (#{cnt} photos)" : ''}",
+        'external' => true
+      }
+    end
+
+    total_twdb_photos = m['photo_count'].to_i + sec_machines.sum { |(_, sm)| sm['photo_count'].to_i }
+
+    {
+      'id' => (entry['id'] || m['slug']).to_s.strip,
+      'standalone' => false,
+      'url' => m['url'],
+      'title' => title,
+      'year' => m['year'],
+      'serial' => m['serial'],
+      'typeface' => typeface_disp,
+      'status_group' => m['status_group'],
+      'status_label' => m['status_label'],
+      'on_twdb' => m['on_twdb'],
+      'photo_count' => total_twdb_photos,
+      'image_url' => img_url,
+      'image_width' => img_w,
+      'image_height' => img_h,
+      'image_position' => entry['image_position'].to_s.strip,
+      'blurb_raw' => entry['blurb'].to_s.strip,
+      'blurb_html' => format_description_html(entry['blurb'], converter),
+      'pills' => pills
+    }
+  end
+
   def enrich_guides(site, machines)
     raw_guides = site.data['typewriter_guides']
-    return {} unless raw_guides.is_a?(Hash) && !raw_guides.empty?
+    return [{}, {}] unless raw_guides.is_a?(Hash) && !raw_guides.empty?
 
     converter = site.find_converter_instance(Jekyll::Converters::Markdown)
     by_twdb = {}
@@ -537,153 +815,36 @@ module BruchezTypewriters
     end
 
     enriched = {}
-    raw_guides.each do |guide_key, items|
-      next unless items.is_a?(Array)
+    guide_stats = {}
 
-      cards = items.filter_map do |entry|
-        next unless entry.is_a?(Hash)
+    raw_guides.each do |guide_key, raw_val|
+      all_cards = []
 
-        m = if entry['twdb_id']
-              by_twdb[entry['twdb_id'].to_i]
-            elsif entry['seq']
-              by_seq[entry['seq'].to_i]
-            end
+      if raw_val.is_a?(Array)
+        cards = raw_val.filter_map { |e| enrich_guide_card(e, guide_key, by_twdb, by_seq, converter, site.source) }
+        enriched[guide_key] = cards
+        all_cards = cards
+      elsif raw_val.is_a?(Hash)
+        sec_hash = {}
+        raw_val.each do |sec_key, items|
+          next unless items.is_a?(Array)
 
-        unless m
-          Jekyll.logger.warn('TypewriterGuides:', "Unmatched entry in #{guide_key}: #{entry.inspect}")
-          next
+          cards = items.filter_map { |e| enrich_guide_card(e, guide_key, by_twdb, by_seq, converter, site.source) }
+          sec_hash[sec_key] = cards
+          all_cards.concat(cards)
         end
-
-        sec_specs = Array(entry['secondary_twdb'])
-        sec_machines = sec_specs.filter_map do |sp|
-          sm = by_twdb[sp['twdb_id'].to_i]
-          sm ? [sp, sm] : nil
-        end
-
-        title = (entry['title'] || m['title']).to_s.strip
-        img_src = entry['image'] || m['hero_url']
-        img_url, img_w, img_h = resolve_local_image(site.source, img_src, m['hero_width'], m['hero_height'])
-
-        typeface_disp = m['typeface'].to_s.strip
-        typeface_disp = '' if typeface_disp.casecmp('varied').zero?
-
-        link_label_overrides = entry['link_labels'].is_a?(Hash) ? entry['link_labels'] : {}
-        pills = []
-
-        # 1. Secondary /typewriters/ unit pages (e.g. Selectric unit in MT/SR or MT/SC)
-        sec_machines.each do |(sp, sm)|
-          lbl = (sp['detail_label'] || sm['model']).to_s.strip
-          pills << {
-            'kind' => 'unit',
-            'label' => "#{lbl} →",
-            'url' => sm['url'],
-            'title' => "View #{sm['title']} detail page",
-            'external' => false
-          }
-        end
-
-        # 2. Internal blog posts (deduplicated across primary + secondary units)
-        all_blogs = (Array(m['blog_links']) + sec_machines.flat_map { |(_, sm)| Array(sm['blog_links']) })
-                    .uniq { |b| b['url'] }
-        has_overview = all_blogs.any? { |b| !clean_blog_title(b['title']).match?(/Part\s+\d+\s*\z/i) }
-        all_blogs.each do |b|
-          custom_lbl = link_label_overrides[b['url']]
-          full_title = clean_blog_title(b['title'])
-          pills << {
-            'kind' => 'blog',
-            'label' => custom_lbl || short_blog_label(b['title'], all_blogs.size, has_overview),
-            'url' => b['url'],
-            'title' => full_title.empty? ? 'Read blog post' : full_title,
-            'external' => false
-          }
-        end
-
-        # 3. Typeface specimen jump link when available
-        if m['typeface_url']
-          pills << {
-            'kind' => 'specimen',
-            'label' => 'Specimen',
-            'url' => "#{m['url']}#typeface-specimen",
-            'title' => "View typeface specimen for #{title}",
-            'external' => false
-          }
-        end
-
-        # 4. External photo albums / reference links (deduplicated across primary + secondary)
-        all_ext = (Array(m['external_links']) + sec_machines.flat_map { |(_, sm)| Array(sm['external_links']) })
-                  .uniq { |e| e['url'] }
-        ext_pills = all_ext.map do |ext|
-          u = ext['url']
-          raw_t = ext['title'].to_s.strip
-          lbl = link_label_overrides[u] || short_external_label(raw_t, u)
-          {
-            'kind' => 'photos',
-            'label' => lbl,
-            'url' => u,
-            'title' => raw_t.empty? ? lbl : raw_t,
-            'external' => true
-          }
-        end
-        disambiguate_pill_labels!(ext_pills)
-        stage_order = { 'before' => 1, 'photos' => 2, 'pcbs' => 3, 'progress' => 4, 'cleaned' => 5, 'restored' => 6 }
-        ext_pills.sort_by!.with_index do |p, idx|
-          base = p['label'].to_s.downcase.split(/\s+|\(/).first
-          [stage_order[base] || 50, idx]
-        end
-        pills.concat(ext_pills)
-
-        # 5. TWDB gallery links (primary + any secondary units)
-        if m['twdb_url']
-          base_twdb = (entry['primary_twdb_label'] || 'TWDB').to_s.strip
-          cnt = m['photo_count'].to_i
-          pills << {
-            'kind' => 'twdb',
-            'label' => cnt.positive? ? "#{base_twdb} · #{cnt}" : base_twdb,
-            'url' => m['twdb_url'],
-            'title' => "View #{m['title']} on The Typewriter Database#{cnt.positive? ? " (#{cnt} photos)" : ''}",
-            'external' => true
-          }
-        end
-        sec_machines.each do |(sp, sm)|
-          next unless sm['twdb_url']
-
-          base_twdb = (sp['twdb_label'] || "TWDB (#{sm['model']})").to_s.strip
-          cnt = sm['photo_count'].to_i
-          pills << {
-            'kind' => 'twdb',
-            'label' => cnt.positive? ? "#{base_twdb} · #{cnt}" : base_twdb,
-            'url' => sm['twdb_url'],
-            'title' => "View #{sm['title']} on The Typewriter Database#{cnt.positive? ? " (#{cnt} photos)" : ''}",
-            'external' => true
-          }
-        end
-
-        total_twdb_photos = m['photo_count'].to_i + sec_machines.sum { |(_, sm)| sm['photo_count'].to_i }
-
-        {
-          'id' => (entry['id'] || m['slug']).to_s.strip,
-          'url' => m['url'],
-          'title' => title,
-          'year' => m['year'],
-          'serial' => m['serial'],
-          'typeface' => typeface_disp,
-          'status_group' => m['status_group'],
-          'status_label' => m['status_label'],
-          'on_twdb' => m['on_twdb'],
-          'photo_count' => total_twdb_photos,
-          'image_url' => img_url,
-          'image_width' => img_w,
-          'image_height' => img_h,
-          'blurb_raw' => entry['blurb'].to_s.strip,
-          'blurb_html' => format_description_html(entry['blurb'], converter),
-          'pills' => pills
-        }
+        enriched[guide_key] = sec_hash
       end
 
-      enriched[guide_key] = cards
+      machine_cards = all_cards.reject { |c| c['standalone'] }
+      guide_stats[guide_key] = {
+        'total_machines' => machine_cards.size,
+        'twdb_count' => machine_cards.count { |c| c['on_twdb'] },
+        'twdb_photos' => machine_cards.sum { |c| c['photo_count'].to_i }
+      }
     end
 
-    enriched
+    [enriched, guide_stats]
   end
 
   def register_incremental_dependencies(site)
@@ -744,9 +905,11 @@ module BruchezTypewriters
 
     def generate(site)
       machines, stats = BruchezTypewriters.build_all(site)
+      guides_enriched, guides_stats = BruchezTypewriters.enrich_guides(site, machines)
       site.data['typewriters'] = machines
       site.data['typewriters_stats'] = stats
-      site.data['typewriter_guides_enriched'] = BruchezTypewriters.enrich_guides(site, machines)
+      site.data['typewriter_guides_enriched'] = guides_enriched
+      site.data['typewriter_guides_stats'] = guides_stats
 
       detail_machines = machines.select { |m| m['has_detail_page'] }
       detail_machines.each_with_index do |m, idx|

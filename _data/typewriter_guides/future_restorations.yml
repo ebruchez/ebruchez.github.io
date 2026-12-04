@@ -1,0 +1,160 @@
+# Curated Future Typewriter Restorations guide (grouped by era & category).
+# Enriched at build time by _plugins/typewriters-data.rb against site.data.typewriters.
+
+c19_standard:
+  - twdb_id: 23048
+    image: /assets/pages/typewriter-future-restorations/IMG_5309.webp
+    blurb: |-
+      My oldest typewriter (serial 9497). Needs a solid restoration, and I already have most of the missing parts on hand.
+
+  - twdb_id: 14142
+    title: "Ca. 1893 Caligraph 2"
+    image: /assets/pages/typewriter-future-restorations/IMG_5423.webp
+    extra_links:
+      - label: "Progress"
+        title: "Caligraph 2 restoration in progress"
+        url: "https://photos.app.goo.gl/A3xei4eiaUT7dygv7"
+      - label: "Reddit"
+        title: "The parts from my Caligraph 2 from 1893 (Reddit)"
+        url: "https://www.reddit.com/r/typewriters/comments/1mhlwep/the_parts_from_my_caligraph_2_from_1893/"
+    blurb: |-
+      Requires a full restoration — including repainting, replating, and pinstripes — with a parts machine on hand to assist.
+
+  - twdb_id: 10880
+    title: "1890s Smith Premier 1"
+    image: /assets/pages/typewriter-future-restorations/IMG_2872.webp
+    blurb: |-
+      Should look beautiful once restored, though its paint is in challenging condition. Replacement parts are on hand.
+
+  - twdb_id: 16726
+    title: "1894–1896 Densmore 1b"
+    image: /assets/pages/typewriter-future-restorations/IMG_4342.webp
+    blurb: |-
+      Requires a full restoration including repainting and replating — the good news is that this model doesn't need pinstripes.
+
+  - twdb_id: 23778
+    image: /assets/pages/typewriter-future-restorations/IMG_9110.webp
+    blurb: |-
+      Very early Remington 7 with tabulator (presumably Gorin, serial 3397). Has a broken key and a missing rear tabulator plaque, but is otherwise in great condition.
+
+  - twdb_id: 13656
+    image: /assets/pages/typewriter-future-restorations/IMG_4435.webp
+    blurb: |-
+      In quite good condition and only needs conservative cleaning and restoration. The most expensive typewriter I have ever bought.
+
+c20_standard:
+  - twdb_id: 14823
+    title: "1907 Smith Premier 5 (Gorin Tabulator)"
+    image: /assets/pages/typewriter-future-restorations/IMG_4492.webp
+    blurb: |-
+      Features a Gorin tabulator. Has broken parts and missing carriage bearings and needs serious restoration, though it otherwise looks quite good.
+
+  - twdb_id: 13141
+    title: "1907 Remington 7 (Gorin Tabulator)"
+    image: /assets/pages/typewriter-future-restorations/IMG_1510.webp
+    blurb: |-
+      Second Remington 7 with Gorin tabulator, in great condition.
+
+  - twdb_id: 13537
+    title: "1910 Royal Standard (Model 1)"
+    image: /assets/pages/typewriter-future-restorations/IMG_3052.webp
+    blurb: |-
+      In good shape and only needs cleaning and minor restoration.
+
+  - twdb_id: 23780
+    image: /assets/pages/typewriter-future-restorations/IMG_9152.webp
+    blurb: |-
+      Early Remington 10 (serial 99001) that should look great once cleaned.
+
+  - twdb_id: 13536
+    image: /assets/pages/typewriter-future-restorations/IMG_3019.webp
+    blurb: |-
+      In good shape and only needs cleaning and minor restoration.
+
+  - twdb_id: 23779
+    image: /assets/pages/typewriter-future-restorations/IMG_9076.webp
+    blurb: |-
+      Rare Royal 8 — very few are known to survive — in good shape, needing only cleaning and minor restoration.
+
+  - twdb_id: 18598
+    title: "1910s Hammond 12"
+    image: /assets/pages/typewriter-future-restorations/IMG_4898.webp
+    blurb: |-
+      In good overall shape with a few broken parts; I already have replacements for the bell and front bar, and still need spools.
+
+  - twdb_id: 10948
+    image: /assets/pages/typewriter-future-restorations/IMG_5625.webp
+    blurb: |-
+      Beautiful double-window Royal 10 with pinstripes and apothecary keys that should look amazing once finished.
+
+  - twdb_id: 13971
+    image: /assets/pages/typewriter-future-restorations/IMG_2049.webp
+    blurb: |-
+      Rare Austrian-built machine based on the Oliver 3.
+
+  - twdb_id: 10917
+    image: /assets/pages/typewriter-future-restorations/IMG_7931.webp
+    blurb: |-
+      Second Remington 10 with plenty of potential; I have already had several parts replated for it.
+
+  - twdb_id: 11843
+    image: /assets/pages/typewriter-future-restorations/IMG_4480.webp
+    blurb: |-
+      In excellent condition with its original pencil holder (missing spool covers); likely only needs minor work.
+
+  - twdb_id: 10881
+    image: /assets/pages/typewriter-future-restorations/IMG_4440.webp
+    blurb: |-
+      In very good condition including spool covers (missing the pencil holder); likely only needs minor work.
+
+  - twdb_id: 14165
+    title: "1920s Remington Vertical Adder Model-21"
+    image: /assets/pages/typewriter-future-restorations/IMG_5592.webp
+    blurb: |-
+      Needs moderate restoration and includes two totalizers.
+
+  - twdb_id: 12494
+    title: "1920s Remington Bookkeeping Machine Model-23"
+    image: /assets/pages/typewriter-future-restorations/IMG_7771.webp
+    blurb: |-
+      Massive bookkeeping machine — one of the heaviest machines I own.
+
+  - twdb_id: 12739
+    title: "1930s Electric Varityper"
+    image: /assets/pages/typewriter-future-restorations/IMG_9971.webp
+    blurb: |-
+      Beautiful early electric Varityper with smooth black paint; shouldn't need much work beyond fixing its carriage return lever.
+
+portables:
+  - seq: 147
+    image: /assets/pages/typewriter-future-restorations/IMG_8964.webp
+    blurb: |-
+      Needs serious restoration, with a parts Blickensderfer 7 on hand to help.
+
+  - twdb_id: 18535
+    title: "1929 Underwood 4-Bank Portable (Black)"
+    image: /assets/pages/typewriter-future-restorations/IMG_4297.webp
+    blurb: |-
+      Black Underwood 4-bank portable with beautiful original black paint.
+
+  - seq: 144
+    title: "1929 Royal P (Duotone Blue)"
+    image: /assets/pages/typewriter-future-restorations/IMG_8523.webp
+    blurb: |-
+      Duotone blue Royal P that should look wonderful after cleaning and fixing the rear decal.
+
+  - twdb_id: 18594
+    title: "1931 Underwood 4-Bank Portable (Green)"
+    image: /assets/pages/typewriter-future-restorations/IMG_4851.webp
+    blurb: |-
+      Green Underwood 4-bank portable that will clean up nicely given its attractive color.
+
+  - twdb_id: 18534
+    image: /assets/pages/typewriter-future-restorations/IMG_4317.webp
+    blurb: |-
+      Already looks great — only minor cleaning should be needed.
+
+  - twdb_id: 25435
+    image: /assets/pages/typewriter-future-restorations/IMG_4563.webp
+    blurb: |-
+      This Torpedo 12 will be a stunner once cleaned and serviced.

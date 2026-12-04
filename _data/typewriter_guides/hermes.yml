@@ -1,0 +1,112 @@
+# Curated Hermes Typewriters collection guide (chronological order, 1943-1976).
+# Enriched at build time by _plugins/typewriters-data.rb against site.data.typewriters.
+
+- twdb_id: 16747
+  image: /assets/pages/typewriter-hermes/IMG_4528.webp
+  blurb: |-
+    Military green Hermes Media with Swiss-German QWERTZ keyboard that came in a metal military case. Looks great after refurbishing.
+
+- twdb_id: 16690
+  image: /assets/pages/typewriter-hermes/IMG_4211.webp
+  blurb: |-
+    Shiny black Hermes Media with Swiss-German QWERTZ keyboard that looks stunning after refurbishing. Has a new platen and types really well.
+
+- twdb_id: 12582
+  image: /assets/pages/typewriter-hermes/IMG_8911.webp
+  blurb: |-
+    Classic dark gray Hermes 2000 with black round keys and Swiss-German QWERTZ keyboard. Still needs refurbishing.
+
+- twdb_id: 22736
+  image: /assets/pages/typewriter-hermes/IMG_3853.webp
+  blurb: |-
+    Hermes Baby with Swiss-German QWERTZ keyboard, refurbished and one of my best-looking portables, in part thanks to the new red felt.
+
+- twdb_id: 12406
+  image: /assets/pages/typewriter-hermes/IMG_7212.webp
+  blurb: |-
+    Early Hermes Ambassador with US QWERTY keyboard. Refurbished with a new platen and 3D-printed TPU feet, and types quite well. The black keys look unusual, though I have seen a few Ambassadors with this key treatment.
+
+- twdb_id: 16526
+  image: /assets/pages/typewriter-hermes/IMG_3786.webp
+  blurb: |-
+    Younger sibling of the 1949 Hermes Baby with Swiss-German QWERTZ keyboard, also refurbished with the red felt treatment.
+
+- twdb_id: 12580
+  title: "1954 Ruf (Hermes 2000)"
+  image: /assets/pages/typewriter-hermes/IMG_8868.webp
+  blurb: |-
+    Ruf-branded machine similar to the Hermes 2000, equipped with special m<sup>2</sup> and m<sup>3</sup> keys and a Swiss-German QWERTZ keyboard. Still needs refurbishing.
+
+- twdb_id: 12581
+  image: /assets/pages/typewriter-hermes/media2000gray.webp
+  image_position: "center 68%"
+  blurb: |-
+    Hermes Media 2000 in gray with Swiss-German QWERTZ keyboard. Still needs refurbishing.
+
+- twdb_id: 18999
+  image: /assets/pages/typewriter-hermes/IMG_7457.webp
+  blurb: |-
+    Bought for a song in very pale green with a Swiss-German QWERTZ keyboard, and it turned out to be an amazing machine after refurbishing, complete with a new platen.
+
+- twdb_id: 12502
+  image: /assets/pages/typewriter-hermes/IMG_3376.webp
+  blurb: |-
+    Hermes Baby with Swiss-French QWERTZ keyboard, in refurbished condition.
+
+- twdb_id: 11523
+  title: '1962 Hermes 3000 ("Curvy")'
+  image: /assets/pages/typewriter-hermes/IMG_1181.webp
+  blurb: |-
+    First-generation "curvy" Hermes 3000 with Swiss-German QWERTZ keyboard, in beautiful condition.
+
+- twdb_id: 15889
+  title: '1963 Hermes 3000 ("Curvy")'
+  image: /assets/pages/typewriter-hermes/IMG_9869.webp
+  blurb: |-
+    First-generation "curvy" Hermes 3000 with US QWERTY keyboard. Repaired and cleaned — now works quite well.
+
+- twdb_id: 25436
+  title: '1964 Hermes Media 3 ("Curvy")'
+  image: /assets/pages/typewriter-hermes/IMG_4605.webp
+  blurb: |-
+    "Curvy" Media 3 with Swiss-German QWERTZ keyboard and a prominent Swiss dealer decal in front. Still needs refurbishing.
+
+- twdb_id: 22392
+  title: '1967 Hermes Media 3 ("Boxy")'
+  image: /assets/pages/typewriter-hermes/IMG_2198.webp
+  blurb: |-
+    Second-generation "boxy" Media 3 with Swiss-German QWERTZ keyboard. Still needs refurbishing.
+
+- twdb_id: 25437
+  title: '1967 Hermes 3000 ("Boxy")'
+  image: /assets/pages/typewriter-hermes/IMG_4585.webp
+  blurb: |-
+    Second-generation "boxy" Hermes 3000 with Swiss-German QWERTZ keyboard. Still needs refurbishing.
+
+- twdb_id: 15442
+  title: '1970 Hermes 3000 ("Boxy")'
+  image: /assets/pages/typewriter-hermes/IMG_8208.webp
+  blurb: |-
+    Beautiful "boxy" Hermes 3000 with US QWERTY keyboard — one of my favorite typers, printing crisply on the page.
+
+- twdb_id: 18998
+  image: /assets/pages/typewriter-hermes/IMG_7502.webp
+  blurb: |-
+    White plastic-bodied Hermes Baby with Swiss-German QWERTZ keyboard. Not as sturdy as the earlier metal-bodied models, yet still beautiful after refurbishing with the red felt treatment.
+
+- twdb_id: 18597
+  title: "1973 Hermes 3000 (3rd Generation)"
+  image: /assets/pages/typewriter-hermes/IMG_1984.webp
+  blurb: |-
+    Plastic-bodied third-generation Hermes 3000 with Swiss-German QWERTZ keyboard that looks and types beautifully after reconditioning. You might think these later machines are poor cousins of the earlier 3000, but I love this one.
+
+- twdb_id: 15300
+  image: /assets/pages/typewriter-hermes/IMG_7886.webp
+  blurb: |-
+    Very late Hermes Ambassador with Swiss-German QWERTZ keyboard that arrived in its original military crate. Cosmetically great, though the basket is currently frozen.
+
+- twdb_id: 13694
+  title: "1976? Hermes 808"
+  image: /assets/pages/typewriter-hermes/IMG_4241.webp
+  blurb: |-
+    Uncommon Hermes 808 electric single-element typewriter (similar in principle to the IBM Selectric) with US QWERTY keyboard. Needs fixing and refurbishing.

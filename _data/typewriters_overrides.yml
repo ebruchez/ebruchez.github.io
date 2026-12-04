@@ -9,22 +9,107 @@ by_twdb_id:
   25546:
     model: "Selectric I/O Model 73"
 
+  # Machines featured in "3D Printing Replacement Typewriter Feet in TPU"
+  10857:
+    related_posts:
+      - /posts/3d-printing-replacement-typewriter-feet-in-tpu/
+  10882:
+    related_posts:
+      - /posts/3d-printing-replacement-typewriter-feet-in-tpu/
+  10884:
+    related_posts:
+      - /posts/3d-printing-replacement-typewriter-feet-in-tpu/
+  10911:
+    related_posts:
+      - /posts/3d-printing-replacement-typewriter-feet-in-tpu/
+  12406:
+    related_posts:
+      - /posts/3d-printing-replacement-typewriter-feet-in-tpu/
+  13141:
+    related_posts:
+      - /posts/3d-printing-replacement-typewriter-feet-in-tpu/
+  13536:
+    related_posts:
+      - /posts/3d-printing-replacement-typewriter-feet-in-tpu/
+  13537:
+    related_posts:
+      - /posts/3d-printing-replacement-typewriter-feet-in-tpu/
+  13656:
+    related_posts:
+      - /posts/3d-printing-replacement-typewriter-feet-in-tpu/
+  13971:
+    related_posts:
+      - /posts/3d-printing-replacement-typewriter-feet-in-tpu/
+  14165:
+    related_posts:
+      - /posts/3d-printing-replacement-typewriter-feet-in-tpu/
+  14823:
+    related_posts:
+      - /posts/3d-printing-replacement-typewriter-feet-in-tpu/
+  15325:
+    related_posts:
+      - /posts/3d-printing-replacement-typewriter-feet-in-tpu/
+  16726:
+    related_posts:
+      - /posts/3d-printing-replacement-typewriter-feet-in-tpu/
+  18999:
+    related_posts:
+      - /posts/3d-printing-replacement-typewriter-feet-in-tpu/
+  22278:
+    related_posts:
+      - /posts/3d-printing-replacement-typewriter-feet-in-tpu/
+  22391:
+    related_posts:
+      - /posts/3d-printing-replacement-typewriter-feet-in-tpu/
+  23048:
+    related_posts:
+      - /posts/3d-printing-replacement-typewriter-feet-in-tpu/
+  27139:
+    related_posts:
+      - /posts/3d-printing-replacement-typewriter-feet-in-tpu/
+
 by_seq:
   # Explicit Sheet <-> TWDB reconciliation links
+  32:
+    twdb_id: 22277
   40:
     twdb_id: 13693
+  59:
+    twdb_id: 12293
+  65:
+    twdb_id: 12336
+  78:
+    twdb_id: 12889
+  91:
+    twdb_id: 13535
+  97:
+    twdb_id: 13656
   142:
     twdb_id: 15555
+  143:
+    twdb_id: 15675
+  153:
+    twdb_id: 25436
+  154:
+    twdb_id: 16190
+  177:
+    twdb_id: 18538
+  189:
+    twdb_id: 19185
   195:
     twdb_id: 20011
   258:
     twdb_id: 27735
 
-  # Sheet-only IBM machines with local collection photos & public notes
+  # Sheet-only machines featured on curated guides (with local photos & public notes)
   53:
     hero_image: /assets/pages/typewriter-ibm/IMG_0296.webp
     notes: |-
       IBM Model C Executive with a wide 16-inch carriage. Needs refurbishing.
+  68:
+    hero_image: /assets/pages/typewriter-future-restorations/IMG_7133.webp
+    notes: |-
+      Remington 30 featuring a 10-key decimal tabulator and a palm tabulator.
   75:
     model: "Model D Executive"
     hero_image: /assets/pages/typewriter-ibm/IMG_0265.webp
@@ -50,3 +135,11 @@ by_seq:
     hero_image: /assets/pages/typewriter-ibm/IMG_0263.webp
     notes: |-
       IBM Model D Executive with a 12-inch carriage and the Doric typeface. Needs refurbishing.
+  144:
+    hero_image: /assets/pages/typewriter-future-restorations/IMG_8523.webp
+    notes: |-
+      Duotone blue Royal P portable. Should look wonderful after cleaning and fixing the back decal.
+  147:
+    hero_image: /assets/pages/typewriter-future-restorations/IMG_8964.webp
+    notes: |-
+      Blickensderfer 7 needing serious restoration, with a 1910 Blickensderfer 7 parts machine on hand to help.

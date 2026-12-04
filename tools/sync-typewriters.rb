@@ -712,6 +712,38 @@ def print_audit
     puts "\n--- Sheet-only typewriters by TWDB flag ---"
     by_flag.sort_by { |_, arr| -arr.size }.each { |flag, arr| puts "  #{flag}: #{arr.size}" }
   end
+
+  # Status consistency check between Completed Restorations / TWDB links and Sheet Status
+  by_twdb_match = {}
+  res[:matches].each_value { |m| by_twdb_match[m[:twdb]['twdb_id'].to_i] = m }
+
+  comp_path = File.join(ROOT, '_data', 'typewriter_guides', 'completed_restorations.yml')
+  completed_ids = {}
+  if File.exist?(comp_path)
+    comp_data = load_yaml_hash(comp_path)
+    comp_data.each_value do |arr|
+      Array(arr).each { |e| completed_ids[e['twdb_id'].to_i] = true if e.is_a?(Hash) && e['twdb_id'] }
+    end
+  end
+
+  status_warnings = []
+  by_twdb_match.each do |tid, m|
+    st = m[:sheet]['status'].to_s.strip
+    next unless st.empty? || st.casecmp('to process').zero?
+
+    has_restored_link = Array(m[:twdb]['links']).any? { |l| l['title'].to_s.match?(/\brestored\b/i) }
+    if completed_ids[tid] || has_restored_link
+      reason = completed_ids[tid] ? 'in completed_restorations.yml' : 'has "Restored" photo link on TWDB'
+      status_warnings << "  Row #{m[:sheet]['sheet_row']} (Seq #{m[:sheet]['seq']}, TWDB ##{tid}): #{m[:twdb]['year']} #{m[:twdb]['brand']} #{m[:twdb]['model']} => Sheet Status=#{st.inspect} (#{reason})"
+    end
+  end
+
+  if status_warnings.any?
+    puts "\n--- Potential stale Sheet Status warnings (#{status_warnings.size}) ---"
+    status_warnings.each { |w| puts w }
+  else
+    puts "\nStatus consistency check: OK (no 'To Process' conflicts with Completed Restorations or TWDB Restored links)."
+  end
 end
 
 def col_letter(zero_idx)

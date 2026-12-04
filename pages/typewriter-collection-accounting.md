@@ -1,14 +1,22 @@
 ---
-layout: page
+layout: typewriter-guide
 title: "Typewriter Collection: Accounting Machines"
+guide_id: accounting
+year_span: "1896–1941"
+catalog_filter_url: "/typewriters/"
+catalog_filter_label: "Browse Full Catalog"
+dynamic_title: true
+breadcrumb:
+  - label: Home
+    url: /
+  - label: Typewriters
+    url: /typewriters/
 comments: true
 ---
 
-# Typewriter Collection: Accounting Machines
-
 *This page describes part of the Bruchez typewriter collection.*
 
-This page lists typewriters which are enhanced for numerical work. It took a while for typewriters to get a *tabulator* — a mechanism to quickly move the carriage to one or more specific columns on the page. But once that happened, basic tabulators became very popular and even a default feature on most machines.
+This page lists typewriters which are enhanced for numerical work. It took a while for typewriters to get a *tabulator* — a mechanism to quickly move the carriage to one or more specific columns on the page. But once that happened, basic tabulators became very popular and even a default feature on most machines.
 
 Tabulators evolved further to be useful for accounting and bookkeeping, specifically in the form of the *decimal tabulator*, which allows aligning numbers on their decimal point. The first instance of this type which I am aware of, and which is fairly well-known among typewriter collectors, is the *Gorin tabulator*, patented in 1896.
 
@@ -26,68 +34,14 @@ Besides Wahl/Remington, other companies made bookkeeping machines, like Underwoo
 
 As of April 2026, I count 11 machines with a decimal tabulator in my collection:
 
-- Three of them have the Gorin Tabulator (the earliest machine, from 1896, missing the "Gorin" label)
+- Three of them have the Gorin Tabulator (the earliest machine, from 1896, missing the "Gorin" label).
 - Five of them have the Wahl mechanism.
 
 Some of these machines are in good condition and only need a quick cleaning, while others require a full restoration. Some of them are quite rare, while others are more common. One of them, the Model-121, is fully restored.
 
-I am not showing here later machines like the IBM Memory Typewriter which include a decimal tabulator feature as well.
+I am not showing here later machines like the [IBM Memory Typewriter](/typewriters/1974-ibm-memory-typewriter-15426/) which include a decimal tabulator feature as well.
 
-<div class="tw-table">
-
-<figure>
-    <img src="/assets/pages/typewriter-future-restorations/IMG_9110.webp"/>
-    <figcaption>1896 - This is a very early Remington 7 with tabulator (presumably Gorin) with serial 3397. It has a broken key and a missing tabulator plaque in the back, but otherwise is in great condition.</figcaption>
-</figure>
-<figure>
-    <img src="/assets/pages/typewriter-future-restorations/IMG_4492.webp"/>
-    <figcaption>1907 - This Smith Premier 5 features a Gorin tabulator. It has broken parts, missing carriage bearings, and needs serious restoration, but otherwise looks quite good.</figcaption>
-</figure>
-<figure>
-    <img src="/assets/pages/typewriter-future-restorations/IMG_1510.webp"/>
-    <figcaption>1907 - This second Remington 7 with Gorin tabulator is in good condition but needs some in-depth cleaning.</figcaption>
-</figure>
-<figure>
-    <img src="/assets/pages/typewriter-future-restorations/IMG_5592.webp"/>
-    <figcaption>1920s - This Remington Vertical Adder Model-21 needs moderate restoration. It includes two totalizers.</figcaption>
-</figure>
-<figure>
-    <img src="/assets/pages/typewriter-future-restorations/IMG_1561.webp"/>
-    <figcaption>1920s - This second Remington Vertical Adder Model-21 needs restoration. It didn't come with totalizers and is missing its paper table, but it features an electric carriage return like my Model-23.</figcaption>
-</figure>
-<figure>
-    <img src="/assets/pages/typewriter-future-restorations/IMG_7771.webp"/>
-    <figcaption>1920s - This massive Remington Bookkeeping Machine Model-23 is one of the heaviest machines I own. I have since obtained spare totalizers from a parts Model-23. It features an electric carriage return.</figcaption>
-</figure>
-<figure>
-    <img src="/assets/pages/typewriter-future-restorations/IMG_8487.webp"/>
-    <figcaption>1920s - I obtained this second Remington Bookkeeping Machine Model-23 for parts, essentially for its 6 totalizers.</figcaption>
-</figure>
-<figure>
-    <img src="/assets/pages/typewriter-future-restorations/IMG_9981.webp"/>
-    <figcaption>1920s - This  Underwood bookkeeping machine, or the remnants of it, is very rare. It is missing its carriage.</figcaption>
-</figure>
-<figure>
-    <img src="/assets/pages/typewriter-completed-restorations/IMG_3006.webp"/>
-    <figcaption>1930s - This Remington Model-121 is one of my favorite completed projects. The machine needed significant work (at my level of skill), but turned out beautiful. I refinished the wooden base, recreated the colored key legends, which had disintegrated. The machine's paint turned out beautiful once polished.
-    <br/>
-    <a href="https://photos.app.goo.gl/QfYYWSdk8cfJqmEF9">During</a>
-    |
-    <a href="https://photos.app.goo.gl/A22Ps5Yjpj3kMwxT9">After</a>
-    |
-    <a href="https://typewriterdatabase.com/192x-remington-vertical-adder-model121.12936.typewriter">TWDB</a>
-    </figcaption>
-</figure>
-<figure>
-    <img src="/assets/pages/typewriter-future-restorations/IMG_7133.webp"/>
-    <figcaption>1934 - This Remington 30 features a 10-key decimal tabulator and a palm tabulator.</figcaption>
-</figure>
-<figure>
-    <img src="/assets/pages/typewriter-future-restorations/IMG_1615.webp"/>
-    <figcaption>1941 - This Remington 20 features a 10-key decimal tabulator. It came partially disassembled.</figcaption>
-</figure>
-
-</div>
+{% include typewriter-guide-cards.html guide="accounting" %}
 
 ## Totalizers
 
@@ -95,7 +49,7 @@ Totalizers are the mechanical counters that Wahl accounting and bookkeeping mach
 
 ![Totalizer types and prices from a ca. 1928 brochure](/assets/pages/typewriter-accounting/totalizer-prices.webp){:standalone width="75%"}
 
-I am lucky that some of my machines came with totalizers - but some didn't (based on pictures and sales online, this seems to be a common issue). In 2019, I bought 2 totalizers from a third party, and in 2022, I bought a parts Model-23, which came with 6 totalizers. These were in poor cosmetic condition, but they are entirely restorable. In particular, the machine came with a row totalizer, which so far is the only one I have in my collection.
+I am lucky that some of my machines came with totalizers — though some didn't (based on pictures and sales online, this seems to be a common issue). In 2019, I bought 2 totalizers from a third party, and in 2022, I bought a parts Model-23, which came with 6 totalizers. These were in poor cosmetic condition, but they are entirely restorable. In particular, the machine came with a row totalizer, which so far is the only one I have in my collection.
 
 <figure>
     <img src="/assets/pages/typewriter-future-restorations/IMG_8500.webp"/>
@@ -114,7 +68,9 @@ I am lucky that some of my machines came with totalizers - but some didn't (base
 
 ## See also
 
+- [Full Typewriter Collection Catalog](/typewriters/)
 - [Typewriter collection on TWDB](https://typewriterdatabase.com/typewriters.php?hunter_search=3614&collection_search=My+Collection)
+- [Typewriter Collection: Completed Restorations](/pages/typewriter-collection-completed-restorations/)
 - [Typewriter Collection: Future Restorations](/pages/typewriter-collection-future-restorations/)
 - [Typewriter collection: Hermes Typewriters](/pages/typewriter-collection-hermes/)
 - [Typewriter collection: IBM Typewriters](/pages/typewriter-collection-ibm/)

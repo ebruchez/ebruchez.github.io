@@ -224,7 +224,7 @@
   serial: '62052'
   typeface: varied
   machine_type: special
-  status: To Process
+  status: In Progress
   twdb_flag: 'Yes'
 - sheet_row: 68
   seq: 211
@@ -314,7 +314,7 @@
   decade: '1970'
   typeface: varied
   machine_type: special
-  status: To Process
+  status: In Progress
   twdb_flag: 'Yes'
   weight_lbs: '59.2'
 - sheet_row: 86
@@ -377,7 +377,7 @@
   serial: '613530'
   typeface: varied
   machine_type: special
-  status: To Process
+  status: Works/Restored
   twdb_flag: 'Yes'
   weight_lbs: '45.2'
 - sheet_row: 94
@@ -648,7 +648,7 @@
   decade: '1950'
   serial: '2208339'
   machine_type: portable manual
-  status: To Process
+  status: Works/Restored
   twdb_flag: 'Yes'
 - sheet_row: 117
   seq: 163
@@ -755,7 +755,7 @@
   decade: '1950'
   serial: '5195044'
   machine_type: ultraportable manual
-  status: To Process
+  status: Works/Restored
   twdb_flag: 'Yes'
 - sheet_row: 126
   seq: 154
@@ -920,7 +920,7 @@
   decade: '1910'
   serial: KM00370
   machine_type: standard manual
-  status: To Process
+  status: Works/Restored
   twdb_flag: 'Yes'
   weight_with_case_lbs: weigh with big scale
 - sheet_row: 140
@@ -933,7 +933,7 @@
   decade: '1970'
   serial: 28-0105518
   machine_type: special
-  status: To Process
+  status: In Progress
   twdb_flag: 'Yes'
   weight_lbs: '57.80'
 - sheet_row: 141
@@ -973,7 +973,7 @@
   serial: '7019471'
   typeface: Pica (S 6)
   machine_type: portable manual
-  status: In Progress
+  status: Works/Cleaned
   twdb_flag: 'Yes'
 - sheet_row: 144
   seq: 136
@@ -1291,7 +1291,7 @@
   decade: '1940'
   serial: '452640'
   machine_type: portable manual
-  status: To Process
+  status: Works/Restored
   twdb_flag: 'Yes'
   weight_with_case_lbs: TODO
 - sheet_row: 169
@@ -2239,7 +2239,7 @@
   decade: '1940'
   serial: '406622'
   machine_type: portable manual
-  status: To Process
+  status: Works/Restored
   twdb_flag: 'Yes'
   weight_with_case_lbs: '17'
 - sheet_row: 246
@@ -2358,7 +2358,7 @@
   decade: '1900'
   serial: '141148'
   machine_type: portable manual
-  status: Displayable/Needs Work
+  status: In Progress
   twdb_flag: 'Yes'
   weight_lbs: '5.00'
 - sheet_row: 256

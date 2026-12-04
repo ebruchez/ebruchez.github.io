@@ -1,9 +1,9 @@
 ---
 layout: default
-# Wide curated guide layout for thematic typewriter collections (e.g. IBM)
+# Wide curated guide layout for thematic typewriter collections
 ---
 
-{% assign guide_cards = site.data.typewriter_guides_enriched[page.guide_id] %}
+{% assign gstats = site.data.typewriter_guides_stats[page.guide_id] %}
 
 <div class="row">
   <div class="col-12 col-lg-11 col-xl-12 home-col">
@@ -19,26 +19,20 @@ layout: default
           {% endif %}
         </div>
 
-        {% if guide_cards and guide_cards.size > 0 %}
-          {% assign twdb_count = 0 %}
-          {% assign twdb_photos = 0 %}
-          {% for c in guide_cards %}
-            {% if c.on_twdb %}{% assign twdb_count = twdb_count | plus: 1 %}{% endif %}
-            {% assign twdb_photos = twdb_photos | plus: c.photo_count %}
-          {% endfor %}
+        {% if gstats and gstats.total_machines > 0 %}
           <p class="tw-page__summary text-muted mb-0">
-            <span><strong>{{ guide_cards.size }}</strong> machines featured</span>
+            <span><strong>{{ gstats.total_machines }}</strong> machines featured</span>
             {% if page.year_span %}
               <span class="tw-summary-sep" aria-hidden="true">·</span>
               <span><strong>{{ page.year_span }}</strong></span>
             {% endif %}
-            {% if twdb_count > 0 %}
+            {% if gstats.twdb_count > 0 %}
               <span class="tw-summary-sep" aria-hidden="true">·</span>
-              <span><strong>{{ twdb_count }}</strong> with TWDB galleries</span>
+              <span><strong>{{ gstats.twdb_count }}</strong> with TWDB galleries</span>
             {% endif %}
-            {% if twdb_photos > 0 %}
+            {% if gstats.twdb_photos > 0 %}
               <span class="tw-summary-sep" aria-hidden="true">·</span>
-              <span><strong>{{ twdb_photos }}</strong> photos on TWDB</span>
+              <span><strong>{{ gstats.twdb_photos }}</strong> photos on TWDB</span>
             {% endif %}
           </p>
         {% endif %}

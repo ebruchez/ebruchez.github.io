@@ -1,0 +1,68 @@
+# Curated Accounting & Bookkeeping Typewriters guide (chronological order, 1896-1941).
+# Enriched at build time by _plugins/typewriters-data.rb against site.data.typewriters.
+
+- twdb_id: 23778
+  title: "1896 Remington 7 (Tabulator)"
+  image: /assets/pages/typewriter-future-restorations/IMG_9110.webp
+  blurb: |-
+    Very early Remington 7 equipped with a tabulator (presumably Gorin). Has a broken key and a missing rear tabulator plaque, but is otherwise in great condition.
+
+- twdb_id: 14823
+  title: "1907 Smith Premier 5 (Gorin Tabulator)"
+  image: /assets/pages/typewriter-future-restorations/IMG_4492.webp
+  blurb: |-
+    Features a Gorin decimal tabulator. Has broken parts and missing carriage bearings and will need serious restoration, though it looks quite good overall.
+
+- twdb_id: 13141
+  title: "1907 Remington 7 (Gorin Tabulator)"
+  image: /assets/pages/typewriter-future-restorations/IMG_1510.webp
+  blurb: |-
+    Second Remington 7 equipped with a Gorin tabulator; in good condition and mainly needs in-depth cleaning.
+
+- twdb_id: 14165
+  title: "1920s Remington Vertical Adder Model-21"
+  image: /assets/pages/typewriter-future-restorations/IMG_5592.webp
+  blurb: |-
+    Wahl-mechanism accounting typewriter complete with two totalizers. Needs moderate restoration.
+
+- twdb_id: 27141
+  title: "1920s Remington Vertical Adder Model-21 (Electric Return)"
+  image: /assets/pages/typewriter-future-restorations/IMG_1561.webp
+  blurb: |-
+    Second Vertical Adder Model-21. Arrived without totalizers and is missing its paper table, but features an electric carriage return like my Model-23.
+
+- twdb_id: 12494
+  title: "1920s Remington Bookkeeping Machine Model-23"
+  image: /assets/pages/typewriter-future-restorations/IMG_7771.webp
+  blurb: |-
+    Massive Wahl bookkeeping machine with electric carriage return — one of the heaviest machines I own. Spare totalizers have been sourced from a parts Model-23.
+
+- twdb_id: 19185
+  title: "1920s Remington Bookkeeping Machine Model-23 (Parts)"
+  image: /assets/pages/typewriter-future-restorations/IMG_8487.webp
+  blurb: |-
+    Second Model-23 acquired for parts, primarily for its rack of six restorable totalizers (including a row totalizer).
+
+- twdb_id: 21640
+  title: "1920s Underwood Bookkeeping Machine"
+  image: /assets/pages/typewriter-future-restorations/IMG_9981.webp
+  blurb: |-
+    Remnants of an extremely rare Underwood bookkeeping machine (missing its carriage).
+
+- twdb_id: 12936
+  title: "1920s/1930s Remington Vertical Adder Model-121"
+  image: /assets/pages/typewriter-completed-restorations/IMG_3006.webp
+  blurb: |-
+    One of my favorite completed restoration projects: I refinished the wooden base, recreated the disintegrated colored key legends, and polished the original paint back to a deep shine.
+
+- seq: 68
+  title: "1934 Remington 30 (Decimal Tabulator)"
+  image: /assets/pages/typewriter-future-restorations/IMG_7133.webp
+  blurb: |-
+    Features both a 10-key decimal tabulator and a palm tabulator.
+
+- twdb_id: 27142
+  title: "1941 Remington 20 (Decimal Tabulator)"
+  image: /assets/pages/typewriter-future-restorations/IMG_1615.webp
+  blurb: |-
+    Equipped with a 10-key decimal tabulator; arrived partially disassembled.

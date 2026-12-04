@@ -806,6 +806,7 @@ html[mode="dark"] .tw-badge {
 .tw-guide-card__media {
   position: relative;
   display: block;
+  flex-shrink: 0;
   aspect-ratio: 4 / 3;
   background-color: var(--tb-odd-bg);
   overflow: clip;
@@ -814,7 +815,8 @@ html[mode="dark"] .tw-badge {
 
   img {
     inline-size: 100%;
-    block-size: 100%;
+    block-size: auto;
+    aspect-ratio: 4 / 3;
     object-fit: cover;
     display: block;
     margin: 0 !important;
@@ -994,5 +996,29 @@ a.tw-action-pill {
   &--twdb {
     color: var(--text-muted-color);
     font-variant-numeric: tabular-nums;
+  }
+}
+
+.tw-guide-content {
+  > figure,
+  > p:has(> a.lightbox-trigger),
+  > p:has(> img) {
+    max-inline-size: 46rem;
+    margin-inline: auto;
+  }
+
+  > figure {
+    margin-block: 1.25rem;
+    text-align: center;
+
+    img {
+      border-radius: 8px;
+    }
+
+    figcaption {
+      margin-block-start: 0.45rem;
+      font-size: 0.88rem;
+      color: var(--text-muted-color);
+    }
   }
 }

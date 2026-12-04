@@ -158,7 +158,12 @@ module BruchezSearchIndex
       elsif page.data['layout'] == 'typewriter-guide'
         label = 'Collection'
         gid = page.data['guide_id'].to_s
-        cards = Array(site.data.dig('typewriter_guides_enriched', gid))
+        raw_g = site.data.dig('typewriter_guides_enriched', gid)
+        cards = if raw_g.is_a?(Hash)
+                  raw_g.values.flatten(1)
+                else
+                  Array(raw_g)
+                end
         extra = cards.map { |c| "#{c['title']} #{c['blurb_raw']}" }.join(' · ')
         body = "#{text} #{extra}".strip
       elsif page.data['layout'] == 'typewriters'
