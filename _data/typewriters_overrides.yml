@@ -2,20 +2,51 @@
 #
 # Use this file for site-specific overrides without modifying auto-generated
 # _data/typewriters_twdb.yml or _data/typewriters_sheet.yml.
-#
-# Example:
-# by_twdb_id:
-#   25557:
-#     featured: true
-#     notes: |-
-#       Optional extra public notes shown on the detail page.
-#     related_posts:
-#       - /posts/restoring-ibm-electronic-selectric-composer-1/
-#
-# by_seq:
-#   258:
-#     twdb_id: 25557
-#     hidden: false
 
-by_twdb_id: {}
-by_seq: {}
+by_twdb_id:
+  17985:
+    model: "Mag Card/A"
+  25546:
+    model: "Selectric I/O Model 73"
+
+by_seq:
+  # Explicit Sheet <-> TWDB reconciliation links
+  40:
+    twdb_id: 13693
+  142:
+    twdb_id: 15555
+  195:
+    twdb_id: 20011
+  258:
+    twdb_id: 27735
+
+  # Sheet-only IBM machines with local collection photos & public notes
+  53:
+    hero_image: /assets/pages/typewriter-ibm/IMG_0296.webp
+    notes: |-
+      IBM Model C Executive with a wide 16-inch carriage. Needs refurbishing.
+  75:
+    model: "Model D Executive"
+    hero_image: /assets/pages/typewriter-ibm/IMG_0265.webp
+    notes: |-
+      IBM Model D Executive (Model 421) with a 12-inch carriage and the Testimonial typeface. Needs refurbishing.
+  87:
+    hero_image: /assets/pages/typewriter-ibm/IMG_0311.webp
+    notes: |-
+      Green IBM Model B Executive. Needs refurbishing and paint cleaning.
+  105:
+    hero_image: /assets/pages/typewriter-ibm/IMG_0310.webp
+    notes: |-
+      Beige IBM Model A Executive. Needs refurbishing.
+  106:
+    hero_image: /assets/pages/typewriter-ibm/IMG_0295.webp
+    notes: |-
+      IBM Model C Executive with a 12-inch carriage. Needs refurbishing.
+  107:
+    hero_image: /assets/pages/typewriter-ibm/IMG_0294.webp
+    notes: |-
+      IBM Model C with a wide 16-inch carriage. Needs refurbishing.
+  126:
+    hero_image: /assets/pages/typewriter-ibm/IMG_0263.webp
+    notes: |-
+      IBM Model D Executive with a 12-inch carriage and the Doric typeface. Needs refurbishing.

@@ -1,0 +1,87 @@
+{% assign guide_key = include.guide | default: page.guide_id %}
+{% assign cards = site.data.typewriter_guides_enriched[guide_key] %}
+{% if cards and cards.size > 0 %}
+<div class="tw-guide-grid-wrap">
+  <div class="tw-guide-grid">
+    {% for item in cards %}
+      {% assign load_attr = 'lazy' %}
+      {% if forloop.index <= 4 %}{% assign load_attr = 'eager' %}{% endif %}
+      <article id="{{ item.id }}" class="tw-guide-card">
+        {% if item.image_url %}
+        <a href="{{ item.url | relative_url }}" class="tw-guide-card__media" tabindex="-1" aria-hidden="true">
+          <img
+            src="{{ item.image_url | relative_url }}"
+            alt=""
+            {% if item.image_width %}width="{{ item.image_width }}"{% endif %}
+            {% if item.image_height %}height="{{ item.image_height }}"{% endif %}
+            loading="{{ load_attr }}"
+            {% if forloop.index <= 2 %}fetchpriority="high"{% endif %}
+            decoding="async"
+          >
+          {% if item.photo_count > 0 %}
+          <span class="tw-guide-card__photo-count" title="{{ item.photo_count }} photos on TWDB">
+            <i class="far fa-images" aria-hidden="true"></i> {{ item.photo_count }}
+          </span>
+          {% endif %}
+        </a>
+        {% endif %}
+
+        <header class="tw-guide-card__header">
+          <div class="tw-guide-card__title-row">
+            <h3 class="tw-guide-card__title">
+              <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+            </h3>
+            {% if item.status_group and item.status_group != 'unknown' %}
+              <span class="tw-badge tw-badge--{{ item.status_group }}">{{ item.status_label }}</span>
+            {% endif %}
+          </div>
+
+          {% if item.serial != '' or item.typeface != '' or item.on_twdb == false %}
+          <div class="tw-guide-card__meta">
+            {% if item.serial != '' %}
+              <span class="tw-guide-meta-item">Serial <code>{{ item.serial }}</code></span>
+            {% endif %}
+            {% if item.typeface != '' %}
+              <span class="tw-guide-meta-item"><i class="fas fa-font fa-xs" aria-hidden="true"></i> {{ item.typeface }}</span>
+            {% endif %}
+            {% unless item.on_twdb %}
+              <span class="tw-guide-meta-item tw-guide-meta-item--muted">Not yet on TWDB</span>
+            {% endunless %}
+          </div>
+          {% endif %}
+        </header>
+
+        {% if item.blurb_html != '' %}
+        <div class="tw-guide-card__blurb">
+          {{ item.blurb_html }}
+        </div>
+        {% endif %}
+
+        <footer class="tw-guide-card__footer">
+          <a href="{{ item.url | relative_url }}" class="tw-action-pill tw-action-pill--primary">
+            <span>Details<span class="sr-only"> for {{ item.title }}</span></span>
+            <span aria-hidden="true">→</span>
+          </a>
+          {% for pill in item.pills %}
+            <a
+              href="{% if pill.external %}{{ pill.url }}{% else %}{{ pill.url | relative_url }}{% endif %}"
+              class="tw-action-pill tw-action-pill--{{ pill.kind }}"
+              title="{{ pill.title | escape }}"
+              {% if pill.external %}target="_blank" rel="noopener"{% endif %}
+            >
+              {% case pill.kind %}
+                {% when 'blog' %}<i class="far fa-file-alt" aria-hidden="true"></i>
+                {% when 'photos' %}<i class="far fa-images" aria-hidden="true"></i>
+                {% when 'specimen' %}<i class="fas fa-font" aria-hidden="true"></i>
+                {% when 'twdb' %}<i class="fas fa-database" aria-hidden="true"></i>
+              {% endcase %}
+              <span>{{ pill.label }}</span>
+              {% if pill.external %}<i class="fas fa-external-link-alt tw-action-pill__ext" aria-hidden="true"></i>{% endif %}
+            </a>
+          {% endfor %}
+        </footer>
+      </article>
+    {% endfor %}
+  </div>
+</div>
+{% endif %}

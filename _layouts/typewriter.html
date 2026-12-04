@@ -24,6 +24,9 @@ layout: default
           {% if m.machine_type != '' %}
             <span class="tw-badge tw-badge--muted">{{ m.machine_type }}</span>
           {% endif %}
+          {% unless m.on_twdb %}
+            <span class="tw-badge tw-badge--backlog">Not yet on TWDB</span>
+          {% endunless %}
           {% if m.collection_status and m.collection_status != 'My Collection' %}
             <span class="tw-badge tw-badge--sighting">{{ m.collection_status }}</span>
           {% endif %}
@@ -33,7 +36,7 @@ layout: default
         </div>
       </header>
 
-      <div class="tw-detail__hero-grid">
+      <div class="tw-detail__hero-grid{% if m.hero_url %} has-hero{% endif %}">
         {% if m.hero_url %}
         <figure class="tw-detail__hero-figure">
           <a href="{{ m.hero_url | relative_url }}" class="lightbox-trigger" data-lightbox="page-gallery" data-title="{{ m.title | escape }}">
@@ -84,13 +87,14 @@ layout: default
             {% if m.twdb_id %}
               <div><dt>TWDB Gallery</dt><dd>#{{ m.twdb_id }}</dd></div>
             {% endif %}
-            {% if m.updated_at != '' %}
+            {% if m.on_twdb and m.updated_at != '' %}
               <div><dt>TWDB Updated</dt><dd>{{ m.updated_at }}</dd></div>
             {% endif %}
           </dl>
 
-          {% if m.twdb_url %}
+          {% if m.twdb_url or m.external_links.size > 0 %}
           <div class="tw-detail__cta-stack">
+            {% if m.twdb_url %}
             <a href="{{ m.twdb_url }}" class="tw-cta-primary" target="_blank" rel="noopener">
               <i class="far fa-images mr-2" aria-hidden="true"></i>
               {% if m.photo_count > 1 %}
@@ -100,6 +104,7 @@ layout: default
               {% endif %}
               <i class="fas fa-external-link-alt fa-xs ml-1" aria-hidden="true"></i>
             </a>
+            {% endif %}
             {% for ext in m.external_links %}
             <a href="{{ ext.url }}" class="tw-cta-secondary" target="_blank" rel="noopener">
               <i class="fas fa-link mr-1" aria-hidden="true"></i>
@@ -132,7 +137,7 @@ layout: default
         {% endif %}
 
         {% if m.typeface_url %}
-        <section class="tw-detail__section">
+        <section id="typeface-specimen" class="tw-detail__section">
           <h2>Typeface Specimen</h2>
           <figure class="tw-detail__typeface-figure">
             <a href="{{ m.typeface_url | relative_url }}" class="lightbox-trigger" data-lightbox="page-gallery" data-title="{{ m.title | escape }} — Typeface Specimen">

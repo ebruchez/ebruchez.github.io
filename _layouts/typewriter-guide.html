@@ -1,0 +1,59 @@
+---
+layout: default
+# Wide curated guide layout for thematic typewriter collections (e.g. IBM)
+---
+
+{% assign guide_cards = site.data.typewriter_guides_enriched[page.guide_id] %}
+
+<div class="row">
+  <div class="col-12 col-lg-11 col-xl-12 home-col">
+    <div id="page" class="post tw-page tw-guide-page pb-5 pl-1 pr-1 pl-sm-2 pr-sm-2 pl-md-4 pr-md-4 mb-md-4">
+
+      <div class="tw-page__header">
+        <div class="tw-page__title-row">
+          <h1 class="dynamic-title mb-2">{{ page.title }}</h1>
+          {% if page.catalog_filter_url %}
+          <a href="{{ page.catalog_filter_url | relative_url }}" class="tw-twdb-profile-link">
+            <i class="fas fa-th-large mr-1" aria-hidden="true"></i>{{ page.catalog_filter_label | default: 'Filter in Catalog' }}
+          </a>
+          {% endif %}
+        </div>
+
+        {% if guide_cards and guide_cards.size > 0 %}
+          {% assign twdb_count = 0 %}
+          {% assign twdb_photos = 0 %}
+          {% for c in guide_cards %}
+            {% if c.on_twdb %}{% assign twdb_count = twdb_count | plus: 1 %}{% endif %}
+            {% assign twdb_photos = twdb_photos | plus: c.photo_count %}
+          {% endfor %}
+          <p class="tw-page__summary text-muted mb-0">
+            <span><strong>{{ guide_cards.size }}</strong> machines featured</span>
+            {% if page.year_span %}
+              <span class="tw-summary-sep" aria-hidden="true">·</span>
+              <span><strong>{{ page.year_span }}</strong></span>
+            {% endif %}
+            {% if twdb_count > 0 %}
+              <span class="tw-summary-sep" aria-hidden="true">·</span>
+              <span><strong>{{ twdb_count }}</strong> with TWDB galleries</span>
+            {% endif %}
+            {% if twdb_photos > 0 %}
+              <span class="tw-summary-sep" aria-hidden="true">·</span>
+              <span><strong>{{ twdb_photos }}</strong> photos on TWDB</span>
+            {% endif %}
+          </p>
+        {% endif %}
+      </div>
+
+      {% include typewriter-guides-nav.html %}
+
+      <div class="post-content tw-content tw-guide-content">
+        {{ content }}
+      </div>
+
+      {% if site.disqus.comments and page.comments %}
+        {% include disqus.html %}
+      {% endif %}
+
+    </div> <!-- #page -->
+  </div><!-- .home-col -->
+</div><!-- .row -->

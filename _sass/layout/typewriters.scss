@@ -103,6 +103,17 @@
       outline: 2px solid var(--link-color);
       outline-offset: 2px;
     }
+
+    &.is-active {
+      background-color: var(--btn-active-bg);
+      border-color: var(--btn-active-bg) !important;
+      color: var(--btn-text-color);
+
+      &:hover {
+        background-color: var(--btn-active-bg);
+        color: var(--btn-text-color);
+      }
+    }
   }
 }
 
@@ -530,8 +541,26 @@ html[mode="dark"] .tw-badge {
   align-items: start;
   margin-bottom: 1.75rem;
 
+  &:not(:has(.tw-detail__hero-figure)) {
+    max-inline-size: 38rem;
+  }
+
   @media (min-width: 820px) {
-    grid-template-columns: minmax(0, 1.45fr) minmax(17rem, 1fr);
+    &:has(.tw-detail__hero-figure) {
+      grid-template-columns: minmax(0, 1.45fr) minmax(17rem, 1fr);
+    }
+  }
+}
+
+@supports not selector(:has(*)) {
+  .tw-detail__hero-grid:not(.has-hero) {
+    max-width: 38rem;
+  }
+
+  @media (min-width: 820px) {
+    .tw-detail__hero-grid.has-hero {
+      grid-template-columns: minmax(0, 1.45fr) minmax(17rem, 1fr);
+    }
   }
 }
 
@@ -726,5 +755,244 @@ html[mode="dark"] .tw-badge {
       font-weight: 700;
       color: var(--link-color);
     }
+  }
+}
+
+
+/* ===== Curated Thematic Guide 2-Column Gallery Cards ===== */
+
+.tw-guide-grid-wrap {
+  container: tw-guide / inline-size;
+  margin-block: 1.25rem 2rem;
+}
+
+.tw-guide-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+}
+
+@container tw-guide (min-width: 600px) {
+  .tw-guide-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.tw-guide-card {
+  scroll-margin-block-start: 4.5rem;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--card-bg, var(--button-bg));
+  border: 1px solid var(--card-border-color, var(--main-border-color));
+  border-radius: 12px;
+  overflow: clip;
+  box-shadow: 0 3px 10px var(--card-box-shadow, rgba(0, 0, 0, 0.04));
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+
+  &:hover {
+    border-color: color-mix(in srgb, var(--link-color) 55%, var(--card-border-color, var(--main-border-color)));
+    box-shadow: 0 6px 16px var(--card-box-shadow, rgba(0, 0, 0, 0.08));
+  }
+
+  &:target,
+  &:has(.tw-guide-card__title a:focus-visible) {
+    border-color: var(--link-color);
+    box-shadow:
+      0 0 0 2px color-mix(in srgb, var(--link-color) 22%, transparent),
+      0 6px 16px var(--card-box-shadow, rgba(0, 0, 0, 0.08));
+  }
+}
+
+.tw-guide-card__media {
+  position: relative;
+  display: block;
+  aspect-ratio: 4 / 3;
+  background-color: var(--tb-odd-bg);
+  overflow: clip;
+  border-bottom: 1px solid var(--main-border-color) !important;
+  text-decoration: none !important;
+
+  img {
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: cover;
+    display: block;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    transition: transform 0.25s ease;
+  }
+
+  &:hover img {
+    transform: scale(1.02);
+  }
+
+  .tw-guide-card__photo-count {
+    position: absolute;
+    inset-inline-end: 0.6rem;
+    inset-block-end: 0.6rem;
+    padding: 0.16rem 0.52rem;
+    border-radius: 999px;
+    font-size: 0.74rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: #fff;
+    background-color: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(4px);
+  }
+}
+
+.tw-guide-card__header {
+  padding: 0.95rem 1.15rem 0.35rem;
+  min-inline-size: 0;
+
+  .tw-guide-card__title-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.35rem 0.65rem;
+  }
+
+  h3.tw-guide-card__title {
+    margin: 0 !important;
+    padding: 0 !important;
+    font-size: 1.05rem;
+    line-height: 1.32;
+    font-weight: 700;
+    flex: 1 1 13rem;
+    min-inline-size: 0;
+
+    a {
+      color: var(--heading-color, var(--text-color));
+      text-decoration: none !important;
+      border-bottom: none !important;
+
+      &:hover {
+        color: var(--link-color);
+        text-decoration: underline !important;
+      }
+
+      &:focus-visible {
+        outline: none;
+      }
+    }
+  }
+
+  .tw-guide-card__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 0.75rem;
+    margin-block-start: 0.35rem;
+    font-size: 0.8rem;
+    line-height: 1.4;
+    color: var(--text-muted-color);
+
+    .tw-guide-meta-item {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 0.3rem;
+
+      code {
+        font-size: 0.77rem;
+        padding: 0.05rem 0.32rem;
+      }
+    }
+
+    .tw-guide-meta-item--muted {
+      font-style: italic;
+    }
+  }
+}
+
+.tw-guide-card__blurb {
+  padding: 0.25rem 1.15rem 0.85rem;
+  font-size: 0.92rem;
+  line-height: 1.58;
+  color: var(--text-color);
+  min-inline-size: 0;
+
+  > :first-child {
+    margin-top: 0;
+  }
+
+  > :last-child {
+    margin-bottom: 0;
+  }
+
+  p {
+    margin-bottom: 0.5rem;
+  }
+}
+
+.tw-guide-card__footer {
+  margin-block-start: auto;
+  padding: 0.68rem 1.15rem 0.8rem;
+  border-top: 1px solid var(--main-border-color);
+  background-color: color-mix(in srgb, var(--tb-odd-bg) 55%, transparent);
+  display: flex;
+  flex-wrap: wrap;
+  flex-wrap: balance;
+  align-items: safe center;
+  gap: 0.38rem;
+}
+
+a.tw-action-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  padding: 0.2rem 0.58rem;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  line-height: 1.35;
+  white-space: nowrap;
+  color: var(--text-color);
+  background-color: var(--button-bg);
+  border: 1px solid var(--btn-border-color) !important;
+  text-decoration: none !important;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+
+  i {
+    font-size: 0.68rem;
+    opacity: 0.85;
+  }
+
+  .tw-action-pill__ext {
+    font-size: 0.58rem;
+    opacity: 0.65;
+  }
+
+  &:hover {
+    color: var(--link-color);
+    border-color: var(--link-color) !important;
+    background-color: var(--btn-paginator-hover-color);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--link-color);
+    outline-offset: 2px;
+  }
+
+  &--primary,
+  &--unit {
+    color: var(--link-color);
+    background-color: color-mix(in srgb, var(--link-color) 11%, transparent);
+    border-color: color-mix(in srgb, var(--link-color) 30%, transparent) !important;
+
+    &:hover {
+      background-color: color-mix(in srgb, var(--link-color) 18%, transparent);
+      border-color: var(--link-color) !important;
+    }
+  }
+
+  &--blog {
+    color: var(--text-color);
+    background-color: var(--tb-odd-bg);
+  }
+
+  &--twdb {
+    color: var(--text-muted-color);
+    font-variant-numeric: tabular-nums;
   }
 }

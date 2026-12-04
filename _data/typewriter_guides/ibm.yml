@@ -1,0 +1,191 @@
+# Curated IBM Typewriters collection guide (chronological order, 1940-1983).
+# Enriched at build time by _plugins/typewriters-data.rb against site.data.typewriters.
+
+- twdb_id: 10775
+  title: "1940 IBM Electromatic (Model 01)"
+  image: /assets/pages/typewriter-ibm/IMG_7991.webp
+  blurb: |-
+    This instance is still branded "Electromatic", and features a rounded view of the type basket. Cosmetically in good shape, though it needs refurbishing. I love the red accent colors, including the space bar.
+
+- twdb_id: 25434
+  title: "1941 IBM Electromatic (Model 01)"
+  image: /assets/pages/typewriter-ibm/IMG_4536.webp
+  blurb: |-
+    This instance is now branded "IBM" — note the reduced view of the type basket compared with the 1940 instance. Needs refurbishing.
+
+- seq: 105
+  image: /assets/pages/typewriter-ibm/IMG_0310.webp
+  blurb: |-
+    This beige IBM Model A Executive needs refurbishing.
+
+- twdb_id: 15625
+  image: /assets/pages/typewriter-ibm/IMG_8859.webp
+  blurb: |-
+    A very late IBM Model 04 Executive, possibly made concurrently with the first Model A Executive. Needs refurbishing — in particular, the motor capacitor melted and needs replacing.
+
+- twdb_id: 13145
+  image: /assets/pages/typewriter-ibm/IMG_4188.webp
+  blurb: |-
+    This gray IBM Model A Executive is refurbished and in great condition, including a new platen. Features the Modern typeface.
+
+- seq: 87
+  image: /assets/pages/typewriter-ibm/IMG_0311.webp
+  blurb: |-
+    Needs refurbishing. It will look great once the green paint is cleaned.
+
+- twdb_id: 11199
+  image: /assets/pages/typewriter-ibm/IMG_0292.webp
+  blurb: |-
+    Has a 12-inch carriage and is likely a parts machine as it is missing a type slug. Its attractive green case could be exchanged with the 1965 C Executive's beige cover.
+
+- seq: 106
+  image: /assets/pages/typewriter-ibm/IMG_0295.webp
+  blurb: |-
+    Has a 12-inch carriage and needs refurbishing.
+
+- seq: 107
+  image: /assets/pages/typewriter-ibm/IMG_0294.webp
+  blurb: |-
+    Has a wide 16-inch carriage and needs refurbishing.
+
+- seq: 53
+  image: /assets/pages/typewriter-ibm/IMG_0296.webp
+  blurb: |-
+    Has a wide 16-inch carriage and needs refurbishing.
+
+- twdb_id: 19995
+  image: /assets/pages/typewriter-ibm/IMG_1156.webp
+  blurb: |-
+    This wide-carriage IBM Selectric I works, with some minor issues.
+
+- twdb_id: 15554
+  image: /assets/pages/typewriter-ibm/IMG_8455.webp
+  blurb: |-
+    This IBM Selectric I is in working order.
+
+- twdb_id: 10923
+  image: /assets/pages/typewriter-ibm/IMG_4067.webp
+  blurb: |-
+    In beautiful refurbished condition. Features the Mid-Century typeface.
+
+- seq: 126
+  image: /assets/pages/typewriter-ibm/IMG_0263.webp
+  blurb: |-
+    Has a 12-inch carriage and features the Doric typeface. Needs refurbishing.
+
+- seq: 75
+  image: /assets/pages/typewriter-ibm/IMG_0265.webp
+  blurb: |-
+    Has a 12-inch carriage and features the Testimonial typeface. Needs refurbishing.
+
+- twdb_id: 22539
+  secondary_twdb:
+    - twdb_id: 22536
+      detail_label: "Selectric Unit"
+      twdb_label: "TWDB (Selectric)"
+  primary_twdb_label: "TWDB (System)"
+  title: "1969 IBM MT/SR (MT/ST Model V)"
+  image: /assets/pages/typewriter-ibm/IMG_3005.webp
+  link_labels:
+    "https://photos.app.goo.gl/b2nUgQbtJqSAePYcA": "Before (Selectric)"
+    "https://photos.app.goo.gl/frcRs9rP2K8xRmjq5": "Before (Tape)"
+    "https://photos.app.goo.gl/Kby6wp6gz5BGmnAn7": "Progress"
+  blurb: |-
+    Part of the rare MT/SC system, including a magnetic tape recorder station. Restoration has started.
+
+- twdb_id: 22538
+  secondary_twdb:
+    - twdb_id: 22534
+      detail_label: "Composer Unit"
+      twdb_label: "TWDB (Composer)"
+  primary_twdb_label: "TWDB (System)"
+  title: "1969 IBM MT/SC Composer & Output Station"
+  image: /assets/pages/typewriter-ibm/IMG_3004.webp
+  link_labels:
+    "https://photos.app.goo.gl/ZcerSWkfnVC6CTNW9": "Before (Composer)"
+    "https://photos.app.goo.gl/f8FbWrTDhHTV4phU6": "Before (System)"
+    "https://photos.app.goo.gl/Kby6wp6gz5BGmnAn7": "Progress"
+  blurb: |-
+    Composer and output station of the rare MT/SC system, including a magnetic tape reader and a desk housing a custom processor with core memory. Restoration is planned.
+
+- twdb_id: 27732
+  title: "196x IBM Selectric Composer (#1)"
+  blurb: |-
+    First of three IBM Selectric Composers obtained together in a lot. Cosmetically decent, though gummy inside from congealed grease and disintegrated foam; needs refurbishing.
+
+- twdb_id: 27733
+  title: "196x IBM Selectric Composer (#2)"
+  blurb: |-
+    Second of three IBM Selectric Composers obtained together in a lot. Cosmetically in good shape with no foam inside; needs refurbishing.
+
+- twdb_id: 27735
+  title: "196x IBM Selectric Composer (#3)"
+  blurb: |-
+    Third of three IBM Selectric Composers obtained together in a lot. In good cosmetic condition, though gummy inside with disintegrated foam; needs refurbishing.
+
+- twdb_id: 25546
+  title: "196x/197x IBM Selectric I/O Model 73"
+  image: /assets/pages/typewriter-ibm/IMG_5408.webp
+  blurb: |-
+    A fairly rare machine equipped with solenoids and contacts to connect to a computer. Unlike the MT/SR above, which only has the "input" part, this one has both input and output and can be used as a printer. Features a neat set of blue keytops and platen knobs.
+
+- twdb_id: 25558
+  title: "1973 IBM Selectric II (Model 875)"
+  image: /assets/pages/typewriter-ibm/IMG_4725.webp
+  blurb: |-
+    Has a 13-inch writing line and doesn't have the correction feature. Came with the 1976 Electronic Selectric Composer.
+
+- twdb_id: 15426
+  image: /assets/pages/typewriter-ibm/IMG_8159.webp
+  blurb: |-
+    Still has some life in it, and refurbishing is in progress.
+
+- twdb_id: 25557
+  image: /assets/pages/typewriter-ibm/IMG_5521.webp
+  blurb: |-
+    Definitely has life in it. Obtained after the 1978 Electronic Selectric Composer shown below.
+
+- twdb_id: 17985
+  image: /assets/pages/typewriter-ibm/IMG_9197.webp
+  blurb: |-
+    Rare machine from the Mag Card II family, complete with a separate console housing its power supply, electronics, and magnetic card drive. Needs refurbishing.
+
+- twdb_id: 21616
+  image: /assets/pages/typewriter-ibm/IMG_9693.webp
+  blurb: |-
+    This beautiful blue Correcting Selectric II has been refurbished, including an aluminum replacement hub.
+
+- twdb_id: 20011
+  image: /assets/pages/typewriter-ibm/IMG_1267.webp
+  blurb: |-
+    Still has some life in it, and refurbishing is in progress.
+
+- twdb_id: 28745
+  image: /assets/pages/typewriter-ibm/IMG_6935.webp
+  blurb: |-
+    Needs refurbishing. Similar to its successor, the IBM Electronic Typewriter 75, shown below.
+
+- twdb_id: 15555
+  image: /assets/pages/typewriter-ibm/IMG_8476.webp
+  blurb: |-
+    This black Correcting Selectric II works to some degree, though it needs further refurbishing.
+
+- twdb_id: 15451
+  image: /assets/pages/typewriter-ibm/IMG_8240.webp
+  blurb: |-
+    Needs refurbishing. These machines had an actual microprocessor inside, though they were not liked by IBM Customer Engineers and were short-lived due to a host of problems. Still, there is no doubt in my mind that this machine has a stunning look!
+
+- twdb_id: 18932
+  image: /assets/pages/typewriter-ibm/IMG_7043.webp
+  blurb: |-
+    Needs refurbishing after barely escaping destruction. The 100 has double the tape capacity of the earlier Memory Typewriter.
+
+- twdb_id: 13693
+  image: /assets/pages/typewriter-ibm/IMG_4254.webp
+  blurb: |-
+    In excellent refurbished condition; originally belonged to an IBM employee and saw very little usage.
+
+- twdb_id: 13674
+  image: /assets/pages/typewriter-ibm/IMG_4182.webp
+  blurb: |-
+    Beautiful late Correcting Selectric III in refurbished condition — one of the first IBM Selectrics that I got.
