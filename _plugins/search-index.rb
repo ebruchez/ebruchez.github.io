@@ -172,6 +172,17 @@ module BruchezSearchIndex
         if stats.is_a?(Hash)
           snippet = "Catalog of #{stats['total_collection']} typewriters on TWDB (#{stats['year_min']}–#{stats['year_max']}, #{stats['brands_count']} brands)."
         end
+      elsif page.data['layout'] == 'type-elements'
+        label = 'Typewriters'
+        te = site.data['type_elements']
+        if te.is_a?(Hash)
+          st = te['stats'] || {}
+          snippet = "Catalog of #{st['grand_total_physical']} interchangeable type elements and shuttles: IBM Selectric, IBM Selectric Composer, and Hammond / Varityper fonts."
+          sel_names = Array(te['selectric']).map { |e| e['marking'] }.uniq
+          comp_names = Array(te['composer']).select { |e| e['owned'] }.map { |e| "#{e['code']} #{e['typeface']}" }.uniq
+          shut_names = Array(te['shuttles']).map { |e| "#{e['marking']} #{e['typeface']}" }.uniq
+          body = "#{text} #{(sel_names + comp_names + shut_names).join(' · ')}".strip
+        end
       elsif url.include?('typewriter') || url.include?('computer')
         label = 'Collection'
       end

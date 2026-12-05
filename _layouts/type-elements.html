@@ -1,0 +1,420 @@
+---
+layout: default
+# Full-width searchable & sortable catalog for interchangeable typewriter type elements & shuttles
+---
+
+{% assign data = site.data.type_elements %}
+{% assign stats = data.stats %}
+
+<div class="row">
+  <div class="col-12 col-lg-11 col-xl-12 home-col">
+    <div id="page" class="post tw-page tw-elements-page pb-5 pl-1 pr-1 pl-sm-2 pr-sm-2 pl-md-4 pr-md-4 mb-md-4">
+
+      <div class="tw-page__header">
+        <div class="tw-page__title-row">
+          <h1 class="dynamic-title mb-2">{{ page.title }}</h1>
+          <a href="{{ '/typewriters/' | relative_url }}" class="tw-twdb-profile-link">
+            <i class="fas fa-th-large mr-1" aria-hidden="true"></i>Browse Machine Catalog
+          </a>
+        </div>
+
+        {% if stats %}
+        <p class="tw-page__summary text-muted mb-0">
+          <span><strong>{{ stats.grand_total_physical }}</strong> elements &amp; shuttles owned</span>
+          <span class="tw-summary-sep" aria-hidden="true">·</span>
+          <span><strong>{{ stats.selectric_distinct }}</strong> Selectric ({{ stats.selectric_total }} total)</span>
+          <span class="tw-summary-sep" aria-hidden="true">·</span>
+          <span><strong>{{ stats.composer_owned_distinct }}</strong> Composer ({{ stats.composer_owned_total }} total)</span>
+          <span class="tw-summary-sep" aria-hidden="true">·</span>
+          <span><strong>{{ stats.shuttles_distinct }}</strong> Hammond / Varityper ({{ stats.shuttles_total }} total)</span>
+        </p>
+        {% endif %}
+      </div>
+
+      {% include typewriter-guides-nav.html %}
+
+      <div class="post-content tw-content tw-elements-content">
+        <div class="tw-elements-intro">
+          {{ content }}
+        </div>
+
+        {% if data %}
+        <p id="tw-elements-sr-status" role="status" class="tw-sr-only"></p>
+
+        <div class="tw-elements-tabs" id="tw-elements-tabs">
+          <div class="tw-elements-tablist" role="tablist" aria-label="Type element collections">
+            <button type="button" role="tab" id="tab-selectric" data-tab="selectric" aria-selected="true" tabindex="0">
+              <span>IBM Selectric</span>
+              <span class="tw-pill-count">{{ stats.selectric_distinct }}</span>
+            </button>
+            <button type="button" role="tab" id="tab-composer" data-tab="composer" aria-selected="false" tabindex="-1">
+              <span>IBM Composer</span>
+              <span class="tw-pill-count">{{ stats.composer_owned_distinct }}</span>
+            </button>
+            <button type="button" role="tab" id="tab-shuttles" data-tab="shuttles" aria-selected="false" tabindex="-1">
+              <span>Hammond &amp; Varityper</span>
+              <span class="tw-pill-count">{{ stats.shuttles_distinct }}</span>
+            </button>
+          </div>
+
+          <div class="tw-elements-panels">
+            <!-- Panel 1: Regular IBM Selectric Elements -->
+            <div role="tabpanel" id="panel-selectric" data-panel="selectric" aria-labelledby="tab-selectric">
+              <div class="tw-elements-panel-inner">
+                <div class="tw-controls" data-controls="selectric">
+                  <div class="tw-controls__search">
+                    <label for="el-search-selectric" class="sr-only">Filter IBM Selectric elements</label>
+                    <i class="fas fa-search tw-controls__search-icon" aria-hidden="true"></i>
+                    <input type="search" id="el-search-selectric" data-filter="q" placeholder="Search marking, pitch, notes (e.g. APL, Courier, Script, OCR)…" autocomplete="off">
+                  </div>
+
+                  <div class="tw-controls__selects">
+                    <label for="el-selectric-compat" class="sr-only">Model compatibility</label>
+                    <select id="el-selectric-compat" data-filter="compat" aria-label="Filter by Selectric model">
+                      <option value="">All models</option>
+                      <option value="selectric-1-2">Selectric I/II (88-char)</option>
+                      <option value="selectric-3">Selectric III (96-char)</option>
+                      <option value="unknown">Unknown</option>
+                    </select>
+
+                    <label for="el-selectric-pitch" class="sr-only">Pitch</label>
+                    <select id="el-selectric-pitch" data-filter="pitch" aria-label="Filter by pitch">
+                      <option value="">All pitches</option>
+                      <option value="10 pitch">10 pitch</option>
+                      <option value="12 pitch">12 pitch</option>
+                      <option value="Special / Other">Special / Other</option>
+                    </select>
+                  </div>
+
+                  <div class="tw-controls__meta">
+                    <span class="tw-elements-count" data-count-label>Showing {{ stats.selectric_distinct }} markings ({{ stats.selectric_total }} elements)</span>
+                    <button type="button" class="tw-reset-btn" data-reset hidden>Reset filters</button>
+                  </div>
+                </div>
+
+                <div tabindex="0" role="region" aria-labelledby="caption-selectric" class="table-wrapper tw-elements-table-wrap">
+                  <table id="table-selectric" class="tw-elements-table">
+                    <caption id="caption-selectric" class="tw-sr-only">IBM Selectric I/II and III type elements collection</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col" data-type="text" aria-sort="ascending">
+                          <button type="button" commandfor="table-selectric" command="--sort" aria-description="Sortable">
+                            <span>Marking / Typeface</span>
+                            <span class="tw-sort-icon" aria-hidden="true"></span>
+                          </button>
+                        </th>
+                        <th scope="col" data-type="text">
+                          <button type="button" commandfor="table-selectric" command="--sort" aria-description="Sortable">
+                            <span>For Machine</span>
+                            <span class="tw-sort-icon" aria-hidden="true"></span>
+                          </button>
+                        </th>
+                        <th scope="col" data-type="number">
+                          <button type="button" commandfor="table-selectric" command="--sort" aria-description="Sortable">
+                            <span>Pitch</span>
+                            <span class="tw-sort-icon" aria-hidden="true"></span>
+                          </button>
+                        </th>
+                        <th scope="col" data-type="number">
+                          <button type="button" commandfor="table-selectric" command="--sort" aria-description="Sortable">
+                            <span>Qty</span>
+                            <span class="tw-sort-icon" aria-hidden="true"></span>
+                          </button>
+                        </th>
+                        <th scope="col">Notes</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {% for item in data.selectric %}
+                        {% assign search_str = item.marking | append: ' ' | append: item.compatibility | append: ' ' | append: item.pitch | append: ' ' | append: item.notes | downcase %}
+                        <tr
+                          data-compat="{{ item.compatibility_key | escape }}"
+                          data-pitch="{{ item.pitch_group | escape }}"
+                          data-qty="{{ item.quantity }}"
+                          data-search="{{ search_str | escape }}"
+                        >
+                          <td data-value="{{ item.marking | escape }}">
+                            <strong class="tw-el-name{% if item.unmarked %} tw-el-name--muted{% endif %}">{{ item.marking }}</strong>
+                          </td>
+                          <td data-value="{{ item.compatibility | escape }}">
+                            <span class="tw-badge tw-badge--muted">{{ item.compatibility }}</span>
+                          </td>
+                          <td data-value="{{ item.pitch_sort }}" class="tw-el-num">{{ item.pitch }}</td>
+                          <td data-value="{{ item.quantity }}" class="tw-el-qty">
+                            <span class="tw-qty-badge{% if item.quantity > 1 %} tw-qty-badge--multi{% endif %}">{{ item.quantity }}</span>
+                          </td>
+                          <td class="tw-el-notes">{{ item.notes }}</td>
+                        </tr>
+                      {% endfor %}
+                    </tbody>
+                  </table>
+                </div>
+                <p class="tw-empty-state text-muted" data-empty hidden>No Selectric type elements match the current filters.</p>
+              </div>
+            </div>
+
+            <!-- Panel 2: IBM Selectric Composer Elements -->
+            <div role="tabpanel" id="panel-composer" data-panel="composer" aria-labelledby="tab-composer" hidden="until-found">
+              <div class="tw-elements-panel-inner">
+                <div class="tw-controls" data-controls="composer">
+                  <div class="tw-controls__search">
+                    <label for="el-search-composer" class="sr-only">Filter IBM Composer elements</label>
+                    <i class="fas fa-search tw-controls__search-icon" aria-hidden="true"></i>
+                    <input type="search" id="el-search-composer" data-filter="q" placeholder="Search code (e.g. UN-10-M, AR-8-I), typeface, point size, style…" autocomplete="off">
+                  </div>
+
+                  <div class="tw-controls__selects">
+                    <label for="el-composer-typeface" class="sr-only">Typeface family</label>
+                    <select id="el-composer-typeface" data-filter="typeface" aria-label="Filter by Composer typeface">
+                      <option value="">All typefaces</option>
+                      {% for tf in stats.composer_typefaces %}
+                      <option value="{{ tf | escape }}">{{ tf }}</option>
+                      {% endfor %}
+                    </select>
+
+                    <label for="el-composer-size" class="sr-only">Point size</label>
+                    <select id="el-composer-size" data-filter="size" aria-label="Filter by point size">
+                      <option value="">All sizes</option>
+                      {% for sz in stats.composer_sizes %}
+                      <option value="{{ sz | escape }}">{{ sz }} pt</option>
+                      {% endfor %}
+                    </select>
+
+                    <label for="el-composer-style" class="sr-only">Style</label>
+                    <select id="el-composer-style" data-filter="style" aria-label="Filter by style">
+                      <option value="">All styles</option>
+                      {% for st in stats.composer_styles %}
+                      <option value="{{ st | escape }}">{{ st }}</option>
+                      {% endfor %}
+                    </select>
+
+                    <label class="tw-controls__checkbox" for="el-composer-missing">
+                      <input type="checkbox" id="el-composer-missing" data-filter="show_missing">
+                      <span>Include missing catalog fonts ({{ stats.composer_missing_distinct }})</span>
+                    </label>
+                  </div>
+
+                  <div class="tw-controls__meta">
+                    <span class="tw-elements-count" data-count-label>Showing {{ stats.composer_owned_distinct }} fonts ({{ stats.composer_owned_total }} elements)</span>
+                    <button type="button" class="tw-reset-btn" data-reset hidden>Reset filters</button>
+                  </div>
+                </div>
+
+                <div tabindex="0" role="region" aria-labelledby="caption-composer" class="table-wrapper tw-elements-table-wrap">
+                  <table id="table-composer" class="tw-elements-table">
+                    <caption id="caption-composer" class="tw-sr-only">IBM Selectric Composer type elements collection and catalog</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col" data-type="text">
+                          <button type="button" commandfor="table-composer" command="--sort" aria-description="Sortable">
+                            <span>Code</span>
+                            <span class="tw-sort-icon" aria-hidden="true"></span>
+                          </button>
+                        </th>
+                        <th scope="col" data-type="text" aria-sort="ascending">
+                          <button type="button" commandfor="table-composer" command="--sort" aria-description="Sortable">
+                            <span>Typeface</span>
+                            <span class="tw-sort-icon" aria-hidden="true"></span>
+                          </button>
+                        </th>
+                        <th scope="col" data-type="number">
+                          <button type="button" commandfor="table-composer" command="--sort" aria-description="Sortable">
+                            <span>Size (pt)</span>
+                            <span class="tw-sort-icon" aria-hidden="true"></span>
+                          </button>
+                        </th>
+                        <th scope="col" data-type="text">
+                          <button type="button" commandfor="table-composer" command="--sort" aria-description="Sortable">
+                            <span>Style</span>
+                            <span class="tw-sort-icon" aria-hidden="true"></span>
+                          </button>
+                        </th>
+                        <th scope="col" data-type="number">
+                          <button type="button" commandfor="table-composer" command="--sort" aria-description="Sortable">
+                            <span>Qty</span>
+                            <span class="tw-sort-icon" aria-hidden="true"></span>
+                          </button>
+                        </th>
+                        <th scope="col">Notes</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {% for item in data.composer %}
+                        {% assign search_str = item.code | append: ' ' | append: item.typeface | append: ' ' | append: item.point_size | append: 'pt ' | append: item.style_label | append: ' ' | append: item.category | append: ' ' | append: item.notes | downcase %}
+                        <tr
+                          class="{% unless item.owned %}tw-el-row--missing{% endunless %}"
+                          data-owned="{% if item.owned %}true{% else %}false{% endif %}"
+                          data-typeface="{{ item.typeface | escape }}"
+                          data-size="{{ item.point_size | escape }}"
+                          data-style="{{ item.style_label | escape }}"
+                          data-qty="{{ item.quantity }}"
+                          data-search="{{ search_str | escape }}"
+                          {% unless item.owned %}hidden{% endunless %}
+                        >
+                          <td data-value="{{ item.code | escape }}">
+                            <code class="tw-el-code">{{ item.code }}</code>
+                          </td>
+                          <td data-value="{{ item.typeface | append: ' ' | append: item.point_size | append: ' ' | append: item.code | escape }}">
+                            <strong class="tw-el-name">{{ item.typeface }}</strong>
+                            {% if item.category != 'Standard' %}
+                              <span class="tw-badge tw-badge--muted ml-1">{{ item.category }}</span>
+                            {% endif %}
+                          </td>
+                          <td data-value="{{ item.point_sort }}" class="tw-el-num">{{ item.point_size }}</td>
+                          <td data-value="{{ item.style_label | escape }}">{{ item.style_label }}</td>
+                          <td data-value="{{ item.quantity }}" class="tw-el-qty">
+                            {% if item.owned %}
+                              <span class="tw-qty-badge{% if item.quantity > 1 %} tw-qty-badge--multi{% endif %}">{{ item.quantity }}</span>
+                            {% else %}
+                              <span class="tw-qty-badge tw-qty-badge--missing" title="Not yet in collection">0</span>
+                            {% endif %}
+                          </td>
+                          <td class="tw-el-notes">{{ item.notes }}</td>
+                        </tr>
+                      {% endfor %}
+                    </tbody>
+                  </table>
+                </div>
+                <p class="tw-empty-state text-muted" data-empty hidden>No Composer type elements match the current filters.</p>
+              </div>
+            </div>
+
+            <!-- Panel 3: Hammond & Varityper Shuttles -->
+            <div role="tabpanel" id="panel-shuttles" data-panel="shuttles" aria-labelledby="tab-shuttles" hidden="until-found">
+              <div class="tw-elements-panel-inner">
+                <div class="tw-controls" data-controls="shuttles">
+                  <div class="tw-controls__search">
+                    <label for="el-search-shuttles" class="sr-only">Filter Hammond and Varityper shuttles</label>
+                    <i class="fas fa-search tw-controls__search-icon" aria-hidden="true"></i>
+                    <input type="search" id="el-search-shuttles" data-filter="q" placeholder="Search marking (e.g. 660-10B, 380-10), typeface, language, notes…" autocomplete="off">
+                  </div>
+
+                  <div class="tw-controls__selects">
+                    <label for="el-shuttles-system" class="sr-only">Shuttle type</label>
+                    <select id="el-shuttles-system" data-filter="system" aria-label="Filter by shuttle system">
+                      <option value="">All shuttle types</option>
+                      <option value="varityper-dsj">Varityper Proportional (DSJ)</option>
+                      <option value="varityper-fixed">Varityper Fixed-Pitch</option>
+                      <option value="hammond-black">Hammond / Early Black</option>
+                      <option value="varityper-unknown">Unmarked</option>
+                    </select>
+
+                    <label for="el-shuttles-family" class="sr-only">Typeface family</label>
+                    <select id="el-shuttles-family" data-filter="family" aria-label="Filter by typeface family">
+                      <option value="">All families</option>
+                      {% for fam in stats.shuttles_families %}
+                      <option value="{{ fam | escape }}">{{ fam }}</option>
+                      {% endfor %}
+                    </select>
+
+                    <label for="el-shuttles-size" class="sr-only">Point size</label>
+                    <select id="el-shuttles-size" data-filter="size" aria-label="Filter by point size">
+                      <option value="">All sizes</option>
+                      {% for sz in stats.shuttles_sizes %}
+                      <option value="{{ sz | escape }}">{{ sz }} pt</option>
+                      {% endfor %}
+                    </select>
+                  </div>
+
+                  <div class="tw-controls__meta">
+                    <span class="tw-elements-count" data-count-label>Showing {{ stats.shuttles_distinct }} styles ({{ stats.shuttles_total }} shuttles)</span>
+                    <button type="button" class="tw-reset-btn" data-reset hidden>Reset filters</button>
+                  </div>
+                </div>
+
+                <div tabindex="0" role="region" aria-labelledby="caption-shuttles" class="table-wrapper tw-elements-table-wrap">
+                  <table id="table-shuttles" class="tw-elements-table">
+                    <caption id="caption-shuttles" class="tw-sr-only">Hammond and Varityper shuttles and fonts collection</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col" data-type="text" aria-sort="ascending">
+                          <button type="button" commandfor="table-shuttles" command="--sort" aria-description="Sortable">
+                            <span>Marking</span>
+                            <span class="tw-sort-icon" aria-hidden="true"></span>
+                          </button>
+                        </th>
+                        <th scope="col" data-type="text">
+                          <button type="button" commandfor="table-shuttles" command="--sort" aria-description="Sortable">
+                            <span>Typeface</span>
+                            <span class="tw-sort-icon" aria-hidden="true"></span>
+                          </button>
+                        </th>
+                        <th scope="col" data-type="number">
+                          <button type="button" commandfor="table-shuttles" command="--sort" aria-description="Sortable">
+                            <span>Size (pt)</span>
+                            <span class="tw-sort-icon" aria-hidden="true"></span>
+                          </button>
+                        </th>
+                        <th scope="col" data-type="text">
+                          <button type="button" commandfor="table-shuttles" command="--sort" aria-description="Sortable">
+                            <span>System</span>
+                            <span class="tw-sort-icon" aria-hidden="true"></span>
+                          </button>
+                        </th>
+                        <th scope="col" data-type="text">
+                          <button type="button" commandfor="table-shuttles" command="--sort" aria-description="Sortable">
+                            <span>Family</span>
+                            <span class="tw-sort-icon" aria-hidden="true"></span>
+                          </button>
+                        </th>
+                        <th scope="col" data-type="number">
+                          <button type="button" commandfor="table-shuttles" command="--sort" aria-description="Sortable">
+                            <span>Qty</span>
+                            <span class="tw-sort-icon" aria-hidden="true"></span>
+                          </button>
+                        </th>
+                        <th scope="col">Language / Notes</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {% for item in data.shuttles %}
+                        {% assign search_str = item.marking | append: ' ' | append: item.style_number | append: ' ' | append: item.typeface | append: ' ' | append: item.point_size | append: 'pt ' | append: item.system | append: ' ' | append: item.family | append: ' ' | append: item.language | append: ' ' | append: item.notes | downcase %}
+                        <tr
+                          data-system="{{ item.system_key | escape }}"
+                          data-family="{{ item.family | escape }}"
+                          data-size="{{ item.point_size | escape }}"
+                          data-qty="{{ item.quantity }}"
+                          data-search="{{ search_str | escape }}"
+                        >
+                          <td data-value="{{ item.style_sort | prepend: '00000' | slice: -5, 5 }}-{{ item.point_sort | prepend: '00000' | slice: -5, 5 }}-{{ item.marking | escape }}">
+                            <code class="tw-el-code{% if item.marking == 'Unmarked' %} tw-el-code--muted{% endif %}">{{ item.marking }}</code>
+                          </td>
+                          <td data-value="{{ item.typeface | escape }}">
+                            <strong class="tw-el-name{% if item.typeface == 'Unidentified' %} tw-el-name--muted{% endif %}">{{ item.typeface }}</strong>
+                          </td>
+                          <td data-value="{{ item.point_sort }}" class="tw-el-num">{{ item.point_size }}</td>
+                          <td data-value="{{ item.system | escape }}">
+                            <span class="tw-badge {% if item.system_key == 'hammond-black' %}tw-badge--in_progress{% elsif item.system_key == 'varityper-dsj' %}tw-badge--restored{% else %}tw-badge--muted{% endif %}">{{ item.system }}</span>
+                          </td>
+                          <td data-value="{{ item.family | escape }}">{{ item.family }}</td>
+                          <td data-value="{{ item.quantity }}" class="tw-el-qty">
+                            <span class="tw-qty-badge{% if item.quantity > 1 %} tw-qty-badge--multi{% endif %}">{{ item.quantity }}</span>
+                          </td>
+                          <td class="tw-el-notes">
+                            {% if item.language != '' %}
+                              <span class="tw-el-lang">{{ item.language }}</span>{% if item.notes != '' %} · {% endif %}
+                            {% endif %}
+                            {{ item.notes }}
+                          </td>
+                        </tr>
+                      {% endfor %}
+                    </tbody>
+                  </table>
+                </div>
+                <p class="tw-empty-state text-muted" data-empty hidden>No shuttles match the current filters.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        {% endif %}
+
+        {% if site.disqus.comments and page.comments %}
+          {% include disqus.html %}
+        {% endif %}
+      </div>
+
+    </div> <!-- #page -->
+  </div><!-- .home-col -->
+</div><!-- .row -->
+
+<script defer src="{{ '/assets/js/type-elements.js' | relative_url }}"></script>

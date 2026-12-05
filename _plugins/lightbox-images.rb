@@ -163,7 +163,7 @@ module BruchezLightbox
 end
 
 Jekyll::Hooks.register [:pages, :documents], :post_convert do |item|
-  next unless %w[post page typewriter-guide].include?(item.data['layout'])
+  next unless %w[post page typewriter-guide type-elements].include?(item.data['layout'])
   next if item.data['lightbox'] == false
   next unless item.output_ext == '.html'
   next unless item.content&.include?('<img')

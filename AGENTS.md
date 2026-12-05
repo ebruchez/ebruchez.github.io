@@ -20,7 +20,7 @@ Personal blog and collection site for Erik Bruchez (`https://blog.bruchez.name`)
 ## Site Architecture & Custom Plugins
 
 - **Layouts & Widths**:
-  - `_layouts/home.html`, `_layouts/comics.html`, `_layouts/typewriters.html`, `_layouts/typewriter.html`, and `_layouts/typewriter-guide.html` use the full-width `.home-col` container (up to `$main-content-max-width: 1150px`).
+  - `_layouts/home.html`, `_layouts/comics.html`, `_layouts/typewriters.html`, `_layouts/typewriter.html`, `_layouts/typewriter-guide.html`, and `_layouts/type-elements.html` use the full-width `.home-col` container (up to `$main-content-max-width: 1150px`).
   - `_layouts/post.html` and `_layouts/page.html` use the narrower `col-xl-8` column alongside `_includes/panel.html` (right-hand TOC column on posts).
 - **Stylesheets & Color Schemes**:
   - Entry point: `assets/css/style.scss` → `_sass/jekyll-theme-chirpy.scss` → `_sass/layout/*.scss`.
@@ -90,6 +90,17 @@ ruby tools/sync-typewriters.rb --all --audit
 # Preview (or --apply) writing matched TWDB URLs into the Google Sheet
 ruby tools/sync-typewriters.rb --write-sheet-links
 ```
+
+### Type Elements & Shuttles Catalog (`tools/sync-type-elements.rb`)
+
+The searchable & sortable `/pages/typewriter-type-elements/` catalog (`_layouts/type-elements.html` + `assets/js/type-elements.js`) is synced one-way into `_data/type_elements.yml` from two Google Sheets:
+
+- **IBM Selectric & Selectric Composer elements** (`1wqjhT-GR2QlXTzBEotTYeQajdudQf2agM3GXkM7OcqU`, *List: IBM Selectric and Composer type elements (balls)*): `Catalog` tab (Selectric I/II 88-char and III 96-char elements) and `IBM Selectric Composer type elements` tab (owned counts + reference Composer catalog).
+- **Hammond & Varityper shuttles** (`1xyGVWwPpPKMqFB0QrA3HEpd8jREhGjnIt6W1UPlgSQ8`, *List: Varityper and Hammond Shuttles \[INCOMPLETE\]*): `Catalog` tab (owned blocks only; `NOT BOUGHT` and `eBay ...` scratchpad blocks are skipped automatically).
+- **Privacy allowlist**: Storage box/machine locations (`Location`), seller/provenance columns (`From`, named contributors, eBay item IDs), `Acquired` dates, and sighting columns are **never** exported. Never hand-edit `_data/type_elements.yml`; update the Google Sheets and run:
+  ```sh
+  ruby tools/sync-type-elements.rb --audit
+  ```
 
 ---
 

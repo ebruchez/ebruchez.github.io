@@ -36,7 +36,7 @@
     <div id="topbar-title">
       {% if page.layout == 'home' %}
         {{- site.title -}}
-      {% elsif page.dynamic_title or page.layout == 'category' or page.layout == 'typewriter-guide' or page.layout == 'typewriters' or page.layout == 'typewriter' %}
+      {% elsif page.dynamic_title or page.layout == 'category' or page.layout == 'typewriter-guide' or page.layout == 'typewriters' or page.layout == 'typewriter' or page.layout == 'type-elements' %}
         {{- page.title -}}
       {% else %}
         {{- page.layout | capitalize -}}

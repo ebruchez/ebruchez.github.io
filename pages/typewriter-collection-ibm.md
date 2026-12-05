@@ -54,6 +54,10 @@ This page presents my collection of 33 IBM typewriters as of August 2026 (exclud
 
 {% include typewriter-guide-cards.html guide="ibm" %}
 
+## Type elements ("golf balls")
+
+Alongside the machines above, I maintain a searchable catalog of my **{{ site.data.type_elements.stats.selectric_total }}** regular [IBM Selectric I/II & III type elements](/pages/typewriter-type-elements/) ({{ site.data.type_elements.stats.selectric_distinct }} distinct markings) and **{{ site.data.type_elements.stats.composer_owned_total }}** proportional [IBM Selectric Composer type elements](/pages/typewriter-type-elements/?tab=composer) ({{ site.data.type_elements.stats.composer_owned_distinct }} distinct font codes).
+
 TODO:
 
 - list of all IBM manuals I have
@@ -61,6 +65,7 @@ TODO:
 ## See also
 
 - [Full Typewriter Collection Catalog](/typewriters/)
+- [Typewriter Collection: Type Elements & Fonts](/pages/typewriter-type-elements/)
 - [Typewriter collection on TWDB](https://typewriterdatabase.com/typewriters.php?hunter_search=3614&collection_search=My+Collection)
 - [Typewriter Collection: Completed Restorations](/pages/typewriter-collection-completed-restorations/)
 - [Typewriter Collection: Future Restorations](/pages/typewriter-collection-future-restorations/)

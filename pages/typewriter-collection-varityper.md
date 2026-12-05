@@ -66,7 +66,7 @@ As of April 2026, the collection includes 9 machines spanning about 40 years, as
 
 ## Font collection
 
-I have a small collection of about 100 Varityper fonts (previously known as *shuttles* on the Hammond). Varityper fonts, except for the very early ones, are gray rather than black, made of metal, and typically will not work in older Hammond typewriters.[^hammond-shuttles]
+I have a collection of **{{ site.data.type_elements.stats.shuttles_total }}** Hammond and Varityper shuttles across **{{ site.data.type_elements.stats.shuttles_distinct }}** distinct styles — [browse the full searchable & sortable shuttle catalog →](/pages/typewriter-type-elements/?tab=shuttles). Varityper fonts, except for the very early ones, are gray rather than black, made of metal, and typically will not work in older Hammond typewriters.[^hammond-shuttles]
 
 ![Varityper fonts](/assets/pages/typewriter-varityper/IMG_1171.webp){:standalone style="max-width: 75%; width: 100%"}
 
@@ -144,6 +144,7 @@ TODO:
 ## See also
 
 - [Full Typewriter Collection Catalog](/typewriters/)
+- [Typewriter Collection: Type Elements & Fonts](/pages/typewriter-type-elements/?tab=shuttles)
 - [Typewriter collection on TWDB](https://typewriterdatabase.com/typewriters.php?hunter_search=3614&collection_search=My+Collection)
 - [Typewriter Collection: Completed Restorations](/pages/typewriter-collection-completed-restorations/)
 - [Typewriter Collection: Future Restorations](/pages/typewriter-collection-future-restorations/)
