@@ -147,6 +147,10 @@
     color: var(--link-color);
   }
 
+  &:focus:not(:focus-visible) {
+    outline: none;
+  }
+
   &:focus-visible {
     outline: 2px solid var(--link-color);
     outline-offset: 2px;
@@ -971,6 +975,10 @@ a.tw-action-pill {
     background-color: var(--btn-paginator-hover-color);
   }
 
+  &:focus:not(:focus-visible) {
+    outline: none;
+  }
+
   &:focus-visible {
     outline: 2px solid var(--link-color);
     outline-offset: 2px;
@@ -1225,6 +1233,7 @@ a.tw-action-pill {
   flex-wrap: nowrap;
   overflow-x: auto;
   gap: 0.35rem;
+  padding: 4px 4px 0;
   border-block-end: 1px solid var(--main-border-color);
   margin-block-end: 1rem;
   scrollbar-width: thin;
@@ -1258,9 +1267,13 @@ a.tw-action-pill {
       color: var(--text-color);
     }
 
+    &:focus:not(:focus-visible) {
+      outline: none;
+    }
+
     &:focus-visible {
       outline: 2px solid var(--link-color);
-      outline-offset: -4px;
+      outline-offset: 2px;
       border-radius: 6px;
     }
 
@@ -1326,6 +1339,10 @@ a.tw-action-pill {
   background-color: var(--card-bg, var(--main-bg));
   margin-block-end: 1rem;
 
+  &:focus:not(:focus-visible) {
+    outline: none;
+  }
+
   &:focus-visible {
     outline: 2px solid var(--link-color);
     outline-offset: 2px;
@@ -1383,6 +1400,10 @@ table.tw-elements-table {
         &:hover {
           color: var(--text-color);
           background-color: color-mix(in srgb, var(--link-color) 7%, transparent);
+        }
+
+        &:focus:not(:focus-visible) {
+          outline: none;
         }
 
         &:focus-visible {
