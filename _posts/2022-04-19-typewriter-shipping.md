@@ -76,7 +76,7 @@ I used extra tape to make sure the box would not open no matter what.
 
 The boxes I had chosen have handles, which I reinforced. I also made sure the handle holes were backed by cardboard.
 
-The standards worried me, as they didn't have the extra protection afforded by the portables' cases. For the Smith Premier 5, in particular, I built a frame within the box to ensure more rigidity. I modified the cardboard box to set it up on its side as I needed it wider rather than taller.
+The standards worried me, as they didn't have the extra protection afforded by the portables' cases. For the [Smith Premier 5](/typewriters/1907-smith-premier-5-14823/), in particular, I built a frame within the box to ensure more rigidity. I modified the cardboard box to set it up on its side as I needed it wider rather than taller.
 
 ![Wooden frame](/assets/posts/shipping-typewriters/2x/IMG_2876.webp){:standalone}
 
@@ -100,17 +100,17 @@ When I saw the first box I was immediately worried. It arrived in worse conditio
 
 The other boxes were not better. But the good news is that the machines arrived without catastrophic damage (no broken frames or other significant damage), even though there were issues. Among portables:
 
-- __Erika 11:__ I noticed a bent carriage release lever, which *might* have happened during transit. This was very minor and easy to fix and the machine now looks like new.
+- __[Erika 11](/typewriters/1954-erika-11-11530/):__ I noticed a bent carriage release lever, which *might* have happened during transit. This was very minor and easy to fix and the machine now looks like new.
 - __S.I.M.:__ The left ribbon spool was bent. This happened because the spool cover was loose! This should be easy to fix.
-- __Torpedo 12:__ The case's wooden board broke off in the front. The case was probably already weak or even damaged before shipping.
+- __[Torpedo 12](/typewriters/1929-torpedo-12-25435/):__ The case's wooden board broke off in the front. The case was probably already weak or even damaged before shipping.
 
 So all in these were really minor things which possibly could have been prevented with some more immobilization inside the respective boxes, but maybe not even that.
 
 There were more serious issues with the standards:
 
-- __Yost 20:__ The machine  got scratches on one of the top panels. I had packed the carriage separately in bubble wrap. The bubble wrap completely deflated, and the carriage rack scraped against the top panel, causing dents and scratches. This was completely preventable.
-- __Courier:__ I noticed a slightly bent wayrod. This large rod must have protruded a little too much, and pressure on the box got to it.
-- __Smith Premier 5:__ The machine got many dislodged rods. This is a pain as those are hard to put back. But I don't think anything else bad happened. I suppose that vibrations/drops during transit caused that.
+- __[Yost 20](/typewriters/191x-yost-20-15443/):__ The machine  got scratches on one of the top panels. I had packed the carriage separately in bubble wrap. The bubble wrap completely deflated, and the carriage rack scraped against the top panel, causing dents and scratches. This was completely preventable.
+- __[Courier](/typewriters/1917-courier-standard-13971/):__ I noticed a slightly bent wayrod. This large rod must have protruded a little too much, and pressure on the box got to it.
+- __[Smith Premier 5](/typewriters/1907-smith-premier-5-14823/):__ The machine got many dislodged rods. This is a pain as those are hard to put back. But I don't think anything else bad happened. I suppose that vibrations/drops during transit caused that.
 
 ![Scratches on  the Yost 20](/assets/posts/shipping-typewriters/2x/IMG_3608_annotated.webp){:standalone}
 
@@ -133,11 +133,11 @@ Next time, I plan to use polystyrene and/or polyethylene boards and possibly poo
 
 ## Conclusion
 
-It was risky to do a first large shipment all in one go without much experience. I think that overall I got lucky but my next shipments will be better. Most of the machines arrived in good condition, including this beautiful 1946 Hermes Media:
+It was risky to do a first large shipment all in one go without much experience. I think that overall I got lucky but my next shipments will be better. Most of the machines arrived in good condition, including this beautiful [1946 Hermes Media](/typewriters/1946-hermes-media-2000-16690/):
 
 ![1946 Hermes Media after refurbishing](/assets/posts/shipping-typewriters/2x/IMG_4249.webp){:standalone}
 
-As well as this stylish 1954 Erika 11:
+As well as this stylish [1954 Erika 11](/typewriters/1954-erika-11-11530/):
 
 ![1954 Erika 11](/assets/posts/shipping-typewriters/2x/IMG_3771.webp){:standalone}
 
@@ -145,4 +145,4 @@ I hope this helps you if you plan to ship typewriters!
 
 ---
 
-[^maxweight]: Some machines are even heavier. For example my [IBM Memory Typewriter](https://typewriterdatabase.com/1974-ibm-memory-typewriter.15426.typewriter) weighs close to 58 lbs/26 kg, while the [Remington Bookkeeping Machine Model-23](https://typewriterdatabase.com/192x-remington-bookkeeping-machine-23.12494.typewriter) clocks in at 69 lbs/31 kg.
+[^maxweight]: Some machines are even heavier. For example my [IBM Memory Typewriter](/typewriters/1974-ibm-memory-typewriter-15426/) ([TWDB](https://typewriterdatabase.com/1974-ibm-memory-typewriter.15426.typewriter)) weighs close to 58 lbs/26 kg, while the [Remington Bookkeeping Machine Model-23](/typewriters/192x-remington-bookkeeping-machine-23-12494/) ([TWDB](https://typewriterdatabase.com/192x-remington-bookkeeping-machine-23.12494.typewriter)) clocks in at 69 lbs/31 kg.

@@ -10,7 +10,7 @@ categories:
 
 ## Introduction
 
-I previously [wrote about my IBM Memory Typewriter](../ibm-memory-typewriter/). In this post, I describe the initial troubleshooting and cleaning of the machine. I am also publishing the [second installment](../restoring-ibm-memory-typewriter-2/) at the same time. This is still a work in progress as of October 2021.
+I previously [wrote about my IBM Memory Typewriter](../ibm-memory-typewriter/). In this post, I describe the initial troubleshooting and cleaning of [the machine](/typewriters/1974-ibm-memory-typewriter-15426/). I am also publishing the [second installment](../restoring-ibm-memory-typewriter-2/) at the same time. This is still a work in progress as of October 2021.
 
 ![The machine before restoration](/assets/posts/ibm-memory-typewriter/2x/IMG_8113.webp){:standalone}
 
@@ -166,6 +166,7 @@ You can read about it in [the second installment](../2021-02-xx-Restoring-an-IBM
 
 ## More
 
+- Collection catalog: [1974 IBM Memory Typewriter](/typewriters/1974-ibm-memory-typewriter-15426/)
 - Blog post: [The IBM Memory Typewriter](../ibm-memory-typewriter/)
 - Blog post: [Restoring an IBM Memory Typewriter - Part 2](../restoring-ibm-memory-typewriter-2/)
 - Photo album: [Pictures before restoration](https://photos.app.goo.gl/JTvsqt6j7iD8pMK9A)

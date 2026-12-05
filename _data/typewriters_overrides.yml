@@ -102,6 +102,11 @@ by_seq:
     twdb_id: 27735
 
   # Sheet-only machines featured on curated guides (with local photos & public notes)
+  3:
+    hero_image: /assets/posts/royal-5-1913/2x/royal5typing.webp
+    related_posts:
+      - /posts/royal-5-1913/
+      - /posts/3d-printing-replacement-typewriter-feet-in-tpu/
   53:
     hero_image: /assets/pages/typewriter-ibm/IMG_0296.webp
     notes: |-

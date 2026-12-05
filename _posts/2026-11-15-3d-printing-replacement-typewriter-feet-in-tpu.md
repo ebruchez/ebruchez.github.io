@@ -104,34 +104,34 @@ What surprised me most after doing the Underwood 5 was just how differently type
 
 ### 1. Press-fit stems, reinforcing rods, and clearance notches (1885–1917)
 
-The earliest feet in my collection were also the simplest to model: stepped cylindrical plugs that press-fit directly into round holes in the cast-iron base, as on the **Remington 2** (1885), **Densmore 1b** (1894–1896), and **Smith Premier 5** (1907).
+The earliest feet in my collection were also the simplest to model: stepped cylindrical plugs that press-fit directly into round holes in the cast-iron base, as on the **[Remington 2](/typewriters/1885-remington-2-23048/)** (1885), **[Densmore 1b](/typewriters/189x-densmore-1b-16726/)** (1894–1896), and **[Smith Premier 5](/typewriters/1907-smith-premier-5-14823/)** (1907).
 
 <!-- Optional extra photos in assets/posts/3d-printing-typewriter-feet/2x/ if you want them here:
      IMG_1463.webp = Remington 2, IMG_1470.webp = Densmore 1b -->
 
 ![Smith Premier 5 press-fit feet](/assets/posts/3d-printing-typewriter-feet/2x/IMG_1466.webp){:standalone}
 
-Because CAD makes experimentation nearly free, I tried two variations for my 1899 **Densmore 4** (whose feet are secured with screws): a straightforward cylindrical profile — likely closer to what left the factory — and a tapered conical version just to look a little more snazzy.
+Because CAD makes experimentation nearly free, I tried two variations for my 1899 **[Densmore 4](/typewriters/1899-densmore-4-13656/)** (whose feet are secured with screws): a straightforward cylindrical profile — likely closer to what left the factory — and a tapered conical version just to look a little more snazzy.
 
 ![Cylindrical Densmore 4 feet](/assets/posts/3d-printing-typewriter-feet/2x/IMG_1395.webp){:standalone}
 
 ![Tapered Densmore 4 feet](/assets/posts/3d-printing-typewriter-feet/2x/IMG_1465.webp){:standalone}
 
-The tall push-in feet on my 1907 **Remington 7 with Gorin tabulator** look similar from the outside, but hide a neat structural detail: an inch-long steel rod slips into the center of the foot to stiffen and stabilize it. Preserving that internal bore in the printed TPU version (alongside a tapered variant) was trivial.
+The tall push-in feet on my 1907 **[Remington 7 with Gorin tabulator](/typewriters/1907-remington-7-13141/)** look similar from the outside, but hide a neat structural detail: an inch-long steel rod slips into the center of the foot to stiffen and stabilize it. Preserving that internal bore in the printed TPU version (alongside a tapered variant) was trivial.
 
 ![Remington 7 feet with internal metal reinforcing rods](/assets/posts/3d-printing-typewriter-feet/2x/IMG_1432.webp){:standalone}
 
-Custom CAD also shines when a machine needs an asymmetric tweak. My 1909 aluminum **Blickensderfer 5** arrived with only two deformed, fossilized feet remaining; years ago I had sculpted makeshift rear feet out of Sugru, with mediocre results. While modeling proper rounded TPU replacements (with top holes for slotted wood screws), I noticed a screw head on the underside of the frame encroaching on the left rear foot — and added a clean clearance notch in minutes:
+Custom CAD also shines when a machine needs an asymmetric tweak. My 1909 aluminum **[Blickensderfer 5](/typewriters/1909-blickensderfer-5-10911/)** arrived with only two deformed, fossilized feet remaining; years ago I had sculpted makeshift rear feet out of Sugru, with mediocre results. While modeling proper rounded TPU replacements (with top holes for slotted wood screws), I noticed a screw head on the underside of the frame encroaching on the left rear foot — and added a clean clearance notch in minutes:
 
 ![Blickensderfer 5 feet, including the notched rear foot](/assets/posts/3d-printing-typewriter-feet/2x/IMG_1523.webp){:standalone}
 
-I took a similar approach on my 1917 **Courier** — essentially an Austrian-built **Oliver 3** (so the part may fit an Oliver 3 as well). Here the feet press directly into the frame without hardware, and adding a stepped side notch let me make the base slightly oversized, reaching just beyond the cast-iron body for a wider, more stable footprint:
+I took a similar approach on my 1917 **[Courier](/typewriters/1917-courier-standard-13971/)** — essentially an Austrian-built **Oliver 3** (so the part may fit an Oliver 3 as well). Here the feet press directly into the frame without hardware, and adding a stepped side notch let me make the base slightly oversized, reaching just beyond the cast-iron body for a wider, more stable footprint:
 
 ![Courier foot with side clearance notch](/assets/posts/3d-printing-typewriter-feet/2x/IMG_1867.webp){:standalone}
 
 ### 2. Metal cups, screw studs, and multi-part cushions (1906–1949)
 
-By the 1910s and 1920s, many standard office machines seated their rubber feet inside stamped metal cups held to the frame with screws. That includes the screw-in feet on the **Royal "flatbed" Models 1, 5, and 6** (which can be printed shorter or taller depending on preference), the tall stocky cup-mounted feet of my 1920 **Underwood 5**, and the wide cup-mounted feet of the 1920s **Remington Vertical Adder Model 21** (which likely fit contemporaneous Remington standards as well).
+By the 1910s and 1920s, many standard office machines seated their rubber feet inside stamped metal cups held to the frame with screws. That includes the screw-in feet on the **Royal "flatbed" Models 1, 5, and 6** (which can be printed shorter or taller depending on preference), the tall stocky cup-mounted feet of my 1920 **[Underwood 5](/typewriters/1920-underwood-5-27139/)**, and the wide cup-mounted feet of the 1920s **Remington Vertical Adder Model 21** (which likely fit contemporaneous Remington standards as well).
 
 <!-- Optional extra photo in assets/: IMG_1702.webp = Remington Model 21 -->
 
@@ -139,11 +139,11 @@ By the 1910s and 1920s, many standard office machines seated their rubber feet i
 
 ![Underwood 5 tall feet (original left, 3D-printed TPU right)](/assets/posts/3d-printing-typewriter-feet/2x/IMG_1250.webp){:standalone}
 
-By the late 1930s and 1940s, vibration isolation became more sophisticated. The 1938 **Royal KHM** sandwiches the mounting hardware between the main square-ish foot below and a separate rubber rebound cushion on top:
+By the late 1930s and 1940s, vibration isolation became more sophisticated. The 1938 **[Royal KHM](/typewriters/1938-royal-khm-10857/)** sandwiches the mounting hardware between the main square-ish foot below and a separate rubber rebound cushion on top:
 
 ![Royal KHM feet and top cushions](/assets/posts/3d-printing-typewriter-feet/2x/IMG_1749.webp){:standalone}
 
-Postwar Underwoods evolved along similar lines. On my 1942 **Underwood "S"**, the rubber sits beneath felt-like cushions inside metal cups; I made the hidden soft TPU section slightly taller than the flattened originals without changing the external look. The 1948 **Underwood "SS"** and 1949 **Rhythm Touch** use wider saucer-like feet that may originally have shared the same molded rubber part, though on my machines the Rhythm Touch hardware includes an extra metal insert and washer. I modeled slightly straighter walls for the Rhythm Touch and gave both designs grooved undersides and internal chamfers so they print cleanly without supports.
+Postwar Underwoods evolved along similar lines. On my 1942 **[Underwood "S"](/typewriters/1942-underwood-s-10884/)**, the rubber sits beneath felt-like cushions inside metal cups; I made the hidden soft TPU section slightly taller than the flattened originals without changing the external look. The 1948 **[Underwood "SS"](/typewriters/1948-underwood-ss-22278/)** and 1949 **[Rhythm Touch](/typewriters/1949-underwood-rhythm-touch-10882/)** use wider saucer-like feet that may originally have shared the same molded rubber part, though on my machines the Rhythm Touch hardware includes an extra metal insert and washer. I modeled slightly straighter walls for the Rhythm Touch and gave both designs grooved undersides and internal chamfers so they print cleanly without supports.
 
 ![Underwood "S" TPU inserts behind two original metal cups with screw studs](/assets/posts/3d-printing-typewriter-feet/2x/IMG_1500.webp){:standalone}
 
@@ -153,19 +153,19 @@ Postwar Underwoods evolved along similar lines. On my 1942 **Underwood "S"**, th
 
 ### 3. Travel cases and reconstructing lost shapes (1927–1960s)
 
-Portable typewriters often attach compact circular feet directly to the bottom of their carrying case or baseboard with a screw and washer. Both the 1958 **Hermes Media** and the **Princess 100** had originals squashed in creative ways, making them quick, rewarding replacements to print:
+Portable typewriters often attach compact circular feet directly to the bottom of their carrying case or baseboard with a screw and washer. Both the 1958 **[Hermes Media](/typewriters/1958-hermes-media-2000-18999/)** and the **Princess 100** had originals squashed in creative ways, making them quick, rewarding replacements to print:
 
 ![Hermes Media feet](/assets/posts/3d-printing-typewriter-feet/2x/IMG_1671.webp){:standalone}
 
 ![Princess 100 feet](/assets/posts/3d-printing-typewriter-feet/2x/IMG_2071.webp){:standalone}
 
-Not every portable leaves clear clues behind, though. Reconstructing the feet on my 1927 **Varityper Folding** (closely related to the Hammond Folding) required some guesswork. Inside the case bottom were aged, slightly cupped felt pads, and the surviving rubber remnants had deformed into that cup — yet if the machine was ever meant to sit directly on a table outside its case, the bottom of the feet had to be flat. Online photos of surviving Varityper and Hammond Folding machines weren't much help either, as nearly all of them have badly deteriorated feet. I settled on a flat-bottomed design that wraps neatly around and inside the metal frame legs:
+Not every portable leaves clear clues behind, though. Reconstructing the feet on my 1927 **[Varityper Folding](/typewriters/1927-varityper-folding-15325/)** (closely related to the Hammond Folding) required some guesswork. Inside the case bottom were aged, slightly cupped felt pads, and the surviving rubber remnants had deformed into that cup — yet if the machine was ever meant to sit directly on a table outside its case, the bottom of the feet had to be flat. Online photos of surviving Varityper and Hammond Folding machines weren't much help either, as nearly all of them have badly deteriorated feet. I settled on a flat-bottomed design that wraps neatly around and inside the metal frame legs:
 
 ![Varityper Folding feet](/assets/posts/3d-printing-typewriter-feet/2x/IMG_1713.webp){:standalone}
 
 ### 4. Beyond round feet: lofts, splines, and oversized blocks (1950s–1960s)
 
-Mid-century European machines pushed me past simple revolved cylinders in Fusion. The 1951 **Hermes Ambassador** uses long, substantial rectangular feet sandwiched between stamped metal brackets. Modeling them was my excuse to learn Fusion's **Loft** feature, combined with chamfers and fillets — and seeing the crumbling grey original next to the fresh black TPU part speaks for itself:
+Mid-century European machines pushed me past simple revolved cylinders in Fusion. The 1951 **[Hermes Ambassador](/typewriters/1951-hermes-ambassador-12406/)** uses long, substantial rectangular feet sandwiched between stamped metal brackets. Modeling them was my excuse to learn Fusion's **Loft** feature, combined with chamfers and fillets — and seeing the crumbling grey original next to the fresh black TPU part speaks for itself:
 
 ![Hermes Ambassador foot alongside its metal bracket and crumbling original](/assets/posts/3d-printing-typewriter-feet/2x/IMG_1369.webp){:standalone}
 
@@ -175,11 +175,11 @@ The 1960s **Facit TP2** uses a very similar rectangular, metal-plate-retained co
 
 ![Facit TP2 feet](/assets/posts/3d-printing-typewriter-feet/2x/IMG_2059.webp){:standalone}
 
-More challenging still was the 1960 **Erika 10**, whose elongated, boat-like feet are neither circular nor rectangular. Here I combined a loft with a flatbed scan of the original foot's outline, tracing splines over the scan to approximate the curve. It isn't mathematically exact — then again, neither were the factory originals!
+More challenging still was the 1960 **[Erika 10](/typewriters/1960-erika-10-22391/)**, whose elongated, boat-like feet are neither circular nor rectangular. Here I combined a loft with a flatbed scan of the original foot's outline, tracing splines over the scan to approximate the curve. It isn't mathematically exact — then again, neither were the factory originals!
 
 ![Erika 10 feet](/assets/posts/3d-printing-typewriter-feet/2x/IMG_1690.webp){:standalone}
 
-Finally, two 1950s office standards in my collection seat distinct front and rear shapes inside metal cups. The **Olivetti Lexicon 80** pairs round conical front feet with elongated, two-screw rear feet whose deep inner pockets accept a metal retaining bar:
+Finally, two 1950s office standards in my collection seat distinct front and rear shapes inside metal cups. The **[Olivetti Lexicon 80](/typewriters/olivetti-lexicon-80-seq-265/)** pairs round conical front feet with elongated, two-screw rear feet whose deep inner pockets accept a metal retaining bar:
 
 ![Olivetti Lexicon 80 front and rear feet](/assets/posts/3d-printing-typewriter-feet/2x/IMG_4771.webp){:standalone}
 
@@ -193,27 +193,27 @@ All of the models below are available on [my Printables profile](https://www.pri
 
 | Typewriter                             | Link                                                                                                      | Year(s)     | Attachment & Notes                                                    |
 |----------------------------------------|-----------------------------------------------------------------------------------------------------------|-------------|-----------------------------------------------------------------------|
-| Remington 2                            | [Printables](https://www.printables.com/model/1548387-remington-2-typewriter-rubber-foot)                 | 1885        | Push-in                                                               |
-| Densmore 1b                            | [Printables](https://www.printables.com/model/1546628-densmore-1b-typewriter-rubber-foot)                 | 1894–1896   | Push-in                                                               |
-| Densmore 4                             | [Printables](https://www.printables.com/model/1541028-densmore-4-typewriter-rubber-foot)                  | 1899        | Screw-mounted; cylindrical and conical versions                       |
-| Royal "flatbed" 1 / 5 / 6              | [Printables](https://www.printables.com/model/1565685-royal-flatbed-156-typewriter-rubber-foot)           | 1906–1913   | Screw-in; shorter or taller variants                                  |
-| Remington Model 7 with Gorin tabulator | [Printables](https://www.printables.com/model/1544036-remington-7-typewriter-rubber-foot)                 | 1907        | Push-in; tall, reinforced with internal steel rod                     |
-| Smith Premier 5 with Gorin tabulator   | [Printables](https://www.printables.com/model/1540555-smith-premier-typewriter-rubber-foot)               | 1907        | Push-in; tall                                                         |
-| Blickensderfer 5                       | [Printables](https://www.printables.com/model/1545715-blickensderfer-5-typewriter-rubber-foot)            | 1909        | Push-in with top wood-screw hole and rear clearance notch             |
-| Courier                                | [Printables](https://www.printables.com/model/1916844-courier-typewriter-rubber-foot)                     | 1917        | Push-in with side clearance notch (Austrian Oliver 3)                 |
-| Underwood 5                            | [Printables](https://www.printables.com/model/1540512-1920-underwood-5-typewriter-rubber-foot)            | 1920        | Metal cup and screw; tall variant                                     |
+| [Remington 2](/typewriters/1885-remington-2-23048/)                            | [Printables](https://www.printables.com/model/1548387-remington-2-typewriter-rubber-foot)                 | 1885        | Push-in                                                               |
+| [Densmore 1b](/typewriters/189x-densmore-1b-16726/)                            | [Printables](https://www.printables.com/model/1546628-densmore-1b-typewriter-rubber-foot)                 | 1894–1896   | Push-in                                                               |
+| [Densmore 4](/typewriters/1899-densmore-4-13656/)                             | [Printables](https://www.printables.com/model/1541028-densmore-4-typewriter-rubber-foot)                  | 1899        | Screw-mounted; cylindrical and conical versions                       |
+| Royal "flatbed" [1](/typewriters/1910-royal-1-13537/) / [5](/typewriters/1913-royal-5-seq-3/) / [6](/typewriters/1913-royal-6-13536/)              | [Printables](https://www.printables.com/model/1565685-royal-flatbed-156-typewriter-rubber-foot)           | 1906–1913   | Screw-in; shorter or taller variants                                  |
+| [Remington Model 7 with Gorin tabulator](/typewriters/1907-remington-7-13141/) | [Printables](https://www.printables.com/model/1544036-remington-7-typewriter-rubber-foot)                 | 1907        | Push-in; tall, reinforced with internal steel rod                     |
+| [Smith Premier 5 with Gorin tabulator](/typewriters/1907-smith-premier-5-14823/)   | [Printables](https://www.printables.com/model/1540555-smith-premier-typewriter-rubber-foot)               | 1907        | Push-in; tall                                                         |
+| [Blickensderfer 5](/typewriters/1909-blickensderfer-5-10911/)                       | [Printables](https://www.printables.com/model/1545715-blickensderfer-5-typewriter-rubber-foot)            | 1909        | Push-in with top wood-screw hole and rear clearance notch             |
+| [Courier](/typewriters/1917-courier-standard-13971/)                                | [Printables](https://www.printables.com/model/1916844-courier-typewriter-rubber-foot)                     | 1917        | Push-in with side clearance notch (Austrian Oliver 3)                 |
+| [Underwood 5](/typewriters/1920-underwood-5-27139/)                            | [Printables](https://www.printables.com/model/1540512-1920-underwood-5-typewriter-rubber-foot)            | 1920        | Metal cup and screw; tall variant                                     |
 | Remington Vertical Adder Model 21      | [Printables](https://www.printables.com/model/1545724-remington-model-21-typewriter-rubber-foot)          | 1920s       | Metal cup and screw                                                   |
-| Varityper / Hammond Folding            | [Printables](https://www.printables.com/model/1562187-varityper-folding-or-hammond-folding-typewriter-fo) | 1927        | Push-in; wraps inside and around the metal frame legs                 |
-| Royal KHM                              | [Printables](https://www.printables.com/model/1562252-royal-khm-typewriter-foot)                          | 1938        | Sandwiched with metal hardware + top rubber cushions                  |
-| Underwood "S"                          | [Printables](https://www.printables.com/model/1549982-underwood-s-typewriter-rubber-foot)                 | 1942        | Metal cup and screw; fits beneath felt-like top cushions              |
-| Underwood "SS"                         | [Printables](https://www.printables.com/model/1552390-underwood-ss-typewriter-foot)                       | 1948        | Metal cup and screw; wide, grooved support-free base                  |
-| Underwood Rhythm Touch                 | [Printables](https://www.printables.com/model/1562199-underwood-rhythm-touch-typewriter-foot)             | 1949        | Metal cup, insert, washer, and screw; wide                            |
+| [Varityper / Hammond Folding](/typewriters/1927-varityper-folding-15325/)            | [Printables](https://www.printables.com/model/1562187-varityper-folding-or-hammond-folding-typewriter-fo) | 1927        | Push-in; wraps inside and around the metal frame legs                 |
+| [Royal KHM](/typewriters/1938-royal-khm-10857/)                              | [Printables](https://www.printables.com/model/1562252-royal-khm-typewriter-foot)                          | 1938        | Sandwiched with metal hardware + top rubber cushions                  |
+| [Underwood "S"](/typewriters/1942-underwood-s-10884/)                          | [Printables](https://www.printables.com/model/1549982-underwood-s-typewriter-rubber-foot)                 | 1942        | Metal cup and screw; fits beneath felt-like top cushions              |
+| [Underwood "SS"](/typewriters/1948-underwood-ss-22278/)                         | [Printables](https://www.printables.com/model/1552390-underwood-ss-typewriter-foot)                       | 1948        | Metal cup and screw; wide, grooved support-free base                  |
+| [Underwood Rhythm Touch](/typewriters/1949-underwood-rhythm-touch-10882/)                 | [Printables](https://www.printables.com/model/1562199-underwood-rhythm-touch-typewriter-foot)             | 1949        | Metal cup, insert, washer, and screw; wide                            |
 | Adler Standard                         | [Printables](https://www.printables.com/model/1916810-adler-standard-typewriter-rubber-feet)              | 1950s       | Wide square-ish blocks in metal cups; distinct front and rear shapes  |
-| Olivetti Lexicon 80                    | [Printables](https://www.printables.com/model/1916835-lexicon-80-typewriter-rubber-feet)                  | 1950s       | Seated in metal cups; round front feet and oblong 2-screw rear feet   |
-| Hermes Ambassador (early)              | [Printables](https://www.printables.com/model/1540422-early-hermes-ambassador-typewriter-rubber-foot)     | 1951        | Large rectangular bar sandwiched between metal brackets               |
-| Hermes Media                           | [Printables](https://www.printables.com/model/1554200-hermes-media-typewriter-foot)                       | 1958        | Compact; screw and washer into bottom case cups                       |
+| [Olivetti Lexicon 80](/typewriters/olivetti-lexicon-80-seq-265/)                    | [Printables](https://www.printables.com/model/1916835-lexicon-80-typewriter-rubber-feet)                  | 1950s       | Seated in metal cups; round front feet and oblong 2-screw rear feet   |
+| [Hermes Ambassador (early)](/typewriters/1951-hermes-ambassador-12406/)              | [Printables](https://www.printables.com/model/1540422-early-hermes-ambassador-typewriter-rubber-foot)     | 1951        | Large rectangular bar sandwiched between metal brackets               |
+| [Hermes Media](/typewriters/1958-hermes-media-2000-18999/)                           | [Printables](https://www.printables.com/model/1554200-hermes-media-typewriter-foot)                       | 1958        | Compact; screw and washer into bottom case cups                       |
 | Princess 100                           | [Printables](https://www.printables.com/model/1709663-princess-typewriter-rubber-foot)                    | 1950s–1960s | Cylindrical; screwed to travel case                                   |
-| Erika 10                               | [Printables](https://www.printables.com/model/1562194-erika-10-typewriter-foot)                           | 1960        | Metal cup and 2 screws; spline-lofted oblong shape                    |
+| [Erika 10](/typewriters/1960-erika-10-22391/)                               | [Printables](https://www.printables.com/model/1562194-erika-10-typewriter-foot)                           | 1960        | Metal cup and 2 screws; spline-lofted oblong shape                    |
 | Facit TP2                              | [Printables](https://www.printables.com/model/1709671-facit-typewriter-rubber-foot)                       | 1960s       | Compact rectangular block with recessed metal retaining plate & screw |
 
 ## Trade-offs and beyond feet

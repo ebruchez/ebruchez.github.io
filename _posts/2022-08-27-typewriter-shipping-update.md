@@ -15,7 +15,7 @@ In a [previous post](../typewriter-shipping/), I covered the shipping of seven b
 
 ### Box 1
 
-The first box packed a Victor 3 typewriter from the 1910s. This machine was shipped within Switzerland first. It was crated, as I had asked the seller to use special care for packing (and to pay a little more for that), and it survived the local shipment perfectly.
+The first box packed a [Victor 3 typewriter](/typewriters/191x-victor-3-18491/) from the 1910s. This machine was shipped within Switzerland first. It was crated, as I had asked the seller to use special care for packing (and to pay a little more for that), and it survived the local shipment perfectly.
 
 ![The Victor 3 just before shipping](/assets/posts/shipping-typewriters-update/2x/IMG_3055.webp){:standalone}
 
@@ -38,7 +38,7 @@ Then I added styrofoam boards and smaller blocks all over: sides, front, back, a
 
 ![Inner box almost entirely packed up](/assets/posts/shipping-typewriters-update/2x/IMG_3124.webp){:standalone}
 
-I had decided to double-box from the get go. I also followed what I did in the past for the Smith Premier 5, and built a frame, in the outer box, using plywood at the bottom and 4 posts screwed in the corners. On that base, I placed another 2 cm board of styrofoam.
+I had decided to double-box from the get go. I also followed what I did in the past for the [Smith Premier 5](/typewriters/1907-smith-premier-5-14823/), and built a frame, in the outer box, using plywood at the bottom and 4 posts screwed in the corners. On that base, I placed another 2 cm board of styrofoam.
 
 ![The frame in the outer box](/assets/posts/shipping-typewriters-update/2x/IMG_3143.webp){:standalone}
 
@@ -56,7 +56,7 @@ I reinforced all the outer box's corners, and more, with reinforced tape.
 
 ### Box 2
 
-Box 2 was a different challenge. Last year, I shipped my Yost 20. The nice but large typewriter base was packed in a suitcase that flew with us. But the machine's cover was too large, and I couldn't figure out how to ship it.
+Box 2 was a different challenge. Last year, I shipped my [Yost 20](/typewriters/191x-yost-20-15443/). The nice but large typewriter base was packed in a suitcase that flew with us. But the machine's cover was too large, and I couldn't figure out how to ship it.
 
 This year, I decided to take care of it, but the challenge remained: how to find a box large enough? The store only had one box that was large enough: a special box designed to move clothing. It was way too tall, but the width and depth of the box were perfect. So I bought that, and proceeded to cut the extra parts of the box I didn't need to shape my own box.
 
@@ -157,6 +157,12 @@ I think that I can claim 100% success in this year's shipment! I am especially h
 Shipping typewriters, even heavy standards, can be done safely. But you have to deeply care about the process, and you have to be ready to spend time and money. In this case, I spent hours packing, and I estimate that I spent about USD 40 in packing materials for each of the three boxes.
 
 I hope again that this will be helpful to others!
+
+## More
+
+- [1910s Victor 3 in my collection catalog](/typewriters/191x-victor-3-18491/)
+- [1910s Yost 20 in my collection catalog](/typewriters/191x-yost-20-15443/)
+- [1907 Smith Premier 5 in my collection catalog](/typewriters/1907-smith-premier-5-14823/)
 
 ---
 

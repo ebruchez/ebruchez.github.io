@@ -17,7 +17,7 @@ In 2021, I wrote about my IBM Memory Typewriter project. See the following posts
 - [Restoring an IBM Memory Typewriter - Part 1](../restoring-ibm-memory-typewriter-1/)
 - [Restoring an IBM Memory Typewriter - Part 2](../restoring-ibm-memory-typewriter-2/)
 
-As of March 2024, I haven't yet completed the Memory Typewriter project. However, in 2023 I bought an IBM Electronic Selectric Composer! And just because it was new-to-me and exciting, and because I am more comfortable dealing with these machines compared to when I first got the Memory Typewriter, I decided to start working on it.
+As of March 2024, I haven't yet completed the Memory Typewriter project. However, in 2023 I bought an [IBM Electronic Selectric Composer](/typewriters/1978-ibm-electronic-selectric-composer-20011/)! And just because it was new-to-me and exciting, and because I am more comfortable dealing with these machines compared to when I first got the Memory Typewriter, I decided to start working on it.
 
 ![The IBM Electronic Selectric Composer as I got it](/assets/posts/ibm-electronic-composer/2x/IMG_1205.webp){:standalone}
 
@@ -411,6 +411,12 @@ The ongoing work on the Memory Typewriter:
 - [The IBM Memory Typewriter](../ibm-memory-typewriter/)
 - [Restoring an IBM Memory Typewriter - Part 1](../restoring-ibm-memory-typewriter-1/)
 - [Restoring an IBM Memory Typewriter - Part 2](../restoring-ibm-memory-typewriter-2/)
+
+In my collection catalog:
+
+- [1978 IBM Electronic Selectric Composer](/typewriters/1978-ibm-electronic-selectric-composer-20011/)
+- [1969 IBM Selectric Composer](/typewriters/1969-ibm-selectric-composer-22534/)
+- [1969 IBM Magnetic Tape Selectric Composer](/typewriters/1969-ibm-magnetic-tape-selectric-composer-22538/)
 
 On the typewriter database (TWDB):
 

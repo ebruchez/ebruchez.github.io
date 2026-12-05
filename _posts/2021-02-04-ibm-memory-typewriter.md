@@ -18,11 +18,11 @@ See also the following related posts:
 
 ## Background
 
-I recently picked up an IBM Memory Typewriter that otherwise would have been scrapped. [^sequence] Many thanks go to the kind soul who tipped the Golfballtypewritershop group and allowed me to pick it up locally!
+I recently picked up an [IBM Memory Typewriter](/typewriters/1974-ibm-memory-typewriter-15426/) that otherwise would have been scrapped. [^sequence] Many thanks go to the kind soul who tipped the Golfballtypewritershop group and allowed me to pick it up locally!
 
 ![The IBM Memory Typewriter](/assets/posts/ibm-memory-typewriter/2x/IMG_8159.webp){:standalone}
 
-I already own several IBM typewriters in various conditions, and even an IBM Electronic Typewriter 75 (see below), but I was not familiar with the Memory Typewriter. However, it appears to be a very interesting machine, as we will see. First, just look at how it looks like under the hood!
+I already own several IBM typewriters in various conditions, and even an [IBM Electronic Typewriter 75](/typewriters/1980-ibm-electronic-typewriter-75-15451/) (see below), but I was not familiar with the Memory Typewriter. However, it appears to be a very interesting machine, as we will see. First, just look at how it looks like under the hood!
 
 ![The IBM Memory Typewriter with covers off](/assets/posts/ibm-memory-typewriter/2x/IMG_8113.webp){:standalone}
 
@@ -176,9 +176,11 @@ Does that sound like a plan?
 ## More
 
 - IBM Memory Typewriter
+  - [1974 IBM Memory Typewriter in my collection catalog](/typewriters/1974-ibm-memory-typewriter-15426/)
   - [TWDB entry](https://typewriterdatabase.com/197x-ibm-memory-typewriter.15426.typewriter) [^twdb-first-memory]
   - [Photo album](https://photos.app.goo.gl/JTvsqt6j7iD8pMK9A)
 - IBM Electronic Typewriter 75
+  - [1980 IBM Electronic Typewriter 75 in my collection catalog](/typewriters/1980-ibm-electronic-typewriter-75-15451/)
   - [TWDB entry](https://typewriterdatabase.com/1980-ibm-electronic-typewriter-75.15451.typewriter) [^twdb-first-electronic]
   - [Photo album](https://photos.app.goo.gl/hpdgZWUHUK7Tndgn9)
 

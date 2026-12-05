@@ -10,7 +10,7 @@ categories:
 
 ## Introduction
 
-I previously [wrote about my IBM Memory Typewriter](../ibm-memory-typewriter/) and the [first installment about its cleaning and restoration](../restoring-ibm-memory-typewriter-1/). In this post, I describe the continuation of the cleaning of the machine. This is still a work in progress as of October 2021.
+I previously [wrote about my IBM Memory Typewriter](../ibm-memory-typewriter/) and the [first installment about its cleaning and restoration](../restoring-ibm-memory-typewriter-1/). In this post, I describe the continuation of the cleaning of [the machine](/typewriters/1974-ibm-memory-typewriter-15426/). This is still a work in progress as of October 2021.
 
 ## The ribbon mechanism
 
@@ -225,6 +225,7 @@ Hopefully, with the ribbon mechanism and the rest of the machine cleaned, I will
 
 ## More
 
+- Collection catalog: [1974 IBM Memory Typewriter](/typewriters/1974-ibm-memory-typewriter-15426/)
 - Blog post: [The IBM Memory Typewriter](../ibm-memory-typewriter/)
 - Blog post: [Restoring an IBM Memory Typewriter - Part 1](../restoring-ibm-memory-typewriter-1/)
 - Photo album: [Pictures before restoration](https://photos.app.goo.gl/JTvsqt6j7iD8pMK9A)

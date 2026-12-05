@@ -11,7 +11,7 @@ category: Typewriters
 
 ## Introduction
 
-A few years ago, I bought a Yost 20 typewriter in Switzerland (serial number KM00370). The brand is named after George Washington Newton Yost, a character who was instrumental in getting the first commercially successful typewriter to market: indeed, he participated in the meeting that convinced Remington to manufacture the Sholes and Glidden "Type-Writer". Yost went on, eventually, to create his own brand of typewriters.
+A few years ago, I bought a [Yost 20 typewriter](/typewriters/191x-yost-20-15443/) in Switzerland (serial number KM00370). The brand is named after George Washington Newton Yost, a character who was instrumental in getting the first commercially successful typewriter to market: indeed, he participated in the meeting that convinced Remington to manufacture the Sholes and Glidden "Type-Writer". Yost went on, eventually, to create his own brand of typewriters.
 
 The first Yost typewriters were understrike, blind typewriters. They are known for:
 
@@ -257,6 +257,8 @@ There are a few remaining tasks:
 
 ## References
 
+- Collection catalog
+    - [1910s Yost 20 in my collection catalog](/typewriters/191x-yost-20-15443/)
 - Photo albums
     - [Yost 20 (191x) - Restoration in progress](https://photos.app.goo.gl/J5g9BusA4zC6smzi6)
     - [Yost 20 (191x) - Restored](https://photos.app.goo.gl/N4Jf1nHikpFKcKh8A)
