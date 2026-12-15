@@ -1,4 +1,21 @@
 # Comic book reads for 2026
+- id: dragonero-il-risvelglio-del-rinnegato
+  read_date: 2026-11
+  title: Dragonero - Il risveglio del rinnegato
+  year: 2025
+  language: Italian
+  writers:
+  - Stefano Vietti
+  artists:
+  - Riccardo Crosa
+  - Alessandro Bignamini
+  url: https://www.sergiobonelli.it/prodotto/dragonero-il-risveglio-del-rinnegato/
+  review: |-
+    - This story is long at close to 190 pages.
+    - The art is excellent.
+    - We follow Ian and his team trying to find why a "renegade" dragon woke up and is attacking villages.
+    - In the process, we visit Ian's village and see his parents. I am not sure this part of his past was covered in previous stories.
+  cover: dragonero-il-risvelglio-del-rinnegato.webp
 - id: prince-valiant-vol-24-1983-1984
   read_date: 2026-11
   title: 'Prince Valiant - Vol. 24: 1983-1984'
