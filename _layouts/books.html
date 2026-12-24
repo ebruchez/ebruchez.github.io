@@ -73,8 +73,21 @@ layout: default
                         {% if item.year %}<span>{{ item.year }}</span>{% endif %}
                       </div>
                     {% endif %}
-                    {% if item.language %}
-                      <span class="book-pill book-pill--lang book-pill--lang-{{ item.language | downcase }} mt-2">{{ item.language }}</span>
+                    {% if item.edition %}
+                      <div class="book-reading-card__edition">{{ item.edition }}</div>
+                    {% endif %}
+                    {% if item.language or item.reread %}
+                      <div class="book-reading-card__pills mt-2">
+                        {% if item.language %}
+                          <span class="book-pill book-pill--lang book-pill--lang-{{ item.language | downcase }}">{{ item.language }}</span>
+                        {% endif %}
+                        {% if item.reread %}
+                          <span class="book-pill book-pill--reread" title="Reread">
+                            <i class="fas fa-redo-alt" aria-hidden="true"></i>
+                            <span>Reread</span>
+                          </span>
+                        {% endif %}
+                      </div>
                     {% endif %}
                   </div>
                 </article>

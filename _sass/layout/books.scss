@@ -124,7 +124,7 @@
 
 .books-reading-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 0.85rem;
 }
 
@@ -188,6 +188,21 @@
 
   .book-reading-card__author {
     font-weight: 500;
+  }
+
+  .book-reading-card__edition {
+    font-size: 0.8rem;
+    font-style: italic;
+    color: var(--text-muted-color);
+    margin-top: 0.12rem;
+    line-height: 1.35;
+  }
+
+  .book-reading-card__pills {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
   }
 }
 

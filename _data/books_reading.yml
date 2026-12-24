@@ -1,4 +1,22 @@
 # Books currently being read, shown at the top of /pages/books/
+- id: reading-cao-le-reve-dans-le-pavillon-rouge
+  title: Le Rêve dans le pavillon rouge
+  authors:
+  - Cao Xueqin
+  year: 1791
+  edition: Bibliothèque de la Pléiade
+  language: French
+  url: https://fr.wikipedia.org/wiki/Le_R%C3%AAve_dans_le_pavillon_rouge
+  cover: reading-cao-le-reve-dans-le-pavillon-rouge.webp
+- id: reading-farmer-le-noir-dessein
+  title: Le Noir Dessein
+  authors:
+  - Philip José Farmer
+  year: 1977
+  language: French
+  reread: true
+  url: https://fr.wikipedia.org/wiki/Le_Noir_Dessein
+  cover: reading-farmer-le-noir-dessein.webp
 - id: reading-clarke-the-songs-of-distant-earth
   title: The Songs of Distant Earth
   authors:
