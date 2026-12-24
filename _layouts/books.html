@@ -1,0 +1,186 @@
+---
+layout: default
+# Wide layout for Books reading log & currently reading shelf
+---
+
+{% assign stats = site.data.books_stats %}
+{% assign reading = site.data.books_reading_enriched %}
+{% assign years = site.data.books_years %}
+
+<div class="row">
+  <div class="col-12 col-lg-11 col-xl-12 home-col">
+    <div id="page" class="post books-page pb-5 pl-1 pr-1 pl-sm-2 pr-sm-2 pl-md-4 pr-md-4 mb-md-4">
+
+      <div class="books-page__header">
+        <h1 class="dynamic-title mb-2">{{ page.title }}</h1>
+        {% if stats and stats.total_read > 0 %}
+          <p class="books-page__summary text-muted mb-0">
+            <span><strong>{{ stats.total_read }}</strong> books read since {{ stats.first_year }}</span>
+            <span class="books-summary-sep" aria-hidden="true">·</span>
+            <span><strong>{{ stats.total_reviewed }}</strong> with reading notes</span>
+            <span class="books-summary-sep" aria-hidden="true">·</span>
+            <span><strong>{{ stats.total_rated }}</strong> rated</span>
+            {% if stats.total_rereads > 0 %}
+              <span class="books-summary-sep" aria-hidden="true">·</span>
+              <span><strong>{{ stats.total_rereads }}</strong> rereads</span>
+            {% endif %}
+          </p>
+        {% endif %}
+      </div>
+
+      <div class="post-content books-content">
+        {{ content }}
+
+        {% if reading and reading.size > 0 %}
+          <section class="books-reading-shelf" aria-labelledby="currently-reading-heading">
+            <div class="books-reading-shelf__header">
+              <h2 id="currently-reading-heading" class="books-reading-shelf__title">
+                <i class="fas fa-bookmark" aria-hidden="true"></i>
+                <span>Currently Reading</span>
+              </h2>
+            </div>
+            <div class="books-reading-grid">
+              {% for item in reading %}
+                <article class="book-reading-card{% if item.cover_url %} has-cover{% endif %}" id="{{ item.id }}">
+                  {% if item.cover_url %}
+                    {% capture lb_cap %}{{ item.title | escape }}{% if item.authors_display %} — {{ item.authors_display | escape }}{% endif %}{% if item.year %} ({{ item.year | escape }}){% endif %}{% endcapture %}
+                    <a href="{{ item.cover_url | relative_url }}"
+                       class="book-reading-card__cover-link lightbox-trigger"
+                       data-lightbox="page-gallery"
+                       data-caption="{{ lb_cap }}"
+                       aria-label="Enlarge cover of {{ item.title | escape }}">
+                      <img src="{{ item.cover_url | relative_url }}"
+                           alt="Cover of {{ item.title | escape }}"
+                           class="book-reading-card__cover"
+                           width="{{ item.cover_width | default: 400 }}"
+                           height="{{ item.cover_height | default: 600 }}"
+                           decoding="async"
+                           {% if forloop.first %}fetchpriority="high"{% endif %}>
+                    </a>
+                  {% endif %}
+                  <div class="book-reading-card__info">
+                    <h3 class="book-reading-card__title">
+                      {% if item.url %}
+                        <a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }}</a>
+                      {% else %}
+                        {{ item.title }}
+                      {% endif %}
+                    </h3>
+                    {% if item.authors_display or item.year %}
+                      <div class="book-reading-card__meta">
+                        {% if item.authors_display %}<span class="book-reading-card__author">{{ item.authors_display }}</span>{% endif %}
+                        {% if item.authors_display and item.year %}<span aria-hidden="true"> · </span>{% endif %}
+                        {% if item.year %}<span>{{ item.year }}</span>{% endif %}
+                      </div>
+                    {% endif %}
+                    {% if item.language %}
+                      <span class="book-pill book-pill--lang book-pill--lang-{{ item.language | downcase }} mt-2">{{ item.language }}</span>
+                    {% endif %}
+                  </div>
+                </article>
+              {% endfor %}
+            </div>
+          </section>
+        {% endif %}
+
+        {% if years and years.size > 0 %}
+          <section class="books-controls" id="books-controls" aria-label="Filter and navigate books">
+            <nav class="books-year-nav" aria-label="Filter books by year">
+              <button type="button"
+                      class="books-year-pill is-active"
+                      data-year-filter="all"
+                      aria-pressed="true">
+                <span>All</span>
+                <span class="books-year-pill__count">{{ stats.total_read }}</span>
+              </button>
+              {% for ym in years %}
+                <button type="button"
+                        class="books-year-pill"
+                        data-year-filter="{{ ym.year }}"
+                        aria-pressed="false">
+                  <span class="books-year-pill__year">{{ ym.year }}</span>
+                  <span class="books-year-pill__count">{{ ym.count }}</span>
+                </button>
+              {% endfor %}
+            </nav>
+
+            <div class="books-filter-bar">
+              <div class="books-search-box">
+                <i class="fas fa-search books-search-box__icon" aria-hidden="true"></i>
+                <input type="search"
+                       id="books-search-input"
+                       class="books-search-box__input"
+                       placeholder="Filter by title, author, or notes..."
+                       aria-label="Filter books by title, author, or notes"
+                       autocomplete="off">
+              </div>
+
+              <div class="books-filter-chips" role="group" aria-label="Quick filters">
+                <button type="button" class="books-chip" data-filter-key="lang" data-filter-val="french" aria-pressed="false">French</button>
+                <button type="button" class="books-chip" data-filter-key="lang" data-filter-val="english" aria-pressed="false">English</button>
+                <button type="button" class="books-chip" data-filter-key="minRating" data-filter-val="5" aria-pressed="false">5★</button>
+                <button type="button" class="books-chip" data-filter-key="hasNotes" data-filter-val="true" aria-pressed="false">With notes</button>
+                <button type="button" class="books-chip" data-filter-key="reread" data-filter-val="true" aria-pressed="false">Rereads</button>
+                <button type="button" class="books-chip" data-filter-key="format" data-filter-val="audiobook" aria-pressed="false">Audiobook</button>
+                <button type="button" class="books-chip" data-filter-key="format" data-filter-val="paper" aria-pressed="false">Paper</button>
+                <button type="button" class="books-chip" data-filter-key="format" data-filter-val="ebook" aria-pressed="false">Ebook</button>
+              </div>
+            </div>
+
+            <div class="books-filter-status">
+              <span id="books-count-label" role="status" aria-live="polite">
+                Showing all <strong>{{ stats.total_read }}</strong> books
+              </span>
+              <button type="button" id="books-reset-btn" class="books-reset-btn" hidden>
+                <i class="fas fa-times" aria-hidden="true"></i> Reset filters
+              </button>
+            </div>
+          </section>
+
+          <div id="books-log-root" class="books-log-root">
+            {% assign cover_idx = 0 %}
+            {% for ym in years %}
+              <section class="books-year-section{% if forloop.index > 2 %} books-year-section--deferred{% endif %}"
+                       id="year-{{ ym.year }}"
+                       data-year-section="{{ ym.year }}">
+                <div class="books-year-heading">
+                  <h2>
+                    <span>{{ ym.year }}</span>
+                    <a href="#year-{{ ym.year }}" class="books-year-heading__anchor" aria-label="Permalink to {{ ym.year }}">#</a>
+                  </h2>
+                  <span class="books-year-heading__count" data-year-count="{{ ym.year }}">
+                    {{ ym.count }} {% if ym.count == 1 %}book{% else %}books{% endif %}
+                  </span>
+                </div>
+
+                <div class="books-card-list">
+                  {% for entry in ym.entries %}
+                    {% assign img_priority = 'lazy' %}
+                    {% if entry.cover_url %}
+                      {% assign cover_idx = cover_idx | plus: 1 %}
+                      {% if cover_idx == 1 and reading.size == 0 %}
+                        {% assign img_priority = 'high' %}
+                      {% elsif cover_idx <= 2 %}
+                        {% assign img_priority = 'normal' %}
+                      {% endif %}
+                    {% endif %}
+                    {% include books/card.html entry=entry priority=img_priority %}
+                  {% endfor %}
+                </div>
+              </section>
+            {% endfor %}
+
+            <div id="books-empty-state" class="books-empty-state" hidden>
+              <i class="fas fa-book-open books-empty-state__icon" aria-hidden="true"></i>
+              <p class="mb-2">No books match the current filters.</p>
+              <button type="button" id="books-empty-reset" class="books-chip is-active">Show all books</button>
+            </div>
+          </div>
+        {% endif %}
+      </div>
+
+    </div> <!-- #page -->
+  </div><!-- .home-col -->
+</div><!-- .row -->
+
+<script defer src="{{ '/assets/js/books.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

@@ -1,0 +1,148 @@
+# Book reads for 2019
+- id: current-the-typewriter-and-the-men-who-made-it
+  read_date: '2019-10-31'
+  title: The Typewriter and the Men Who Made It
+  authors:
+  - Richard N. Current
+  language: English
+  format: paper
+  rating: 4
+  url: https://www.worldcat.org/title/typewriter-and-the-men-who-made-it/oclc/1594574
+  review: |-
+    What I learned:
+
+    - James Densmore coined "type-writer" and "Caligraph"
+    - Caligraph designed by Yost
+    - Yost was quite the "reality distortion field" guy of his time
+    - the system of companies, royalties, etc. got very complicated
+    - Sholes diluted to 1/10, then nothing as of 1880 (probably)
+    - Sholes needed money, James advised to keep shares, but Sholes needed/wanted out
+    - Jame Densmore worked with his brothers, Emmett (physician) and Amos
+    - they started selling in a [period of depression (1870s)](https://en.wikipedia.org/wiki/Long_Depression)
+    - James Densmore coined "type-writer" and "Caligraph"
+    - Amos and Emmett Densmore hired Franz X. Wagner, and they produced the Densmore machines (not James)
+    - Sholes didn't believe much in his invention
+    - Sholes fell out with James at some point, thought he got wronged; James didn't think so
+    - patents: James delayed application in order to extend their validity; sometimes was really late
+    - Sholes worked on his portable typewriter close to his death, really believed in it
+    - Sholes signed some patents finally just a few days before his death
+    - In the end, Sholes made about $40K total (about $1 million in 2019)
+    - By 1882, Jame Densmore had probably made about the same as sholes
+    - But later the Densmores made probalby 10x the amount of sholes (so ~$10 mio)
+- id: davis-miles-the-autobiography
+  read_date: '2019-09-27'
+  title: 'Miles: The Autobiography'
+  authors:
+  - Miles Davis
+  - Quincy Troupe
+  language: English
+  format: audiobook
+  reread: true
+  rating: 5
+  url: https://www.amazon.com/Miles-Autobiography-Davis/dp/0671725823
+  review: |-
+    - I read this book for the first time when it came out in French, around 1990.
+    - This time I listened to the English version, narrated by Dion Graham, who often times gets very close to Miles's voice.
+  cover: davis-miles-the-autobiography.webp
+- id: kafka-the-metamorphosis
+  read_date: '2019-09-10'
+  title: The Metamorphosis
+  authors:
+  - Kafka
+  language: English
+  format: ebook
+  rating: 5
+  url: https://en.wikipedia.org/wiki/The_Metamorphosis
+  review: >-
+    Novella ("longer than a short story but shorter than a novel"). Read following [VBW's *A Bug's Life
+    (Kafka's "The Metamorphosis"*)](https://verybadwizards.fireside.fm/169)
+  cover: kafka-the-metamorphosis.webp
+- id: barbree-neil-armstrong-a-life-of-flight
+  read_date: '2019-08-18'
+  title: 'Neil Armstrong: A life of flight'
+  authors:
+  - Jay Barbree
+  language: English
+  format: audiobook
+  url: https://www.amazon.com/Neil-Armstrong-Flight-Jay-Barbree-ebook/dp/B00HP1JZH6
+  review: |-
+    I learned a lot from this book:
+
+    - Armstrong was at the core into flying. He was an excellent test pilot. The best.
+    - He ejected and parachuted in Korea when his plane's wing was cut by an anti-aircraft cable.
+    - His house burned down and he saved his family.
+    - Ed White, who died in the Apollo 1 fire, was his neighbor.
+    - He flew Gemini 8 and managed to save his and David Scoot's lives by doing the right thing.
+    - During a flight of the LLRV, he had to eject as well.
+    - He was known for intelligence, thoughtfulness, and his ability as a pilot.
+  cover: barbree-neil-armstrong-a-life-of-flight.webp
+- id: stephenson-atmosphaera-incognita
+  read_date: '2019-08-15'
+  title: Atmosphæra Incognita
+  authors:
+  - Neal Stephenson
+  format: ebook
+  rating: 4
+  review: Short story with lots of good ideas.
+  cover: stephenson-atmosphaera-incognita.webp
+- id: harari-21-lessons-for-the-21st-century
+  read_date: '2019-08-07'
+  title: 21 Lessons for the 21st Century
+  authors:
+  - Yuval Noah Harari
+  language: English
+  format: ebook
+  url: https://www.amazon.com/Lessons-21st-Century-Yuval-Harari-ebook/dp/B079WM7KLS/
+  cover: harari-21-lessons-for-the-21st-century.webp
+- id: martin-a-game-of-thrones
+  read_date: 2019-06
+  title: A Game of Thrones
+  authors:
+  - George R. R. Martin
+  language: English
+  format: audiobook
+  cover: martin-a-game-of-thrones.webp
+- id: follett-the-pillars-of-the-earth
+  read_date: '2019-05-17'
+  title: The Pillars of the Earth
+  authors:
+  - Ken Follett
+  language: English
+  format: audiobook
+  rating: 4
+  url: https://en.wikipedia.org/wiki/The_Pillars_of_the_Earth
+  review: >-
+    A great story with memorable characters and an enticing historical context. The author has an interesting
+    style and likes to recapitulate events so you never get lost. If you read it in a single shot that
+    might be annoying, but if you read over a long period of time, that's actually a pretty good thing.
+    I later watched the TV series, which is pretty good too.
+  cover: follett-the-pillars-of-the-earth.webp
+- id: doyle-the-adventure-of-the-dancing-men
+  read_date: '2019-04-09'
+  title: The Adventure of the Dancing Men
+  authors:
+  - Arthur Conan Doyle
+  language: English
+  format: ebook
+  review: Sherlock Holmes story.
+  cover: doyle-the-adventure-of-the-dancing-men.webp
+- id: isaacson-leonardo-da-vinci
+  read_date: '2019-04-09'
+  title: Leonardo da Vinci
+  authors:
+  - Walter Isaacson
+  language: English
+  format: ebook
+  rating: 5
+  url: https://www.amazon.com/Leonardo-Vinci-Walter-Isaacson-ebook/dp/B071Y385Q1/
+  review: I learned a lot from this book and it was a very pleasant read.
+  cover: isaacson-leonardo-da-vinci.webp
+- id: krauss-a-universe-from-nothing-why-there-is-something-rather-tha
+  read_date: 2019-04
+  title: 'A Universe from Nothing: Why There Is Something Rather than Nothing'
+  authors:
+  - Lawrence Krauss
+  language: English
+  format: audiobook
+  url: https://www.amazon.com/Universe-Nothing-There-Something-Rather-ebook/dp/B004T4KQJS
+  cover: krauss-a-universe-from-nothing-why-there-is-something-rather-tha.webp

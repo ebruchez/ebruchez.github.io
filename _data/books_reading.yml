@@ -1,0 +1,25 @@
+# Books currently being read, shown at the top of /pages/books/
+- id: reading-clarke-the-songs-of-distant-earth
+  title: The Songs of Distant Earth
+  authors:
+  - Arthur C. Clarke
+  year: 1986
+  language: English
+  url: https://en.wikipedia.org/wiki/The_Songs_of_Distant_Earth
+  cover: reading-clarke-the-songs-of-distant-earth.webp
+- id: reading-yutang-moment-in-peking
+  title: Moment in Peking
+  authors:
+  - Lin Yutang
+  year: 1939
+  language: English
+  url: https://en.wikipedia.org/wiki/Moment_in_Peking
+  cover: reading-yutang-moment-in-peking.webp
+- id: reading-mill-the-autobiography-of-john-stuart-mill
+  title: Autobiography
+  authors:
+  - John Stuart Mill
+  year: 1873
+  language: English
+  url: https://en.wikipedia.org/wiki/Autobiography_(Mill)
+  cover: reading-mill-the-autobiography-of-john-stuart-mill.webp

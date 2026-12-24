@@ -1,0 +1,124 @@
+# Book reads for 2018
+- id: austrian-herman-hollerith-forgotten-giant-of-information-process
+  read_date: '2018-12-25'
+  title: 'Herman Hollerith: Forgotten Giant of Information Processing'
+  authors:
+  - Geoffrey D. Austrian
+  year: 1982
+  language: English
+  format: ebook
+  url: https://www.amazon.com/Herman-Hollerith-Forgotten-Information-Processing-ebook/dp/B01NBDYN91
+  review: >-
+    This is a quite good biography of [Herman Hollerith](https://en.wikipedia.org/wiki/Herman_Hollerith)
+    (1860-1929), an inventor I had never heard about. He pioneered the use of punched cards for use in
+    data processing, specifically compiling statistics. He was successful applying his "tabulating machines"
+    to help with the US census and later other census. Later his machines were applied to so-called commercial
+    usages. He formed the Tabulating Machine Company, which ultimately was consolidated in [The Computing-Tabulating-Recording
+    Company (CTR)](https://en.wikipedia.org/wiki/Computing-Tabulating-Recording_Company#The_Tabulating_Machine_Company),
+    which became IBM. He was a peculiar if not a little eccentric character, probably like many inventors
+    of the time. I found it interesting that so many concerns are very modern: engineering, manufacturing,
+    supply chain, forming companies, keeping or losing control, and more. I regret that the book lacks
+    detailed explorations of the machines themselves.
+  cover: austrian-herman-hollerith-forgotten-giant-of-information-process.webp
+- id: doyle-the-sign-of-the-four
+  read_date: '2018-08-15'
+  title: The Sign of the Four
+  authors:
+  - Arthur Conan Doyle
+  year: 1890
+  language: English
+  format: ebook
+  url: https://en.wikipedia.org/wiki/The_Sign_of_the_Four
+  cover: doyle-the-sign-of-the-four.webp
+- id: doyle-more-sherlock-holmes-stories
+  read_date: 2018-09 to 2018-11
+  title: More Sherlock Holmes stories
+  authors:
+  - Arthur Conan Doyle
+- id: doyle-a-study-in-scarlet
+  read_date: '2018-08-08'
+  title: A Study in Scarlet
+  authors:
+  - Arthur Conan Doyle
+  year: 1887
+  language: English
+  format: ebook
+  url: https://en.wikipedia.org/wiki/A_Study_in_Scarlet
+  review: The first appearance of Sherlock Holmes and Dr. Watson.
+  cover: doyle-a-study-in-scarlet.webp
+- id: cixin-death-s-end
+  read_date: '2018-08-03'
+  title: Death's End
+  authors:
+  - Liu Cixin
+  language: English
+  format: ebook
+  url: https://www.amazon.com/Deaths-End-Remembrance-Earths-Past/dp/0765386631/
+  cover: cixin-death-s-end.webp
+- id: cixin-the-dark-forest
+  read_date: 2018-07
+  title: The Dark Forest
+  authors:
+  - Liu Cixin
+  language: English
+  format: ebook
+  url: https://www.amazon.com/Dark-Forest-Remembrance-Earths-Past/dp/0765386690/
+  cover: cixin-the-dark-forest.webp
+- id: cixin-the-three-body-problem
+  read_date: 2018-07
+  title: The Three-Body Problem
+  authors:
+  - Liu Cixin
+  language: English
+  format: ebook
+  url: https://www.amazon.com/Three-Body-Problem-Cixin-Liu/dp/0765382032/
+  review: >-
+    I devoured this book. It moves fast and introduces interesting ideas on a background loaded with the
+    Chinese Cultural Revolution. The translation by Ken Liu is very smooth.
+  cover: cixin-the-three-body-problem.webp
+- id: reber-differently-wired-raising-an-exceptional-child-in-a-conven
+  read_date: 2018-07
+  title: 'Differently Wired: Raising an Exceptional Child in a Conventional World'
+  authors:
+  - Deborah Reber
+  year: 2018
+  language: English
+  format: ebook
+  url: https://www.amazon.com/Differently-Wired-Raising-Exceptional-Conventional/dp/1523502126
+  cover: reber-differently-wired-raising-an-exceptional-child-in-a-conven.webp
+- id: robert-typewriter-a-celebration-of-the-ultimate-writing-machine
+  read_date: '2018-03-01'
+  title: 'Typewriter: A Celebration of the Ultimate Writing Machine'
+  authors:
+  - Paul Robert
+  - Peter Weil
+  year: 2016
+  language: English
+  format: paper
+  url: >-
+    https://www.amazon.com/Typewriter-Celebration-Ultimate-Writing-Machine/dp/1454920785/ref=sr_1_1?s=books&ie=UTF8&qid=1530665490&sr=1-1&keywords=Typewriter%3A+A+Celebration+of+the+Ultimate+Writing+Machine
+  review: >-
+    This is really a very well made book. It features wonderful photographs, but also a lot of in-depth
+    information about the history of the machines anx what makes them interesting.
+  cover: robert-typewriter-a-celebration-of-the-ultimate-writing-machine.webp
+- id: hugo-les-miserables-tome-ii
+  read_date: '2018-02-06'
+  title: Les Misérables, Tome II
+  authors:
+  - Victor Hugo
+  language: French
+  format: paper
+  cover: hugo-les-miserables-tome-ii.webp
+- id: jr-the-wonderful-writing-machine
+  read_date: '2018-01-21'
+  title: The Wonderful Writing Machine
+  authors:
+  - Bruce Bliven, Jr.
+  year: 1954
+  language: English
+  url: >-
+    https://www.amazon.com/wonderful-writing-machine-Bruce-Bliven/dp/600150329X/ref=sr_1_1?s=books&ie=UTF8&qid=1530665622&sr=1-1&keywords=The+Wonderful+Writing+Machine
+  review: >-
+    An account of the typewriter from its multiple inventors to the modern typewriter factory, including
+    discussion of sales, typists, and more. Some interesting tidbits about how the Remington 1 came to
+    be.

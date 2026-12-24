@@ -1,0 +1,145 @@
+# Book reads for 2021
+- id: asimov-foundation
+  read_date: '2021-11-05'
+  title: Foundation
+  authors:
+  - Isaac Asimov
+  year: 1951
+  language: English
+  format: audiobook
+  reread: true
+  url: https://en.wikipedia.org/wiki/Foundation_(Asimov_novel)
+  cover: asimov-foundation.webp
+- id: sandron-notre-dame-de-paris-neuf-siecles-d-histoire
+  read_date: 2021-12
+  title: Notre-Dame de Paris — Neuf siècles d'histoire
+  authors:
+  - Dany Sandron
+  - Andrew Tallon
+  year: 2019
+  language: French
+  format: paper
+  rating: 5
+  url: https://www.amazon.com/Notre-Dame-Paris-Neuf-si%C3%A8cles-dhistoire/dp/2373951282
+  review: >-
+    A quick but nice illustrated read about the Notre-Dame cathedral. Laser measurements of the building
+    informed the illustrations which show the progress of and changes to the constructions across the
+    years and centuries.
+  cover: sandron-notre-dame-de-paris-neuf-siecles-d-histoire.webp
+- id: dumas-les-trois-mousquetaires
+  read_date: '2021-10-15'
+  title: Les Trois Mousquetaires
+  authors:
+  - Alexandre Dumas
+  year: 1844
+  language: French
+  format: paper
+  reread: true
+  rating: 5
+  url: https://fr.wikipedia.org/wiki/Les_Trois_Mousquetaires
+  review: I read this a long time ago. It's a page-turner.
+  cover: dumas-les-trois-mousquetaires.webp
+- id: obama-a-promised-land
+  read_date: '2021-09-29'
+  title: A Promised Land
+  authors:
+  - Barack Obama
+  year: 2020
+  language: English
+  format: audiobook
+  narrator: Barack Obama
+  url: https://en.wikipedia.org/wiki/A_Promised_Land
+  review: >-
+    Shows Obama's intelligence and some extremely reflexive and introspective qualities. Reveals, or rather
+    reinforces the knowledge that Obama and his team were operating in an extremely hostile environment
+    with regard to the economic situation of the country when he took office, as well as politically when
+    facing the Republicans.
+  cover: obama-a-promised-land.webp
+- id: kafka-le-chateau
+  read_date: 2021-07
+  title: Le Château
+  authors:
+  - Franz Kafka
+  language: French
+  format: paper
+  reread: true
+  rating: 5
+  url: https://en.wikipedia.org/wiki/The_Castle_(novel)
+  review: >-
+    I had read this book ("The Castle", "Das Schloß") probably 20+ if not 30+ years ago. This is one of
+    Kafka's unfinished works. There is no doubt that it catches by its unique atmosphere. Reading comes
+    with frustration as well, as there is no real conclusion. It appears that the work may never have
+    been completed even if Kafka had lived, although we know of a possible conclusion to the story from
+    Max Brod, Kafka's friend and literary executor. I enjoyed this reread, and I confess that I had forgotten
+    almost all of my initial reading. My only memory was of a character down in a village and a castle
+    above, and maybe a vague recollection of the aides! All the episodes, including with Frieda, Barnabas
+    (Barnabé), the character of Klamm, Olga and Amalia, and others, I had completely forgotten. I love
+    the atmosphere, absurdity, and ongoing rationalizations. It's a book you read first for the sake of
+    immersing yourself in that atmosphere.
+  cover: kafka-le-chateau.webp
+- id: zweig-vingt-quatre-heures-de-la-vie-d-une-femme
+  read_date: '2021-07-29'
+  title: Vingt-quatre heures de la vie d'une femme
+  authors:
+  - Stefan Zweig
+  year: 1927
+  language: French
+  format: paper
+  reread: true
+  rating: 5
+  url: https://fr.wikipedia.org/wiki/Vingt-quatre_heures_de_la_vie_d%27une_femme
+  review: |-
+    - I read this book many years ago.
+    - Short book, really well written, at least in the French translation.
+  cover: zweig-vingt-quatre-heures-de-la-vie-d-une-femme.webp
+- id: camus-l-etranger
+  read_date: '2021-06-27'
+  title: L'Étranger
+  authors:
+  - Albert Camus
+  year: 1942
+  language: French
+  format: paper
+  reread: true
+  rating: 5
+  url: https://fr.wikipedia.org/wiki/L%27%C3%89tranger
+  review: |-
+    - I read this book many years ago.
+    - It is written in an interesting, first-person style.
+    - It is hard to fully sympathize with the narrator, given his insensitivity and indifference to almost everything, including his own fate.
+    - But it is also interesting to contemplate the absurdity of his act and his condemnation. There is a criticism of the system here.
+    - I had read this at least one a few decades ago, but I didn't remember much! This is not a happy book. But it is short and direct. The narrator, an anti-hero, does not "play the game" like the others. He is indifferent, including to his own life. Things happen just because they do. The short journey of his life described in the book is definitely, absurd: without purpose, without aim.
+  cover: camus-l-etranger.webp
+- id: blickensderfer-the-five-pound-secretary
+  read_date: 2021-03
+  title: The Five-Pound Secretary
+  subtitle: An illustrated history of the Blickensderfer typewriter
+  authors:
+  - Robert Blickensderfer
+  - Paul Robert
+  year: 2003
+  language: English
+  format: paper
+  url: https://www.typewritermuseum.org/lib/library_bookshop_blick.html
+  review: A short but really informative and well-researched book about the Blickensderfer typewriter.
+- id: churchill-the-second-world-war-milestones-to-disaster
+  read_date: 2021-03-xx
+  title: 'The Second World War: Milestones to Disaster'
+  authors:
+  - Winston Churchill
+  language: English
+  format: audiobook
+  narrator: Christian Rodska
+  url: https://www.amazon.com/Second-World-War-Milestones-Disaster/dp/B000XJNDO8
+  review: Great writing and great narration. Looking forward to the next volumes.
+  cover: churchill-the-second-world-war-milestones-to-disaster.webp
+- id: woodward-all-the-president-s-men
+  read_date: '2021-02-20'
+  title: All the President's Men
+  authors:
+  - Bob Woodward
+  year: 1974
+  language: English
+  format: audiobook
+  url: https://en.wikipedia.org/wiki/All_the_President%27s_Men
+  cover: woodward-all-the-president-s-men.webp

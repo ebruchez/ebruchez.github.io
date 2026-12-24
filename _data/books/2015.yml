@@ -1,0 +1,95 @@
+# Book reads for 2015
+- id: simmons-the-fall-of-hyperion
+  read_date: '2015-11-29'
+  title: The Fall of Hyperion
+  authors:
+  - Dan Simmons
+  language: English
+  format: ebook
+  reread: true
+  url: https://en.wikipedia.org/wiki/The_Fall_of_Hyperion_(novel)
+  cover: simmons-the-fall-of-hyperion.webp
+- id: pratchett-equal-rites
+  read_date: '2015-06-14'
+  title: Equal Rites
+  authors:
+  - Terry Pratchett
+  language: English
+  url: https://en.wikipedia.org/wiki/Equal_Rites
+  cover: pratchett-equal-rites.webp
+- id: pratchett-the-light-fantastic
+  read_date: '2015-05-13'
+  title: The Light Fantastic
+  authors:
+  - Terry Pratchett
+  language: English
+  url: https://en.wikipedia.org/wiki/The_Light_Fantastic
+  cover: pratchett-the-light-fantastic.webp
+- id: pratchett-the-color-of-magic
+  read_date: 2015-04
+  title: The Color of Magic
+  authors:
+  - Terry Pratchett
+  language: English
+  url: https://en.wikipedia.org/wiki/The_Colour_of_Magic
+  cover: pratchett-the-color-of-magic.webp
+- id: verne-cinq-semaines-en-ballon-2015
+  read_date: '2015-03-10'
+  title: Cinq semaines en ballon
+  authors:
+  - Jules Verne
+  language: French
+  format: ebook
+  url: https://fr.wikipedia.org/wiki/Cinq_semaines_en_ballon
+  review: |-
+    - Not as good as "Vingt mille lieues sous les mers", but it's a fairly quick read.
+    - This book is mostly about the idea of using a balloon to cross Africa from East to West. The technical aspects are interesting, and handled realistically, except maybe for the source of electricity: while the balloon's hydrogen does leak, the fact that the battery might lose charge is never mentioned AFAICT.
+  cover: verne-cinq-semaines-en-ballon-2015.webp
+- id: jr-the-development-of-foster-city
+  read_date: '2015-03-09'
+  title: The Development of Foster City
+  authors:
+  - T. Jack Foster Jr.
+  language: English
+  format: ebook
+  url: http://www.amazon.com/Development-Foster-City-Jr-Jack-ebook/dp/B00CY1LR00/
+  review: |-
+    - This is a short book.
+    - Contains some interesting bits, although more depths would have been good.
+  cover: jr-the-development-of-foster-city.webp
+- id: verne-vingt-mille-lieues-sous-les-mers
+  read_date: '2015-02-19'
+  title: Vingt mille lieues sous les mers
+  authors:
+  - Jules Verne
+  year: 1869-1870
+  language: French
+  format: ebook
+  url: http://fr.wikipedia.org/wiki/Vingt_mille_lieues_sous_les_mers
+  cover: verne-vingt-mille-lieues-sous-les-mers.webp
+- id: stamm-bright-from-the-start
+  read_date: '2015-01-28'
+  title: Bright from the Start
+  authors:
+  - Jill Stamm
+  - Paula Spencer
+  language: English
+  format: ebook
+  url: http://www.amazon.com/Bright-Start-Science-Backed-Developing-Mindfrom-ebook/dp/B000UCUX46/
+  review: |-
+    - Not that much content in this book. I skimmed very quickly through the second half.
+    - I had bought this in August 2010 and probably started reading soon afterwards, but let it rest for a long time.
+  cover: stamm-bright-from-the-start.webp
+- id: clarke-3001-final-odyssey
+  read_date: '2015-01-28'
+  title: '3001: Final Odyssey'
+  authors:
+  - Arthur C. Clarke
+  language: English
+  format: ebook
+  reread: true
+  url: http://www.amazon.com/3001-Odyssey-Arthur-C-Clarke/dp/0345423496
+  review: |-
+    - Started reading probably in January 2014, then let it rest.
+    - This is the weakest of the Odyssey series. The most interesting part is the appendix, where Clarke comments about some historical bits, where some ideas came from, and even how some of the ideas in the book were already obsolete.
+  cover: clarke-3001-final-odyssey.webp

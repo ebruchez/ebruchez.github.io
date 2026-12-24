@@ -1,0 +1,33 @@
+# Book reads for 2009
+- id: mortenson-three-cups-of-tea
+  read_date: '2009'
+  title: Three Cups of Tea
+  authors:
+  - Greg Mortenson
+  language: English
+  url: https://www.amazon.com/Three-Cups-Tea-Mission-Promote/dp/0143038257/
+  cover: mortenson-three-cups-of-tea.webp
+- id: christopher-the-pool-of-fire-the-tripods-3
+  read_date: '2009'
+  title: 'The Pool of Fire (The Tripods, #3)'
+  authors:
+  - John Christopher
+  language: English
+  url: https://www.amazon.com/dp/1481414798/
+  cover: christopher-the-pool-of-fire-the-tripods-3.webp
+- id: christopher-the-city-of-gold-and-lead-the-tripods-2
+  read_date: '2009'
+  title: 'The City of Gold and Lead (The Tripods, #2)'
+  authors:
+  - John Christopher
+  language: English
+  url: https://www.amazon.com/dp/1481414755/
+  cover: christopher-the-city-of-gold-and-lead-the-tripods-2.webp
+- id: christopher-the-white-mountains-the-tripods-1
+  read_date: '2009'
+  title: 'The White Mountains (The Tripods, #1)'
+  authors:
+  - John Christopher
+  language: English
+  url: https://www.amazon.com/White-Mountains-Tripods-John-Christopher/dp/1481414771
+  cover: christopher-the-white-mountains-the-tripods-1.webp

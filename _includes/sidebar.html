@@ -56,6 +56,13 @@
         <span>TYPEWRITERS</span>
       </a>
     </li> <!-- .nav-item -->
+    <!-- Books -->
+    <li class="nav-item{% if page.layout == 'books' %}{{ " active" }}{% endif %}">
+      <a href="{{ '/pages/books/' | relative_url }}" class="nav-link">
+        <i class="fa-fw fas fa-book ml-xl-3 mr-xl-3 unloaded" aria-hidden="true"></i>
+        <span>BOOKS</span>
+      </a>
+    </li> <!-- .nav-item -->
     <!-- Comic Books -->
     <li class="nav-item{% if page.layout == 'comics' %}{{ " active" }}{% endif %}">
       <a href="{{ '/pages/comic-books/' | relative_url }}" class="nav-link">

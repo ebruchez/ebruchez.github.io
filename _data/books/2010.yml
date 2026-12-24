@@ -1,0 +1,31 @@
+# Book reads for 2010
+- id: guitton-le-travail-intellectuel
+  read_date: 2010-11
+  title: Le travail intellectuel
+  authors:
+  - Jean Guitton
+  language: French
+  reread: true
+  cover: guitton-le-travail-intellectuel.webp
+- id: simmons-hyperion
+  read_date: 2010-07?
+  title: Hyperion
+  authors:
+  - Dan Simmons
+  reread: true
+  cover: simmons-hyperion.webp
+- id: vance-tales-of-the-dying-earth
+  read_date: 2010-04?
+  title: Tales of the Dying Earth
+  authors:
+  - Jack Vance
+  language: English
+  cover: vance-tales-of-the-dying-earth.webp
+- id: asimov-foundation-2010
+  read_date: '2010'
+  title: Foundation
+  authors:
+  - Isaac Asimov
+  format: ebook
+  reread: true
+  cover: asimov-foundation-2010.webp

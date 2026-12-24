@@ -32,6 +32,11 @@ I maintain the following "bucket lists":
 
 - [Computer Collection: Vintage Computers](/pages/computer-collection/)
 
+## Reading
+
+- [Books](/pages/books/)
+- [Comic Books](/pages/comic-books/)
+
 ## Other websites
 
 - [Mascagni.org](https://mascagni.org/) — My website dedicated to Italian composer Pietro Mascagni (1863–1945)

@@ -1,0 +1,83 @@
+# Book reads for 2016
+- id: toland-adolf-hitler-the-definitive-biography
+  read_date: '2016-10-24'
+  title: 'Adolf Hitler: The Definitive Biography'
+  authors:
+  - John Toland
+  language: English
+  format: ebook
+  url: http://www.amazon.com/gp/product/B00JTCJF4W
+  review: started 2015-06
+  cover: toland-adolf-hitler-the-definitive-biography.webp
+- id: eco-baudolino
+  read_date: '2016-09-18'
+  title: Baudolino
+  authors:
+  - Umberto Eco
+  language: French
+  format: paper
+  url: https://en.wikipedia.org/wiki/Baudolino
+  review: |-
+    - bought probably more than 10 years ago
+    - started reading during my summer vacation
+  cover: eco-baudolino.webp
+- id: banks-use-of-weapons
+  read_date: '2016-07-03'
+  title: Use of Weapons
+  authors:
+  - Iain M. Banks
+  language: English
+  format: ebook
+  url: https://www.amazon.com/Use-Weapons-Culture-Novel-Book-ebook/dp/B0015DWLTE
+  cover: banks-use-of-weapons.webp
+- id: banks-the-player-of-games-a-culture-novel-book-2
+  read_date: '2016-05-07'
+  title: The Player of Games (A Culture Novel Book 2)
+  authors:
+  - Iain M. Banks
+  language: English
+  format: ebook
+  url: https://www.amazon.com/Player-Games-Culture-Novel-Book-ebook/dp/B002WM3HC2
+  review: |-
+    - I devoured this book, especially the last part!
+    - I am probably not the only one to be introduced to this book  by SpaceX's use of *Just Read the Instructions* and *Of Course I Still Love You*.
+  cover: banks-the-player-of-games-a-culture-novel-book-2.webp
+- id: eco-le-nom-de-la-rose
+  read_date: '2016-03-30'
+  title: Le nom de la rose
+  authors:
+  - Umberto Eco
+  year: 1980
+  language: French
+  format: ebook
+  reread: true
+  url: https://fr.wikipedia.org/wiki/Le_Nom_de_la_rose_(roman)
+  review: One of my favorite books, period!
+  cover: eco-le-nom-de-la-rose.webp
+- id: clarke-rendezvous-with-rama
+  read_date: '2016-02-16'
+  title: Rendezvous with Rama
+  authors:
+  - Arthur C. Clarke
+  year: 1973
+  language: English
+  format: ebook
+  reread: true
+  url: https://en.wikipedia.org/wiki/Rendezvous_with_Rama
+  review: One of the best science fiction stories ever written.
+  cover: clarke-rendezvous-with-rama.webp
+- id: bronte-wuthering-heights
+  read_date: '2016-01-09'
+  title: Wuthering Heights
+  authors:
+  - Emily Brontë
+  language: French
+  format: ebook
+  reread: true
+  url: https://en.wikipedia.org/wiki/Wuthering_Heights
+  review: |-
+    - I read this in French under the title "Les Hauts de Hurlevent". I could have read the original English but just felt like I wanted to read something in French!
+    - I think I read this first in the summer of 1992, in French as well.
+    - I liked it a lot for its atmosphere and the characters are unforgettable. As the book progresses you just want to know what will happen to Heathcliff in the end. It is all about individual feelings and passions, so definitely a [*Romantic*](https://en.wikipedia.org/wiki/Romanticism) work.
+    - I also started reading the [graphic novel](http://www.amazon.com/gp/product/1907127119), which seems extremely well done, but would benefit from publication in a larger format.
+  cover: bronte-wuthering-heights.webp

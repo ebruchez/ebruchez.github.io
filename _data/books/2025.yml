@@ -1,0 +1,120 @@
+# Book reads for 2025
+- id: balzac-la-maison-du-chat-qui-pelote
+  read_date: '2025-11-25'
+  title: La Maison du Chat-qui-pelote
+  authors:
+  - Balzac
+  year: 1830
+  language: French
+  rating: 3
+  url: https://fr.wikipedia.org/wiki/La_Maison_du_Chat-qui-pelote
+  review: >-
+    The short novel starts with a great description of the store and street. The characters are a little
+    under-developed. The story moves forward fairly fast. I did not get attached to the character of the
+    painter, about whom we know little, or Augustine.
+  cover: balzac-la-maison-du-chat-qui-pelote.webp
+- id: saint-exupery-terre-des-hommes
+  read_date: '2025-11-19'
+  title: Terre des hommes
+  authors:
+  - Antoine de Saint-Exupéry
+  year: 1939
+  language: French
+  rating: 4
+  url: https://www.goodreads.com/book/show/984081.Terre_des_hommes
+  review: |-
+    - The part that struck me most was where (spoiler) the author goes for the search of humans or water in the desert after a plane crash. I felt thirsty while reading!
+    - There are also good thoughts about what human suffering, the meaning of life, and self-actualization.
+  cover: saint-exupery-terre-des-hommes.webp
+- id: nothomb-la-metaphysique-des-tubes
+  read_date: '2025-07-31'
+  title: La métaphysique des tubes
+  authors:
+  - Amélie Nothomb
+  year: 2000
+  language: French
+  rating: 3
+  url: https://www.goodreads.com/book/show/75519
+  review: |-
+    - It's a short book, which I read quickly and without effort. This is partly due to the style of the author, I think, but also to the fact that I read particularly fast in French.
+    - It is an autobiographical book, covering the author's first years of life until age 3.
+    - How much is real, vs. how much is reinvented, I don't know: usually one doesn't have memories of that age, but who knows?
+    - What is the value of such a book? It is hard to tell. There are a couple of dramatic episodes, some views about Japan, some insights into two very different views from the two servants: one of kindness and love, and one of hatred and resentment. But is it light? Is it deep? Hard to tell.
+  cover: nothomb-la-metaphysique-des-tubes.webp
+- id: leblanc-les-huit-coups-de-l-horloge
+  read_date: '2025-07-14'
+  title: Les Huit Coups de l'horloge
+  authors:
+  - Maurice Leblanc
+  year: 1923
+  language: French
+  rating: 4
+  url: https://fr.wikipedia.org/wiki/Les_Huit_Coups_de_l%27horloge
+  review: |-
+    - bought used by chance on Île d'Orléans
+    - an Arsène Lupin book, made of 8 stories with an arc based on Prince Rénine and Hortense Daniel
+    - fun stories and a quick read
+  cover: leblanc-les-huit-coups-de-l-horloge.webp
+- id: verne-le-rayon-vert
+  read_date: 2025-07
+  title: Le rayon vert
+  authors:
+  - Jules Verne
+  year: 1882
+  language: French
+  rating: 3
+  url: https://fr.wikipedia.org/wiki/Le_Rayon_vert
+  review: |-
+    - short book found by chance and read quickly
+    - inspired loosely a movie by Eric Rohmer
+    - Aristobulus Ursiclos, the scientist ridiculed in the story, is not appealing; he is a surprising character in the work of Verne, as an unlikable scientist, but his thirst for science in itself is not a bad thing; the heroine and hero of the story are, on the other hand, dreamers and artists
+  cover: verne-le-rayon-vert.webp
+- id: banks-look-to-windward
+  read_date: '2025-03-28'
+  title: Look to Windward
+  authors:
+  - Iain M. Banks
+  year: 2000
+  language: English
+  rating: 4
+  url: https://en.wikipedia.org/wiki/Look_to_Windward
+  review: |-
+    - Lots of excellent ideas in the Culture in general, and in this book in particular.
+    - [Uagen Zlepe](https://theculture.fandom.com/wiki/Uagen_Zlepe) seems like a good individual, and I felt bad when he failed in his mission and was (temporarily) murdered.
+    - Cr. Ziller is fairly likeable, in spite of this grumpiness.
+    - I'd note as a flaw that, in this unlikely world, the brutal destruction of the Hub and billions of lives was prevented by a particularly unlikely twist. other than that, the book is great.
+    - The book implicitly asks fundamental questions about consciousness and the future of sentient beings.
+  cover: banks-look-to-windward.webp
+- id: mullaney-the-chinese-typewriter-a-history
+  read_date: '2025-03-04'
+  title: 'The Chinese Typewriter: A History'
+  authors:
+  - Thomas S. Mullaney
+  year: 2018
+  language: English
+  rating: 4
+  url: https://mitpress.mit.edu/9780262536103/the-chinese-typewriter/
+  review: |-
+    - I had read a couple of negative reviews about this book, focusing on the following points:
+        1. Technical aspects of the machines are not covered in detail.
+        2. Too much of the book is focused on the idea that the reader has preconceptions about the Chinese language, or that earlier Western engineers, writers, journalists did.
+    - However, I had to read it, as I am working on a Chinese typewriter at the moment.
+    - I do think that these criticisms are valid. There is very little technical information. Many pages of the book are repetitive, and close to a third of the book is dedicated to notes, references, and the index. I don't mind those, but there should have been room for more technical information.
+    - I wish also that specific models were covered, with more illustrations.
+    - However, the book also contains significant information about the circumstances of "the Chinese typewriter", specifically about the difficulties inherent to the use of thousands of characters. There is a clear guiding thread which covers the challenges of Chinese typesetting, and then typewriting, leading to the notion of "input methods" which are now common on computers (covered in Mullaney's follow-up book, which I haven't read yet). Various inventions are covered, from:
+        - Devello Sheffield: prototype of a Chinese typewriter (disc shaped)
+        - Zhou Houkun: big roller (1916)
+        - Qi Xuan: xxx (1915)
+        - Shu Zhendong (Shu Changyu): first with a character tray (1916).
+            - Commercial Press
+        - Double Pigeon (based on Shu Zhendong, via Japan, etc.)
+        - Lin Yutang: MingKwai
+    - I learned about the various and failed attempts at cracking the code of Chinese characters, in particular by decomposing characters, or stylizing them.
+    - I enjoyed the discussion about the Chinese telegraph.
+    - I find it fascinating that Pr. Mullaney visited Jacques Perrier's museum in Lausanne! I know Jacques and had seen his machines in person.
+    - Some points, like what the author calls "Tap-Key", are hammered way too much. We get it: there were misconceptions, and solutions were eventually found. Also, for somebody familiar with writing Chinese on a computer or phone in 2025, the concept of input method, as pioneered by Lin Yutang and his typewriter, is familiar. A large part of the potential audience for this book will be people familiar to some degree with Chinese, on one hand, and interested in typewriters, printing or similar technical aspects, on the other hand. Such potential readers understand that "inputting" Chinese is different.
+    - One thing that the author should have insisted on heavily: the tray solution just won, without appeal! Until the computer, that was it.
+    - There is, all in all, more about the Chinese language, than about the typewriters themselves.
+    - A minor quibble: I wish the pinyin in the text included tone marks. Those are essential.
+    - Missing entirely: the Japanese/Chinese Toshiba typewriter (see YouTube video); the IBM machine.
+  cover: mullaney-the-chinese-typewriter-a-history.webp

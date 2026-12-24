@@ -1,0 +1,49 @@
+# Book reads for 2017
+- id: harari-sapiens
+  read_date: '2017-07-19'
+  title: Sapiens
+  authors:
+  - Yuval Noah Harari
+  language: English
+  format: paper
+  url: https://www.amazon.com/Sapiens-Humankind-Yuval-Noah-Harari/dp/0062316117/
+  cover: harari-sapiens.webp
+- id: hugo-les-miserables-tome-i
+  read_date: '2017-07-21'
+  title: Les Misérables, Tome I
+  authors:
+  - Victor Hugo
+  language: French
+  format: paper
+  reread: true
+  review: |-
+    - I really enjoyed this tome, even though it is about 900 pages.
+    - I have been stunned a few times by the way Victor Hugo writes. The man knew his craft.
+    - The book is an interesting mix of action and a painting of French (and behond) society from before the French revolution (1789) to the time of Hugo's writing.
+  cover: hugo-les-miserables-tome-i.webp
+- id: pausch-the-last-lecture
+  read_date: '2017-02-11'
+  title: The Last Lecture
+  authors:
+  - Randy Pausch
+  year: 2008
+  language: English
+  format: paper
+  url: https://www.amazon.com/Last-Lecture-Randy-Pausch/dp/1401323251/
+  review: |-
+    - I had meant to read this since I saws Pausch's talks.
+    - I cannot say that this book is a masterpiece, but given the circumstances of its writing (Pausch knew he was going to die very soon) it is an achievement.
+    - Pausch appeared superhuman in his talk, but the book makes it clearer that it wast not that easy to go through those last few months.
+  cover: pausch-the-last-lecture.webp
+- id: pratchett-good-omens
+  read_date: 2017-01
+  title: Good Omens
+  authors:
+  - Terry Pratchett
+  - Neil Gaiman
+  year: 1990
+  language: English
+  format: ebook
+  url: https://en.wikipedia.org/wiki/Good_Omens
+  review: a fun read
+  cover: pratchett-good-omens.webp

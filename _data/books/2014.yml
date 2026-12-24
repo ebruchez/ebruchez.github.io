@@ -1,0 +1,16 @@
+# Book reads for 2014
+- id: orwell-nineteen-eighty-four
+  read_date: '2014-12-23'
+  title: Nineteen Eighty-Four
+  authors:
+  - George Orwell
+  format: audiobook
+  reread: true
+  cover: orwell-nineteen-eighty-four.webp
+- id: eddings-pawn-of-prophecy
+  read_date: '2014-03-28'
+  title: Pawn of Prophecy
+  authors:
+  - David Eddings
+  edition: part of The Belgariad
+  language: English

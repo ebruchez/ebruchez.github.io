@@ -1,7 +1,7 @@
 ---
 ---
 
-$tab-count: {{ site.tabs | size | plus: 4 }};
+$tab-count: {{ site.tabs | size | plus: 5 }};
 
 @import "jekyll-theme-chirpy";
 

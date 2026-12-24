@@ -1,0 +1,70 @@
+# Book reads for 2011
+- id: stephenson-anathem
+  read_date: 2011-12
+  title: Anathem
+  authors:
+  - Neal Stephenson
+  language: English
+  format: ebook
+  url: https://www.amazon.com/Anathem-Neal-Stephenson/dp/006147410X
+  cover: stephenson-anathem.webp
+- id: asimov-the-caves-of-steel-2011
+  read_date: '2011-09-14'
+  title: The Caves of Steel
+  authors:
+  - Isaac Asimov
+  language: English
+  format: ebook
+  reread: true
+  cover: asimov-the-caves-of-steel-2011.webp
+- id: asimov-foundation-and-earth
+  read_date: '2011-08-26'
+  title: Foundation and Earth
+  authors:
+  - Isaac Asimov
+  language: English
+  format: ebook
+  reread: true
+  cover: asimov-foundation-and-earth.webp
+- id: asimov-foundation-s-edge
+  read_date: '2011'
+  title: Foundation's Edge
+  authors:
+  - Isaac Asimov
+  format: ebook
+  reread: true
+  cover: asimov-foundation-s-edge.webp
+- id: verne-michel-strogoff
+  read_date: '2011-05-17'
+  title: Michel Strogoff
+  authors:
+  - Jules Verne
+  format: ebook
+  reread: true
+  cover: verne-michel-strogoff.webp
+- id: voltaire-candide-2011
+  read_date: 2011-04
+  title: Candide
+  authors:
+  - Voltaire
+  language: French
+  format: ebook
+  reread: true
+  cover: voltaire-candide-2011.webp
+- id: asimov-second-foundation
+  read_date: '2011'
+  title: Second Foundation
+  authors:
+  - Isaac Asimov
+  format: ebook
+  reread: true
+  cover: asimov-second-foundation.webp
+- id: asimov-foundation-and-empire
+  read_date: '2011'
+  title: Foundation and Empire
+  authors:
+  - Isaac Asimov
+  language: English
+  format: ebook
+  reread: true
+  cover: asimov-foundation-and-empire.webp

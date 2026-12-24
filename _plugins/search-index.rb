@@ -67,6 +67,16 @@ module BruchezSearchIndex
     end.join(' · ')
   end
 
+  def build_books_year_text(entries)
+    entries.filter_map do |e|
+      next unless e.is_a?(Hash) && e['title']
+
+      authors = e['authors_display'].to_s
+      review = FilterHost.strip_html(e['review_html'].to_s).gsub(/\s+/, ' ').strip
+      [e['title'], authors, review[0, 140]].reject { |s| s.nil? || s.empty? }.join(' — ')
+    end.join(' · ')
+  end
+
   def precompute(site)
     converter = site.find_converter_instance(Jekyll::Converters::Markdown)
     baseurl = site.config['baseurl'].to_s
@@ -136,7 +146,36 @@ module BruchezSearchIndex
       snippet = FilterHost.truncate(text, SNIPPET_CHARS)
       body = text
 
-      if page.data['layout'] == 'comics'
+      if page.data['layout'] == 'books'
+        label = 'Books'
+        st = site.data['books_stats']
+        reading_titles = Array(site.data['books_reading_enriched']).filter_map { |r| "#{r['title']} (#{r['authors_display']})" }.join(', ')
+        if st.is_a?(Hash)
+          snippet = "#{st['total_read']} books read since #{st['first_year']} (#{st['total_reviewed']} with notes, #{st['total_rated']} rated)."
+          snippet += " Currently reading: #{reading_titles}." unless reading_titles.empty?
+        end
+        body = "#{text} Currently reading: #{reading_titles}".strip
+
+        # Also index each reading year so site search finds every book title & author
+        Array(site.data['books_years']).each do |ym|
+          yr = ym['year'].to_s
+          yr_entries = Array(ym['entries'])
+          next if yr_entries.empty?
+
+          sample = yr_entries.filter_map { |e| e['title'] }.first(6).join(', ')
+          yr_body = build_books_year_text(yr_entries)
+          entries << {
+            'title' => "Books (#{yr})",
+            'url' => build_url(baseurl, "/pages/books/?year=#{yr}"),
+            'type' => 'page',
+            'date' => yr,
+            'categories' => 'Books',
+            'tags' => '',
+            'snippet' => "#{yr_entries.size} #{yr_entries.size == 1 ? 'book' : 'books'} read in #{yr}: #{sample}",
+            'body' => yr_body[0, MAX_PAGE_BODY_CHARS].to_s
+          }
+        end
+      elsif page.data['layout'] == 'comics'
         label = 'Comic Books'
         yr = page.data['comics_year']&.to_s
         if yr && !yr.empty?

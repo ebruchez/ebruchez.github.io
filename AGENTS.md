@@ -20,7 +20,7 @@ Personal blog and collection site for Erik Bruchez (`https://blog.bruchez.name`)
 ## Site Architecture & Custom Plugins
 
 - **Layouts & Widths**:
-  - `_layouts/home.html`, `_layouts/comics.html`, `_layouts/typewriters.html`, `_layouts/typewriter.html`, `_layouts/typewriter-guide.html`, and `_layouts/type-elements.html` use the full-width `.home-col` container (up to `$main-content-max-width: 1150px`).
+  - `_layouts/home.html`, `_layouts/books.html`, `_layouts/comics.html`, `_layouts/typewriters.html`, `_layouts/typewriter.html`, `_layouts/typewriter-guide.html`, and `_layouts/type-elements.html` use the full-width `.home-col` container (up to `$main-content-max-width: 1150px`).
   - `_layouts/post.html` and `_layouts/page.html` use the narrower `col-xl-8` column alongside `_includes/panel.html` (right-hand TOC column on posts).
 - **Stylesheets & Color Schemes**:
   - Entry point: `assets/css/style.scss` → `_sass/jekyll-theme-chirpy.scss` → `_sass/layout/*.scss`.
@@ -34,6 +34,7 @@ Personal blog and collection site for Erik Bruchez (`https://blog.bruchez.name`)
   - `code-blocks.rb`: Adds deterministic `id="code-snippet-N"` targets, `data-lang` labels, and accessible copy buttons (`command="--copy"`) to Rouge syntax-highlighted blocks at `:post_convert` time while excluding line numbers from copied text.
   - `search-index.rb`: Precomputes `assets/js/data/search.json` in `:pre_render` across posts, collection pages, and comic book reading logs for lazy client-side search.
   - `lightbox-images.rb` + `assets/js/lightbox3.min.js`: Automatically wraps content `<img>` tags on `post`, `page`, and `typewriter-guide` layouts in `<a class="lightbox-trigger" data-lightbox="page-gallery">`. Opt out with `data-no-lightbox` or `.no-lightbox`. On custom layouts (such as `comics`), render `class="lightbox-trigger" data-lightbox="page-gallery"` directly on the `<a>` element (omit legacy `.img-hyperlink`).
+  - `books-data.rb`: Enriches `_data/books/*.yml` and `_data/books_reading.yml` at `:pre_render` time (pre-rendering Markdown notes/spoilers, reading `.webp` cover dimensions, computing stats, and building search tokens for `/pages/books/`).
   - `comics-data.rb`: Enriches `_data/comics/*.yml` at `:pre_render` time (pre-rendering Markdown, reading `.webp` dimensions to prevent CLS, computing per-year stats, and building `site.data['comics_latest_featured']`).
   - `typewriters-data.rb`: Reconciles `_data/typewriters_twdb.yml`, `_data/typewriters_sheet.yml`, and `_data/typewriters_overrides.yml` in a high-priority `Jekyll::Generator`, computes `site.data['typewriters_stats']`, enriches curated guide cards (`_data/typewriter_guides/*.yml`), and generates individual machine detail pages at `/typewriters/<slug>/` for both TWDB and sheet-only machines.
 
@@ -101,6 +102,19 @@ The searchable & sortable `/pages/typewriter-type-elements/` catalog (`_layouts/
   ```sh
   ruby tools/sync-type-elements.rb --audit
   ```
+
+---
+
+## Books Reading Log (`/pages/books/`)
+
+- **Data files**:
+  - Currently reading: `_data/books_reading.yml`
+  - Yearly reading logs: `_data/books/<year>.yml` (`2009.yml` through `2026.yml`, newest reads at the top of each year's file).
+  - Rendered on a single unified filterable page at `pages/books.md` (`layout: books`, client-side filtering in `assets/js/books.js`).
+  - Do **not** re-run `tools/migrate-books-to-yaml.rb` (one-time migration tool) after editing `_data/books/*.yml`.
+- **Covers (`tools/manage-book-covers.rb`)**:
+  - Stored locally as `.webp` (`<= 500x780`) under `assets/pages/books/covers/`.
+  - Fetch or manage covers via `ruby tools/manage-book-covers.rb --status | --fetch-online | --clipboard <id> | --set <id> <path-or-url> | --inbox`.
 
 ---
 

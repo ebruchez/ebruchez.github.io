@@ -1,0 +1,79 @@
+# Book reads for 2023
+- id: asimov-pebble-in-the-sky
+  read_date: '2023-12-30'
+  title: Pebble in the Sky
+  authors:
+  - Isaac Asimov
+  year: 1950
+  language: English
+  reread: true
+  url: https://en.wikipedia.org/wiki/Pebble_in_the_Sky
+  review: >-
+    I read this book in the 1990s, but I had no recollection of the story. It is pretty good, fairly short
+    read, which keeps you wanting to know more until the last pages.
+  cover: asimov-pebble-in-the-sky.webp
+- id: christopher-cloud-on-silver
+  read_date: '2023-09-29'
+  title: Cloud on Silver
+  authors:
+  - John Christopher
+  year: 1964
+  language: English
+  rating: 4
+  url: https://www.amazon.com/Cloud-Silver-John-Christopher/dp/0992768667
+  review: >-
+    A fairly quick read of another book by the author of the Tripods. Some interesting ideas. The development
+    of the characters is just ok: I found myself not really caring strongly about anyone in particular
+    except maybe Yasha. However I strongly disliked the characters which the author no doubt intended
+    the reader to dislike. The ending was a page-turner. It wasn't especially surprising, except maybe
+    for one gruesome point.
+  cover: christopher-cloud-on-silver.webp
+- id: kidder-the-soul-of-a-new-machine
+  read_date: '2023-06-29'
+  title: The Soul of a New Machine
+  authors:
+  - Tracy Kidder
+  year: 1981
+  language: English
+  rating: 5
+  url: https://en.wikipedia.org/wiki/The_Soul_of_a_New_Machine
+  review: I really enjoyed this book.
+  cover: kidder-the-soul-of-a-new-machine.webp
+- id: schlaepfer-open-circuits
+  read_date: '2023-05-26'
+  title: Open Circuits
+  authors:
+  - Eric Schlaepfer
+  - Windell H. Oskay
+  year: 2023
+  language: English
+  rating: 5
+  url: https://opencircuitsbook.com/
+  review: >-
+    This book is a coffee table book, but in a good way. I devoured the whole thing very quickly. Not
+    only are the pictures stunning, as is the effort that went into the preparation of the circuits and
+    their photography, but each picture comes with explanations that are both interesting and succinct.
+    Thanks to this book I have gained great insights into electronic components and I am left with a sense
+    of awe as well.
+  cover: schlaepfer-open-circuits.webp
+- id: gaiman-stardust
+  read_date: '2023-04-28'
+  title: Stardust
+  authors:
+  - Neil Gaiman
+  - Charles Vess
+  year: 1999
+  language: English
+  rating: 5
+  url: https://en.wikipedia.org/wiki/Stardust_(Gaiman_novel)
+  cover: gaiman-stardust.webp
+- id: churchill-the-second-world-war-alone
+  read_date: 2023-03
+  title: 'The Second World War: Alone'
+  authors:
+  - Winston Churchill
+  language: English
+  format: audiobook
+  narrator: Christian Rodska
+  url: https://www.amazon.com/The-Second-World-War-Alone-audiobook/dp/B0017W99D4/
+  cover: churchill-the-second-world-war-alone.webp

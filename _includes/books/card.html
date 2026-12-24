@@ -1,0 +1,147 @@
+{%- assign entry = include.entry -%}
+{%- assign priority = include.priority | default: 'lazy' -%}
+
+<article class="book-card{% if entry.cover_url %} has-cover{% endif %}{% if entry.is_compact %} book-card--compact{% endif %}"
+         id="{{ entry.id }}"
+         data-year="{{ entry.year_log }}"
+         data-lang="{{ entry.language | downcase | escape }}"
+         data-format="{{ entry.format | downcase | escape }}"
+         data-reread="{% if entry.reread %}true{% else %}false{% endif %}"
+         data-rating="{{ entry.rating | default: 0 }}"
+         data-has-notes="{% if entry.has_notes %}true{% else %}false{% endif %}"
+         data-search="{{ entry.search_text | escape }}">
+
+  {% if entry.cover_url %}
+    {% capture lb_caption %}{{ entry.title | escape }}{% if entry.authors_display %} — {{ entry.authors_display | escape }}{% endif %}{% if entry.year %} ({{ entry.year | escape }}){% endif %}{% endcapture %}
+    <a href="{{ entry.cover_url | relative_url }}"
+       class="book-card__cover-link lightbox-trigger"
+       data-lightbox="page-gallery"
+       data-caption="{{ lb_caption }}"
+       aria-label="Enlarge cover of {{ entry.title | escape }}">
+      <img src="{{ entry.cover_url | relative_url }}"
+           alt="Cover of {{ entry.title | escape }}"
+           class="book-card__cover"
+           width="{{ entry.cover_width | default: 400 }}"
+           height="{{ entry.cover_height | default: 600 }}"
+           decoding="async"
+           {% if priority == 'high' %}fetchpriority="high"{% elsif priority == 'lazy' %}loading="lazy"{% endif %}>
+    </a>
+  {% endif %}
+
+  <header class="book-card__header">
+    <div class="book-card__top-row">
+      <div class="book-card__heading-group">
+        <h3 class="book-card__title">
+          {% if entry.url %}
+            <a href="{{ entry.url }}" class="book-card__title-link" target="_blank" rel="noopener">{{ entry.title }}</a>
+          {% else %}
+            <span>{{ entry.title }}</span>
+          {% endif %}
+          <a href="#{{ entry.id }}" class="book-card__anchor" aria-label="Permalink to {{ entry.title | escape }}">#</a>
+        </h3>
+
+        {% if entry.subtitle %}
+          <div class="book-card__subtitle">{{ entry.subtitle }}</div>
+        {% endif %}
+
+        {% if entry.authors_display or entry.year or entry.editor or entry.edition %}
+          <div class="book-card__byline">
+            {% if entry.authors_display %}
+              <span class="book-card__author">{{ entry.authors_display }}</span>
+            {% endif %}
+            {% if entry.editor %}
+              <span class="book-card__byline-sep" aria-hidden="true">·</span>
+              <span>Ed. {{ entry.editor }}</span>
+            {% endif %}
+            {% if entry.year %}
+              {% if entry.authors_display or entry.editor %}<span class="book-card__byline-sep" aria-hidden="true">·</span>{% endif %}
+              <span class="book-card__pub-year">{{ entry.year }}</span>
+            {% endif %}
+            {% if entry.edition %}
+              <span class="book-card__byline-sep" aria-hidden="true">·</span>
+              <span class="book-card__edition">{{ entry.edition }}</span>
+            {% endif %}
+          </div>
+        {% endif %}
+      </div>
+
+      <div class="book-card__badges">
+        {% if entry.rating %}
+          <span class="book-rating" role="img" aria-label="Rated {{ entry.rating_display }} out of 5">
+            {%- for _i in (1..entry.rating_stars_full) -%}<span class="book-rating__star book-rating__star--filled" aria-hidden="true">★</span>{%- endfor -%}
+            {%- if entry.rating_stars_empty > 0 -%}
+              {%- for _i in (1..entry.rating_stars_empty) -%}<span class="book-rating__star book-rating__star--empty" aria-hidden="true">★</span>{%- endfor -%}
+            {%- endif -%}
+          </span>
+        {% endif %}
+
+        {% if entry.url %}
+          <a href="{{ entry.url }}"
+             class="book-ext-pill"
+             target="_blank"
+             rel="noopener"
+             aria-label="{{ entry.title | escape }} on {{ entry.url_label | escape }}">
+            <span>{{ entry.url_label }}</span>
+            <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+          </a>
+        {% endif %}
+      </div>
+    </div>
+
+    <div class="book-card__meta">
+      {% if entry.read_date_display %}
+        <span class="book-meta-item book-meta-item--date" title="Completion date">
+          <i class="far fa-calendar-alt" aria-hidden="true"></i>
+          <span>{{ entry.read_date_display }}</span>
+        </span>
+      {% endif %}
+
+      {% if entry.language %}
+        <span class="book-pill book-pill--lang book-pill--lang-{{ entry.language | downcase }}">{{ entry.language }}</span>
+      {% endif %}
+
+      {% if entry.format_label %}
+        <span class="book-pill book-pill--format book-pill--format-{{ entry.format | downcase }}">
+          <i class="{{ entry.format_icon }}" aria-hidden="true"></i>
+          <span>{{ entry.format_label }}</span>
+        </span>
+      {% endif %}
+
+      {% if entry.narrator %}
+        <span class="book-meta-item book-meta-item--narrator">
+          <i class="fas fa-microphone-alt" aria-hidden="true"></i>
+          <span>Narrated by {{ entry.narrator }}</span>
+        </span>
+      {% endif %}
+
+      {% if entry.reread %}
+        <span class="book-pill book-pill--reread" title="Reread">
+          <i class="fas fa-redo-alt" aria-hidden="true"></i>
+          <span>Reread</span>
+        </span>
+      {% endif %}
+    </div>
+  </header>
+
+  {% if entry.review_html or entry.spoilers_html %}
+    <div class="book-card__body">
+      {% if entry.review_html %}
+        <div class="book-card__review">
+          {{ entry.review_html }}
+        </div>
+      {% endif %}
+
+      {% if entry.spoilers_html %}
+        <details class="book-card__spoilers">
+          <summary>
+            <i class="fas fa-chevron-right book-spoilers-chevron" aria-hidden="true"></i>
+            <span>Plot notes &amp; spoilers</span>
+          </summary>
+          <div class="book-card__spoilers-inner">
+            {{ entry.spoilers_html }}
+          </div>
+        </details>
+      {% endif %}
+    </div>
+  {% endif %}
+</article>
