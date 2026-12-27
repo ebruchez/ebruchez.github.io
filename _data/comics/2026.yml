@@ -31,6 +31,7 @@
   read_date: 2026-11
   title: 'Prince Valiant - Vol. 24: 1983-1984'
   language: English
+  cover: prince-valiant-vol-24-1983-1984.webp
 - id: spirou-et-fantasio-l-integrale-tome-8-spirou-et-fantasio-8-integrale-ave
   read_date: 2026-11
   title: Spirou et Fantasio - L'intégrale 8 - Aventures humoristiques
@@ -413,6 +414,7 @@
       - A flood condemns the cisterns of Eslapion, where the "petits hommes" live. They must leave the city and find a new home, as the military nearby decide to blow up the old cisterns after the flood.
       - Doctor Hondegger finds a way to make the "petits hommes" grow to the size of "grands". Nobody wants to do this permanently, but a few, including Renaud, do it temporarily to help with the relocation of the "petits hommes" to a new home, involving a trip by car, hay wagon, and train.
       - They finally arrive at their destination, a cave on the sea, which they name "Eslapion 2".
+  cover: les-petits-hommes-int01-integrale-1967-1970.webp
 - id: spirou-et-fantasio-integrale-2
   read_date: 2026-08
   title: Spirou et Fantasio - Intégrale 2
@@ -569,6 +571,7 @@
     - The art is excellent, very cinema-like. You can tell that there is significant work behind the project.
     - All in all, a really well-made series of stories.
     - I already knew Celoni, having a book of his stories, as well as his "Duckenstein".
+  cover: il-destino-de-paperone.webp
 - id: thorgal-42-ozurr-le-varegue
   read_date: '2026-02-27'
   title: Thorgal - 42. Özurr le Varègue
@@ -606,6 +609,7 @@
     - He must reassert his power. Now that the entity has left him, not everybody is loyal to him.
     - The world explodes, and the black fortress (formerly the Dungeon) is split into multiple parts.
     - Darker album, less humor.
+  cover: donjon-monsters-tome-4-le-noir-seigneur.webp
 - id: donjon-monsters-tome-3-la-carte-majeure
   read_date: '2026-07-26'
   title: Donjon monsters, tome 3. La Carte majeure
@@ -619,6 +623,7 @@
   bedetheque_url: https://www.bedetheque.com/BD-Donjon-Monsters-Tome-3-La-Carte-majeure-21043.html
   reread: true
   review: Quick reread before reading "Le noir seigneur"
+  cover: donjon-monsters-tome-3-la-carte-majeure.webp
 - id: boule-et-bill-10-bill-chien-modele
   read_date: '2026-07-23'
   title: Boule et Bill - 10. Bill, chien modèle
@@ -650,6 +655,7 @@
     - A lot of the story requires minimal decors, like the "nth album" gag, and the part where the breaking of glass containers takes place. Greg had a certain laziness, which he commented on in "La traversée du disert".
     - All the action is local, taking place at the Talons, then Dr. Jekyll's house, and then at the bank.
     - It is a good story, but I miss adventure. It is drawn better than what we had in "N'a pas tout dit".
+  cover: achille-talon-36-achille-talon-contre-docteur-chacal-et-mister-bide.webp
 - id: achille-talon-35-achille-talon-et-l-archipel-de-sanzunron
   read_date: '2026-07-19'
   title: Achille Talon - 35. Achille Talon et l'archipel de Sanzunron
@@ -669,6 +675,7 @@
     - The humor is excellent. But this story was sponsored by a French bank, and had to have an educative message about the importance of financial institutions. You might like this or not.
     - Talon in this story is clearly the wise person, the one who understands that society cannot work without certain institutions, while Lefuneste is the naive character who believes there is a truly different way, but without much supporting evidence. In the end, Talon wins: the world needs banking, insurances, etc. A pure return to barter alone cannot work.
     - In its way, this is a small masterpiece, and there are many memorable moments. But it is not exactly in line with Talon's regular adventures, which is why I don't think I can give it a 5/5. Also note that Petard, Talon's duck, is missing from this story - another indication that this story sits separately from other Talon adventures.
+  cover: achille-talon-35-achille-talon-et-l-archipel-de-sanzunron.webp
 - id: achille-talon-36-achille-talon-n-a-pas-tout-dit
   read_date: '2026-07-19'
   title: Achille Talon - 36. Achille Talon n'a pas tout dit...
@@ -681,6 +688,7 @@
   review: |-
     - A clear change of visual style in this album. The art is less detailed, the characters different from the older Greg styles. I am not sure Greg drew these himself, but that is possible.
     - Here we have several multipage gags. Some are quite funny, in their way, like the one about laundry detergents, and the one about doing a magazine special. I'll regret seeing Talon burning cash on page 24 - this has been done other times in Talon's career. Some of the other gags are so-so.
+  cover: achille-talon-36-achille-talon-n-a-pas-tout-dit.webp
 - id: achille-talon-35-achille-talon-a-bout-portant
   read_date: '2026-07-17'
   title: Achille Talon - 35. Achille Talon... à bout portant !
@@ -708,6 +716,7 @@
     - Another album of gags.
     - Some excellent ones, like the chess game, the new neighbor, the modesty contest, the car accident. Some so-so gags.
     - The last one, "Faux tôt printemps", is a 4-page story with some extraordinary humor, although the story itself is not much. Papa Talon says "C'est curieux, Chichille mon fils, mais soudain je t'observe et je m'interroge: l'air vif de la campagne te donne bien des couleurs, mais plus variées qu'il n'est d'usage." Then later the same happens to papa Talon. Also: "Dommage que ton chapeau ne réponde à aucune forme précise. - Il a la forme de ma tête, mon chapeau!"
+  cover: achille-talon-34-l-incorrigible-achille-talon.webp
 - id: achille-talon-33-achille-talon-et-la-vie-secrete-du-journal-polite
   read_date: '2026-07-15'
   title: Achille Talon - 33. Achille Talon et la vie secrète du journal... Polite !
@@ -735,6 +744,7 @@
     - Finally, a new complete story, after a series of albums of gags.
     - The story is fairly unambitious: a family picnic turns to an abduction by two bandits and a run towards the border.
     - But there is so much humor along the way!
+  cover: achille-talon-32-achille-talon-et-la-traversee-du-disert.webp
 - id: achille-talon-31-il-n-y-a-dieu-merci-qu-un-seul-achille-talon
   read_date: '2026-07-14'
   title: Achille Talon - 31. Il n'y a (Dieu merci) qu'un seul Achille Talon
@@ -749,6 +759,7 @@
     - Again, an album of gags, which I usually don't like as much as the complete stories.
     - The series about history is pretty funny.
     - The other gags are quite good as well.
+  cover: achille-talon-31-il-n-y-a-dieu-merci-qu-un-seul-achille-talon.webp
 - id: achille-talon-30-achille-talon-a-un-gros-nez-ah-ah-ah
   read_date: '2026-07-13'
   title: Achille Talon - 30. Achille Talon a un gros nez Ah ! Ah ! Ah !
@@ -762,6 +773,7 @@
     - Again, an album of gags, which I usually don't like as much as the complete stories.
     - Gags are from multiple periods. There are even some so-so strips (possibly not drawn by Greg?).
     - The short series about Talon being a presidential candidate is quite funny, as are some other two-page gags.
+  cover: achille-talon-30-achille-talon-a-un-gros-nez-ah-ah-ah.webp
 - id: achille-talon-29-achille-talon-et-la-loi-du-bidouble
   read_date: '2026-07-12'
   title: Achille Talon - 29. Achille Talon et la loi du Bidouble
@@ -774,6 +786,7 @@
   review: |-
     - An entertaining story with a lot of humor. But it is maybe not quite as good as the previous album where Fo-Pli, the Chinese scientist, appears.
     - I have never liked the cover of this album, where Talon's nose is obviously too small.
+  cover: achille-talon-29-achille-talon-et-la-loi-du-bidouble.webp
 - id: valerian-2-l-empire-des-mille-planetes
   read_date: '2026-06-26'
   title: Valérian - 2. L'empire des mille planètes
@@ -788,6 +801,7 @@
   review: >-
     Considered one of the best, if not the best album of the series. The adventure moves quickly, and
     is quite rich.
+  cover: valerian-2-l-empire-des-mille-planetes.webp
 - id: achille-talon-28-l-insubmersible-achille-talon
   read_date: '2026-06-26'
   title: Achille Talon - 28. L'insubmersible Achille Talon
@@ -802,6 +816,7 @@
     most is the hero of the complete adventure stories, even though the character started with one-page
     or two-page gags. In addition, in this album, the gags are a little uneven. Some of them are funny,
     but the ones about the flea, for example, are a little boring.
+  cover: achille-talon-28-l-insubmersible-achille-talon.webp
 - id: valerian-1-la-cite-des-eaux-mouvantes
   read_date: '2026-06-25'
   title: Valérian - 1. La Cité des eaux mouvantes
@@ -816,6 +831,7 @@
   review: >-
     First adventure of Valérian, with a lot of action. Excellent, just not perfect because the characters
     are not visually finalized yet.
+  cover: valerian-1-la-cite-des-eaux-mouvantes.webp
 - id: les-petits-hommes-5-l-oeil-du-cyclope
   read_date: '2026-06-24'
   title: Les petits hommes - 5. L'œil du Cyclope
@@ -831,6 +847,7 @@
     My only album of "Les petits hommes", that I have owned since I was a kid (actually, I also have "Le
     pickpocket", a funny album which crossed over with the Scrameustache). It seems that the series is
     really good, and that this one is not the best album. But I enjoyed this story.
+  cover: les-petits-hommes-5-l-oeil-du-cyclope.webp
 - id: achille-talon-27-ne-revons-pas
   read_date: '2026-06-24'
   title: Achille Talon - 27. Ne rêvons pas !
@@ -843,6 +860,7 @@
   review: >-
     Good story, in which Maman Talon takes an important role. Pétard also plays a role. Papa Talon is
     hilarious when his wife takes the lead to get him to serve as bait to trap the villains.
+  cover: achille-talon-27-ne-revons-pas.webp
 - id: achille-talon-26-achille-talon-et-l-arme-du-crocodile
   read_date: '2026-06-23'
   title: Achille Talon - 26. Achille Talon et l'arme du crocodile
@@ -861,6 +879,7 @@
     But in the end the monopoly of the "Bzz" company would have been discovered anyway. However, Talon,
     Lefuneste, Papa Talon, Mr. Honeywell, and Pétard, help remove Gavial's threat entirely. And curiously,
     Gavial is not punished at all.
+  cover: achille-talon-26-achille-talon-et-l-arme-du-crocodile.webp
 - id: achille-talon-25-achille-talon-et-l-esprit-d-eloi
   read_date: '2026-06-23'
   title: Achille Talon - 25. Achille Talon et l'esprit d'Éloi
@@ -875,6 +894,7 @@
     is top notch, from the first page to the last. The atmosphere of the beginning of the story, in an
     unusually heavy rain, is wonderful. It makes me think of "S.O.S Météores", although here the weather
     is not being manipulated. I like how Papa and Maman Talon help save the day in the end.
+  cover: achille-talon-25-achille-talon-et-l-esprit-d-eloi.webp
 - id: les-cites-obscures-12-le-retour-du-capitaine-nemo
   read_date: '2026-06-06'
   title: Les cités obscures - 12. Le Retour du Capitaine Nemo
@@ -889,6 +909,7 @@
   review: >-
     There is beautiful art in this book, but it is not a classic bande dessinée, or even truly what I
     would call an interesting story. I give 5/5 for the art.
+  cover: les-cites-obscures-12-le-retour-du-capitaine-nemo.webp
 - id: thorgal-saga-4-de-givre-et-de-feu
   read_date: '2026-05-18'
   title: Thorgal Saga 4. De givre et de feu
@@ -905,6 +926,7 @@
     The first album in the "Thorgal Saga" series I have read. It's a fairly good, although classic Thorgal
     story. Good art. The difference with regular albums is that it is about double the length, at 90+
     pages.
+  cover: thorgal-saga-4-de-givre-et-de-feu.webp
 - id: alix-tome-44-le-royaume-interdit
   read_date: '2026-05-15'
   title: Alix - Tome 44. Le royaume interdit
@@ -922,6 +944,7 @@
     proportions. We see a new people, with new architecture, new ships, which is interesting. The story
     is nothing too surprising: we know quickly who the villain is, and that the heroes will be able to
     go back home after figuring things out.
+  cover: alix-tome-44-le-royaume-interdit.webp
 - id: yoko-tsuno-23-la-pagode-des-brumes
   read_date: '2026-05-10'
   title: Yoko Tsuno - 23. La pagode des brumes
@@ -940,6 +963,7 @@
     connected to an intelligence residing in the tower. The drawings of the mountains and the pagoda are
     beautiful. The story also unites Yu, a young boy, with Liao, a girl with a heart condition which was
     treated by the robot/entity of the tower. Yoko comes back to the present time with Sin Yi.
+  cover: yoko-tsuno-23-la-pagode-des-brumes.webp
 - id: yoko-tsuno-22-la-jonque-celeste
   read_date: '2026-05-09'
   title: Yoko Tsuno - 22. La jonque céleste
@@ -957,6 +981,7 @@
     works, and Yoko brings back Sin Yi to the present time, by tricking people to think that Sin Yi had
     died and her heart was stored into an urn, where Yoko has placed a tape player. Besides the time travel,
     there is no science-fiction involved in the core of the story. The time is that of the Tang/Song dynasties.
+  cover: yoko-tsuno-22-la-jonque-celeste.webp
 - id: lefranc-la-grande-menace
   read_date: '2026-04-29'
   title: Lefranc - La grande menace
@@ -971,6 +996,7 @@
     - I last reread it about 6 years ago, and another time almost 9 years ago.
     - See previous notes. As noted, this is action-packed. Almost everything happens in this story!
     - Published in album in 1954, but in magazines starting in 1952.
+  cover: lefranc-la-grande-menace.webp
 - id: walt-disney-s-uncle-scrooge-28-cave-of-ali-baba
   read_date: '2026-04-17'
   title: Walt Disney's Uncle Scrooge - 28. Cave of Ali Baba
@@ -1018,6 +1044,7 @@
     Start of a new diptych. Reviews complain about the small amount of text in this opus compared with
     previous ones. Somehow that didn't strike me as I was reading it, but indeed there is very little
     text overall.
+  cover: largo-winch-25-si-les-dieux-t-abandonnent.webp
 - id: blake-et-mortimer-29-huit-heures-a-berlin
   read_date: '2026-03-01'
   title: Blake et Mortimer - 29. Huit heures à Berlin
@@ -1030,6 +1057,7 @@
   - Antoine Aubin
   bedetheque_url: >-
     https://www.bedetheque.com/BD-Blake-et-Mortimer-Les-Aventures-de-Tome-29-Huit-heures-a-Berlin-461918.html
+  cover: blake-et-mortimer-29-huit-heures-a-berlin.webp
 - id: donjon-zenith-10-formule-incantatoire
   read_date: '2026-02-28'
   title: Donjon Zénith - 10. Formule incantatoire
@@ -1055,6 +1083,7 @@
     and his dragon friends do it, and the resulting blast creates the "trou aux esprits", as well as makes
     a ghost out of Horous, thanks to a charm by Blaise. In this story, we see again those who care about
     life and friendship, and those who don't.
+  cover: donjon-zenith-10-formule-incantatoire.webp
 - id: donjon-crepuscule-113-passation
   read_date: '2026-02-24'
   title: Donjon Crépuscule - 113. Passation
@@ -1071,6 +1100,7 @@
     but wants to stay out of it. Vaucanson needs rebuilding, and Zakûtu is in charge, having to fend off
     the Clérembards, a local mafioso, l'Atlas, traitors, and some kind of zombies. Marvin Rouge is mostly
     useless, except by mistake.
+  cover: donjon-crepuscule-113-passation.webp
 - id: donjon-crepuscule-112-pourfendeurs-de-demons
   read_date: '2026-02-18'
   title: Donjon Crépuscule - 112. Pourfendeurs de démons
@@ -1085,6 +1115,7 @@
   rating: 3
   reread: true
   review: The story is a little disappointing compared with the previous arcs.
+  cover: donjon-crepuscule-112-pourfendeurs-de-demons.webp
 - id: donjon-crepuscule-111-la-fin-du-donjon
   read_date: '2026-02-18'
   title: Donjon Crépuscule - 111. La fin du Donjon
@@ -1099,6 +1130,7 @@
   review: >-
     I confirm that the last page is nice, but otherwise the story, while it moves fast, is a little difficult
     to follow.
+  cover: donjon-crepuscule-111-la-fin-du-donjon.webp
 - id: namibia-3-episode-3
   read_date: '2026-02-17'
   title: Namibia - 3. Épisode 3
@@ -1110,6 +1142,7 @@
   artists:
   - Bertrand Marchal
   bedetheque_url: https://www.bedetheque.com/BD-Namibia-Kenya-Saison-2-Tome-3-Episode-3-158433.html
+  cover: namibia-3-episode-3.webp
 - id: namibia-2-episode-2
   read_date: '2026-02-17'
   title: Namibia - 2. Épisode 2
@@ -1122,6 +1155,7 @@
   - Bertrand Marchal
   bedetheque_url: https://www.bedetheque.com/BD-Namibia-Kenya-Saison-2-Tome-2-Episode-2-117129.html
   reread: true
+  cover: namibia-2-episode-2.webp
 - id: namibia-1-episode-1
   read_date: '2026-02-17'
   title: Namibia - 1. Épisode 1
@@ -1134,6 +1168,7 @@
   - Bertrand Marchal
   bedetheque_url: https://www.bedetheque.com/BD-Namibia-Kenya-Saison-2-Tome-1-Episode-1-105592.html
   reread: true
+  cover: namibia-1-episode-1.webp
 - id: thorgal-41-mille-yeux
   read_date: '2026-02-16'
   title: Thorgal - 41. Mille yeux
@@ -1160,6 +1195,7 @@
     chief does not keep his word. But Thorgal is eventually able to escape and save Jolan and Boréale.
     The other main character, Mýsla, who had helped Thorgal, doesn't make it. Boréale makes it only thanks
     to Jolan's asking Odin's crows.
+  cover: thorgal-41-mille-yeux.webp
 - id: thorgal-40-tupilaks
   read_date: '2026-02-15'
   title: Thorgal - 40. Tupilaks
@@ -1181,6 +1217,7 @@
     turn out not to be so advanced, especially morally, when the metal hits the road. I must disagree
     with the average rating on Bedetheque (2/5), which is quite low, and I would consider it in fact a
     rather good story. Overall, it's a decent arc, and a way to get Jolan a life partner.
+  cover: thorgal-40-tupilaks.webp
 - id: thorgal-39-neokora
   read_date: '2026-02-14'
   title: Thorgal - 39. Neokóra
@@ -1193,6 +1230,7 @@
   bedetheque_url: https://www.bedetheque.com/BD-Thorgal-Tome-39-Neokora-433699.html
   rating: 4
   reread: true
+  cover: thorgal-39-neokora.webp
 - id: sillage-23-immersion
   read_date: '2026-02-12'
   title: Sillage - 23. Immersion
@@ -1204,6 +1242,7 @@
   - Philippe Buchet
   bedetheque_url: https://www.bedetheque.com/BD-Sillage-Tome-23-Immersion-488781.html
   reread: true
+  cover: sillage-23-immersion.webp
 - id: sillage-24-concessions
   read_date: '2026-02-10'
   title: Sillage - 24. Concessions
@@ -1218,6 +1257,7 @@
     Nice atmosphere on a world with Western inspiration. Some discoveries about the metamorphs, but that
     story goes very slowly. The idea of an alternative, paradisiac underground world is interesting, but
     the pacing of the story and the explanations is a little clumsy.
+  cover: sillage-24-concessions.webp
 - id: qui-est-ce-schtroumpf
   read_date: '2026-02-09'
   title: Qui est ce Schtroumpf?
@@ -1228,6 +1268,7 @@
   bedetheque_url: https://www.bedetheque.com/BD-Schtroumpfs-par-Tome-1-Qui-est-ce-Schtroumpf-472153.html
   rating: 5
   reread: true
+  cover: qui-est-ce-schtroumpf.webp
 - id: donjon-monsters-tome-3-la-carte-majeure-2
   read_date: '2026-02-09'
   title: Donjon monsters, tome 3. La Carte majeure
@@ -1240,6 +1281,7 @@
   - Andreas
   bedetheque_url: https://www.bedetheque.com/BD-Donjon-Monsters-Tome-3-La-Carte-majeure-21043.html
   review: This fits just after Armaggedon.
+  cover: donjon-monsters-tome-3-la-carte-majeure-2.webp
 - id: olivier-rameau-int3-integrale-3
   read_date: '2026-02-07'
   title: Olivier Rameau - INT3. Intégrale 3
@@ -1267,6 +1309,7 @@
       Rêverose is threatened by Schnarkbuls, sort of empty being that can appear as the doubles of existing
       beings. They do this by using mirrors, hidden in the forest of Pas-Permis. The root mirror is destroyed,
       and all is well.
+  cover: olivier-rameau-int3-integrale-3.webp
 - id: donjon-parade-2-le-sage-du-ghetto
   read_date: '2026-01-26'
   title: Donjon Parade - 2. Le sage du ghetto
@@ -1281,6 +1324,7 @@
     Again, like tome 1, the story is really short at 30 pages. A story about segregation (the title gives
     it away) and extreme cruelty from the dog, the Duc de Clérembard, but also about the immense stupidity
     of those who accept to be oppressed and ask for more. Humor, of course, going to the ghetto.
+  cover: donjon-parade-2-le-sage-du-ghetto.webp
 - id: lustiges-taschenbuch-sommer-13-sommergeschichten
   read_date: '2026-01-16'
   title: 'Lustiges Taschenbuch Sommer 13: Sommergeschichten'
@@ -1298,6 +1342,7 @@
   review: |-
     - Previous notes: A prequel to "Le secret de l'Espadon". Involves Blake and Mortimer meeting again; the two secret bases of Scaw-Fell and Hormuz; Bletchley Park; and an early encounter with Olrik.
     - Not a bad story, but one which suffers a little from over-explaining things: where did Blake and Mortimer meet; why are they preparing for WWIII against Basam-Damdu; where does Olrik come from; etc.
+  cover: blake-et-mortimer-23-le-baton-de-plutarque.webp
 - id: les-cites-obscures-h11-souvenirs-de-l-eternel-present
   read_date: '2026-01-04'
   title: Les cités obscures - H11. Souvenirs de l'Éternel Présent
@@ -1322,3 +1367,4 @@
     - The hero, Aimé, a young, bald boy, is, however, curious, and wants answers about everything. He finds a book, learns about the events, and ends up at Marinum, where he wanted to see the sea.
     - The sea, there, is long gone, replaced by a desert. He proceeds further and finally finds the sea, almost drowns, and is rescued by fishermen.
     - He says he came from Taxandria and Marinum, but they say there is nothing where he is pointing to. That's the end of the story.
+  cover: les-cites-obscures-h11-souvenirs-de-l-eternel-present.webp
