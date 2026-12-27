@@ -60,7 +60,7 @@ module BruchezComicsData
       mo = m[2].to_i
       dy = m[3].to_i
       return "#{MONTH_ABBR[mo]} #{dy}, #{yr}" if mo.between?(1, 12)
-    elsif (m = s.match(/\A(\d{4})-(\d{2})(?:-(?:xx|0x))?\z/i))
+    elsif (m = s.match(/\A(\d{4})-(\d{2})(?:-(?:xx|[0-3]x))?\z/i))
       yr = m[1].to_i
       mo = m[2].to_i
       return "#{MONTH_ABBR[mo]} #{yr}" if mo.between?(1, 12)

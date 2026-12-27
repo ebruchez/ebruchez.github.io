@@ -1,4 +1,15 @@
 # Comic book reads for 2026
+- id: hp-lovecrafts-the-call-of-cthulhu-gou-tanabe
+  read_date: 2026-12-2x
+  title: H.P. Lovecraft's The Call of Cthulhu
+  year: 2024
+  edition: Dark Horse Manga
+  language: English
+  authors:
+  - Gou Tanabe
+  adapted_from: H.P. Lovecraft
+  url: https://www.amazon.com/dp/1506741401
+  cover: hp-lovecrafts-the-call-of-cthulhu-gou-tanabe.webp
 - id: dragonero-il-risvelglio-del-rinnegato
   read_date: 2026-11
   title: Dragonero - Il risveglio del rinnegato
